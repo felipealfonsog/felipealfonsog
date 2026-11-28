@@ -1501,87 +1501,87 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : Radiohead — There, There
-Artist                    : Radiohead
-Title                     : There, There
-Album                     : Hail To the Thief
-Spotify URI               : spotify:track:5h4y42RUKwYKYWgutNwvKP
-Spotify URL               : https://open.spotify.com/track/5h4y42RUKwYKYWgutNwvKP
+Track                     : Gui Boratto — Too Late
+Artist                    : Gui Boratto
+Title                     : Too Late
+Album                     : Abaporu
+Spotify URI               : spotify:track:5oqlHevgKZscodPjh0WgR2
+Spotify URL               : https://open.spotify.com/track/5oqlHevgKZscodPjh0WgR2
 ------------------------------------------------------------
-Played at (UTC)           : 2026-11-26 23:58:16Z
-Played at (local)         : 2026-11-26 20:58:16 -03
-Local hour                : 20:00
-Daypart                   : EVENING
-Time since play           : 32:04:59
-Gap from previous play    : 00:05:24
+Played at (UTC)           : 2026-11-28 12:57:52Z
+Played at (local)         : 2026-11-28 09:57:52 -03
+Local hour                : 09:00
+Daypart                   : MORNING
+Time since play           : 04:00:37
+Gap from previous play    : 00:11:49
 ------------------------------------------------------------
-Previous song             : Radiohead — The Gloaming
-Same artist as previous   : YES
+Previous song             : Steve Mac, Paul Harris — You - FPS Remix
+Same artist as previous   : NO
 Same track as previous    : NO
 Track plays (retained)    : 1
-Artist plays (retained)   : 13
+Artist plays (retained)   : 1
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : Radiohead — The Gloaming | 2026-11-26 20:52:52 -03
-Previous track #2         : Radiohead — Where I End and You Begin | 2026-11-26 20:47:06 -03
-Previous track #3         : Radiohead — Go To Sleep | 2026-11-26 20:42:37 -03
-Previous track #4         : The Chemical Brothers, Q-Tip — Go | 2026-11-23 14:30:03 -03
-Previous track #5         : Radiohead — Paranoid Android | 2026-11-22 05:41:10 -03
-Previous track #6         : Tomasz Stanko Quintet — Terminal 7 | 2026-11-22 04:09:49 -03
-Previous track #7         : Limp Bizkit — Nookie | 2026-11-20 21:11:40 -03
-Previous track #8         : Linkin Park — By Myself | 2026-11-20 20:53:10 -03
-Previous track #9         : Rage Against The Machine — Wake Up | 2026-11-20 20:47:23 -03
-Previous track #10        : Rage Against The Machine — Killing In the Name | 2026-11-20 17:51:46 -03
-Previous track #11        : Rage Against The Machine — Bombtrack | 2026-11-20 16:22:43 -03
-Previous track #12        : Kyuss — Demon Cleaner | 2026-11-20 16:18:30 -03
-Previous track #13        : Gruntruck — Crazy Love | 2026-11-20 15:19:59 -03
-Previous track #14        : Helmet — Exactly What You Wanted | 2026-11-20 15:14:27 -03
-Previous track #15        : Mother Love Bone — Hold Your Head Up | 2026-11-20 15:11:02 -03
-Previous track #16        : Silverchair — Leave Me Out | 2026-11-20 15:05:46 -03
-Previous track #17        : Porno for Pyros — Pets | 2026-11-20 15:02:46 -03
-Previous track #18        : Gruntruck — Machine Action | 2026-11-20 14:53:14 -03
-Previous track #19        : Mad Season — Lifeless Dead | 2026-11-20 14:46:59 -03
-Previous track #20        : Mother Love Bone — These R No Blues | 2026-11-20 14:42:15 -03
-Previous track #21        : Helmet — Unsung | 2026-11-20 14:39:12 -03
-Previous track #22        : Soundgarden — Birth Ritual | 2026-11-20 14:08:40 -03
-Previous track #23        : Local H — High-Fiving MF | 2026-11-20 14:02:38 -03
-Previous track #24        : Mad Season — Locomotive | 2026-11-20 13:57:14 -03
-Previous track #25        : Helmet — Biscuits For Smut | 2026-11-20 13:52:45 -03
-Previous track #26        : Silverchair — Shade | 2026-11-20 13:49:56 -03
-Previous track #27        : Soundgarden — Pretty Noose | 2026-11-20 13:45:57 -03
-Previous track #28        : Mother Love Bone — Chloe Dancer/Crown Of Thorns | 2026-11-20 13:41:49 -03
-Previous track #29        : Second Coming — Soft | 2026-11-20 13:33:31 -03
-Previous track #30        : Jane's Addiction — Then She Did... | 2026-11-20 13:29:21 -03
-Previous track #31        : Seven Mary Three — Cumbersome | 2026-11-20 13:21:04 -03
-Previous track #32        : Purple Holiday — Light Rays | 2026-11-20 13:17:41 -03
-Previous track #33        : Days Of The New — Where I Stand | 2026-11-20 13:17:11 -03
-Previous track #34        : Mother Love Bone — Capricorn Sister - 2025 Remaster | 2026-11-20 13:11:36 -03
-Previous track #35        : Tad — Grease Box | 2026-11-20 13:05:40 -03
-Previous track #36        : Jerry Cantrell — Angel Eyes | 2026-11-20 13:01:51 -03
-Previous track #37        : Helmet — Give It | 2026-11-20 12:57:11 -03
-Previous track #38        : Silverchair — Abuse Me | 2026-11-20 12:52:58 -03
-Previous track #39        : Mother Love Bone — Crown Of Thorns | 2026-11-20 12:49:01 -03
-Previous track #40        : AtomFlow — Blooming | 2026-11-19 03:25:31 -03
+Previous track #1         : Steve Mac, Paul Harris — You - FPS Remix | 2026-11-28 09:46:03 -03
+Previous track #2         : SFJ, SHOLTO, David Bardon — Shinobi | 2026-11-28 09:26:54 -03
+Previous track #3         : Cam Cole — Feeling Me Now | 2026-11-28 09:23:29 -03
+Previous track #4         : Morphine — A Good Woman Is Hard To Find | 2026-11-28 09:15:40 -03
+Previous track #5         : Morphine — Cocoon | 2026-11-28 09:11:30 -03
+Previous track #6         : Morphine — Spaceman Charm | 2026-11-28 09:07:40 -03
+Previous track #7         : Radiohead — I Will | 2026-11-26 21:23:26 -03
+Previous track #8         : Radiohead — There, There | 2026-11-26 20:58:16 -03
+Previous track #9         : Radiohead — The Gloaming | 2026-11-26 20:52:52 -03
+Previous track #10        : Radiohead — Where I End and You Begin | 2026-11-26 20:47:06 -03
+Previous track #11        : Radiohead — Go To Sleep | 2026-11-26 20:42:37 -03
+Previous track #12        : The Chemical Brothers, Q-Tip — Go | 2026-11-23 14:30:03 -03
+Previous track #13        : Radiohead — Paranoid Android | 2026-11-22 05:41:10 -03
+Previous track #14        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-22 04:09:49 -03
+Previous track #15        : Limp Bizkit — Nookie | 2026-11-20 21:11:40 -03
+Previous track #16        : Linkin Park — By Myself | 2026-11-20 20:53:10 -03
+Previous track #17        : Rage Against The Machine — Wake Up | 2026-11-20 20:47:23 -03
+Previous track #18        : Rage Against The Machine — Killing In the Name | 2026-11-20 17:51:46 -03
+Previous track #19        : Rage Against The Machine — Bombtrack | 2026-11-20 16:22:43 -03
+Previous track #20        : Kyuss — Demon Cleaner | 2026-11-20 16:18:30 -03
+Previous track #21        : Gruntruck — Crazy Love | 2026-11-20 15:19:59 -03
+Previous track #22        : Helmet — Exactly What You Wanted | 2026-11-20 15:14:27 -03
+Previous track #23        : Mother Love Bone — Hold Your Head Up | 2026-11-20 15:11:02 -03
+Previous track #24        : Silverchair — Leave Me Out | 2026-11-20 15:05:46 -03
+Previous track #25        : Porno for Pyros — Pets | 2026-11-20 15:02:46 -03
+Previous track #26        : Gruntruck — Machine Action | 2026-11-20 14:53:14 -03
+Previous track #27        : Mad Season — Lifeless Dead | 2026-11-20 14:46:59 -03
+Previous track #28        : Mother Love Bone — These R No Blues | 2026-11-20 14:42:15 -03
+Previous track #29        : Helmet — Unsung | 2026-11-20 14:39:12 -03
+Previous track #30        : Soundgarden — Birth Ritual | 2026-11-20 14:08:40 -03
+Previous track #31        : Local H — High-Fiving MF | 2026-11-20 14:02:38 -03
+Previous track #32        : Mad Season — Locomotive | 2026-11-20 13:57:14 -03
+Previous track #33        : Helmet — Biscuits For Smut | 2026-11-20 13:52:45 -03
+Previous track #34        : Silverchair — Shade | 2026-11-20 13:49:56 -03
+Previous track #35        : Soundgarden — Pretty Noose | 2026-11-20 13:45:57 -03
+Previous track #36        : Mother Love Bone — Chloe Dancer/Crown Of Thorns | 2026-11-20 13:41:49 -03
+Previous track #37        : Second Coming — Soft | 2026-11-20 13:33:31 -03
+Previous track #38        : Jane's Addiction — Then She Did... | 2026-11-20 13:29:21 -03
+Previous track #39        : Seven Mary Three — Cumbersome | 2026-11-20 13:21:04 -03
+Previous track #40        : Purple Holiday — Light Rays | 2026-11-20 13:17:41 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
-Last playlist             : Homeland (TV Series) Jazz Collection
-Context observed (local)  : 2026-11-22 04:09:49 -03
-Track observed in context : Tomasz Stanko Quintet — Terminal 7
-Spotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi
-Spotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi
+Last playlist             : Ibiza Sonica
+Context observed (local)  : 2026-11-28 09:57:52 -03
+Track observed in context : Gui Boratto — Too Late
+Spotify playlist URI      : spotify:playlist:7rIKNRccpF2uPdQezPFMRv
+Spotify playlist URL      : https://open.spotify.com/playlist/7rIKNRccpF2uPdQezPFMRv
 ------------------------------------------------------------
-Previous playlist #1      : N/A | 2026-11-20 16:18:30 -03
-Previous playlist #2      : Calming Sleep Music  | 2026-11-20 13:17:41 -03
-Previous playlist #3      : N/A | 2026-11-20 13:17:11 -03
-Previous playlist #4      : Calming Sleep Music  | 2026-11-19 03:25:31 -03
-Previous playlist #5      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03
-Previous playlist #6      : N/A | 2026-10-22 06:23:12 -03
-Previous playlist #7      : Homeland (TV Series) Jazz Collection | 2026-10-21 13:07:48 -03
-Previous playlist #8      : N/A | 2026-09-26 21:36:29 -03
-Previous playlist #9      : Homeland (TV Series) Jazz Collection | 2026-09-26 11:18:05 -03
+Previous playlist #1      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03
+Previous playlist #2      : N/A | 2026-11-20 16:18:30 -03
+Previous playlist #3      : Calming Sleep Music  | 2026-11-20 13:17:41 -03
+Previous playlist #4      : N/A | 2026-11-20 13:17:11 -03
+Previous playlist #5      : Calming Sleep Music  | 2026-11-19 03:25:31 -03
+Previous playlist #6      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03
+Previous playlist #7      : N/A | 2026-10-22 06:23:12 -03
+Previous playlist #8      : Homeland (TV Series) Jazz Collection | 2026-10-21 13:07:48 -03
+Previous playlist #9      : N/A | 2026-09-26 21:36:29 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYBACK CONTEXT
 ------------------------------------------------------------
@@ -1594,47 +1594,47 @@ Context observed (UTC)    : 2026-11-14 20:47:09Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 7
-Unique tracks             : 7
-Unique artists            : 3
+Observed events           : 15
+Unique tracks             : 15
+Unique artists            : 8
 Replay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%
-Artist diversity          : ████████░░░░░░░░░░  42.9%
+Artist diversity          : ██████████░░░░░░░░  53.3%
 Dominant artist           : Radiohead
-Dominant artist share     : █████████████░░░░░  71.4%
-Artist switch ratio       : █████████░░░░░░░░░  50.0%
-Longest artist streak     : Radiohead × 4
+Dominant artist share     : ███████░░░░░░░░░░░  40.0%
+Artist switch ratio       : ██████████░░░░░░░░  57.1%
+Longest artist streak     : Radiohead × 5
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : █████░░░░░░░░░░░░░   28.6%
-Morning    06–12           : ░░░░░░░░░░░░░░░░░░    0.0%
-Afternoon  12–18           : ███░░░░░░░░░░░░░░░   14.3%
-Evening    18–24           : ██████████░░░░░░░░   57.1%
-Dominant period           : EVENING
+Night      00–06           : ██░░░░░░░░░░░░░░░░   13.3%
+Morning    06–12           : ████████░░░░░░░░░░   46.7%
+Afternoon  12–18           : █░░░░░░░░░░░░░░░░░    6.7%
+Evening    18–24           : ██████░░░░░░░░░░░░   33.3%
+Dominant period           : MORNING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
 History first play (7d)   : 2026-11-22 07:09:49Z
-History last play (7d)    : 2026-11-26 23:58:16Z
-Observed time span        : 112:48:27
-Mean inter-play gap       : 18:48:04
-Median inter-play gap     : 00:48:34
+History last play (7d)    : 2026-11-28 12:57:52Z
+Observed time span        : 149:48:03
+Mean inter-play gap       : 10:42:00
+Median inter-play gap     : 00:09:49
 Longest inactivity gap    : 78:12:34
-Listening intensity       : 0.06 tracks/hour
+Listening intensity       : 0.10 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : N/A
-Peak hour (7d)            : 20:00
-Heatmap (24h)             : N/A
-Heatmap (7d)              :     ▂▂        ▂     █   
+Peak hour (24h)           : 09:00
+Peak hour (7d)            : 09:00
+Heatmap (24h)             :          █              
+Heatmap (7d)              :     ▁▁   █    ▁     ▅▁  
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : ▂  █  ▄
+Activity (Mon→Sun)        : ▁  ▆ █▂
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : █▅ ▁ ▁  ▁ ▃▁▂ ▁▃   ▄ ▄        
+Activity trend (30d)      : █▅ ▁ ▁  ▁ ▃▁▂ ▁▃   ▄ ▄     ▁ ▁
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1642,55 +1642,55 @@ WEEKLY HOUR MATRIX (7d history)
 Mon                       :               █         
 Tue                       :                         
 Wed                       :                         
-Thu                       :                     █   
+Thu                       :                     █▂  
 Fri                       :                         
-Sat                       :                         
+Sat                       :          █              
 Sun                       :     ██                  
 Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 0
-Dominant artist           : N/A
-Listening pattern         : No activity
-Daily activity status     : NONE
+Tracks played (last 24h)  : 7
+Dominant artist           : Morphine
+Listening pattern         : Light activity
+Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-21 08:03:15Z → 2026-11-28 08:03:15Z
-Tracks played (7d)        : 7
+Week window (UTC)         : 2026-11-21 16:58:28Z → 2026-11-28 16:58:28Z
+Tracks played (7d)        : 15
 Dominant artist           : Radiohead
-Cadence classification    : LOW
+Cadence classification    : MEDIUM
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : N/A
-Sessions (7d)             : 4
-Avg inter-play gap        : 18:48:04
+Sessions (24h)            : 1
+Sessions (7d)             : 6
+Avg inter-play gap        : 10:42:00
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : N/A
-Top genres (7d)           : alternative rock(5) | art rock(5) | alternative dance(1) | ambient jazz(1) | big beat(1) | breakbeat(1)
-Artist lookups (this run) : 0 (cached)
+Top genres (24h)          : indie jazz(3) | nu jazz(2) | ambient jazz(1) | blues rock(1) | funky house(1) | jazz house(1)
+Top genres (7d)           : alternative rock(6) | art rock(6) | indie jazz(3) | ambient jazz(2) | nu jazz(2) | alternative dance(1)
+Artist lookups (this run) : 7 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : NO CHANGE
-Playback timestamp Δ      : NO CHANGE
+Track transition          : Radiohead — There, There → Gui Boratto — Too Late
+Playback timestamp Δ      : 2026-11-26 23:58:16Z → 2026-11-28 12:57:52Z
 State transition          : NO CHANGE
-Telemetry interval        : 09:17:17
+Telemetry interval        : 08:55:14
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 866
+Events retained           : 874
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-11-26 20:58:16 -03
-Events (24h)              : 0
-Events (7d)               : 7
-Events (30d)              : 342
-Playlist contexts retained: 182
+Newest retained event     : 2026-11-28 09:57:52 -03
+Events (24h)              : 7
+Events (7d)               : 15
+Events (30d)              : 350
+Playlist contexts retained: 184
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
 ------------------------------------------------------------
@@ -1718,7 +1718,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-11-28 08:03:15Z
+Report generated (UTC)    : 2026-11-28 16:58:28Z
 ```
 <!-- SPOTIFY_TEL:END -->
 

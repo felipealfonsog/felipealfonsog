@@ -1,8 +1,163 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-11-28 08:03:15Z",
+  "updated_utc": "2026-11-28 16:58:28Z",
   "events": [
+    {
+      "track": "Gui Boratto — Too Late",
+      "artist": "Gui Boratto",
+      "title": "Too Late",
+      "album": "Abaporu",
+      "uri": "spotify:track:5oqlHevgKZscodPjh0WgR2",
+      "url": "https://open.spotify.com/track/5oqlHevgKZscodPjh0WgR2",
+      "artist_ids": [
+        "27LGatz1m8aJ7ZaVVWEphc"
+      ],
+      "played_at_utc": "2026-11-28 12:57:52Z",
+      "played_at_local": "2026-11-28 09:57:52 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7rIKNRccpF2uPdQezPFMRv",
+      "context_url": "https://open.spotify.com/playlist/7rIKNRccpF2uPdQezPFMRv",
+      "playlist_id": "7rIKNRccpF2uPdQezPFMRv",
+      "playlist_name": "Ibiza Sonica",
+      "playlist_uri": "spotify:playlist:7rIKNRccpF2uPdQezPFMRv",
+      "playlist_url": "https://open.spotify.com/playlist/7rIKNRccpF2uPdQezPFMRv"
+    },
+    {
+      "track": "Steve Mac, Paul Harris — You - FPS Remix",
+      "artist": "Steve Mac, Paul Harris",
+      "title": "You - FPS Remix",
+      "album": "You",
+      "uri": "spotify:track:38OzE9AadZSHi1S8T3Kczl",
+      "url": "https://open.spotify.com/track/38OzE9AadZSHi1S8T3Kczl",
+      "artist_ids": [
+        "1qArtbOE3Zd5MDT9oCfxXX",
+        "46jtIbj72oWxiUY2CQvSJd"
+      ],
+      "played_at_utc": "2026-11-28 12:46:03Z",
+      "played_at_local": "2026-11-28 09:46:03 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7rIKNRccpF2uPdQezPFMRv",
+      "context_url": "https://open.spotify.com/playlist/7rIKNRccpF2uPdQezPFMRv",
+      "playlist_id": "7rIKNRccpF2uPdQezPFMRv",
+      "playlist_name": "Ibiza Sonica",
+      "playlist_uri": "spotify:playlist:7rIKNRccpF2uPdQezPFMRv",
+      "playlist_url": "https://open.spotify.com/playlist/7rIKNRccpF2uPdQezPFMRv"
+    },
+    {
+      "track": "SFJ, SHOLTO, David Bardon — Shinobi",
+      "artist": "SFJ, SHOLTO, David Bardon",
+      "title": "Shinobi",
+      "album": "Shinobi",
+      "uri": "spotify:track:3dRJ6TwUGb4UKgLZCtOCqD",
+      "url": "https://open.spotify.com/track/3dRJ6TwUGb4UKgLZCtOCqD",
+      "artist_ids": [
+        "1GliBW2AkFjOngDIpVCYpd",
+        "7ExeVJhe1xFgmfbrag2v0u",
+        "1z6qmzbLveW989mKinmUXt"
+      ],
+      "played_at_utc": "2026-11-28 12:26:54Z",
+      "played_at_local": "2026-11-28 09:26:54 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Cam Cole — Feeling Me Now",
+      "artist": "Cam Cole",
+      "title": "Feeling Me Now",
+      "album": "Lost In Creation",
+      "uri": "spotify:track:32mfDs1BUQNABTEL2B4wuo",
+      "url": "https://open.spotify.com/track/32mfDs1BUQNABTEL2B4wuo",
+      "artist_ids": [
+        "0US6t3wOzabccOupxTHl2S"
+      ],
+      "played_at_utc": "2026-11-28 12:23:29Z",
+      "played_at_local": "2026-11-28 09:23:29 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — A Good Woman Is Hard To Find",
+      "artist": "Morphine",
+      "title": "A Good Woman Is Hard To Find",
+      "album": "The Night",
+      "uri": "spotify:track:5f2SRcyQaNIBPXMtngcWiu",
+      "url": "https://open.spotify.com/track/5f2SRcyQaNIBPXMtngcWiu",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-11-28 12:15:40Z",
+      "played_at_local": "2026-11-28 09:15:40 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Cocoon",
+      "artist": "Morphine",
+      "title": "Cocoon",
+      "album": "Cocoon",
+      "uri": "spotify:track:7nLTYVQ90X184WcZxpkG2d",
+      "url": "https://open.spotify.com/track/7nLTYVQ90X184WcZxpkG2d",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-11-28 12:11:30Z",
+      "played_at_local": "2026-11-28 09:11:30 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Spaceman Charm",
+      "artist": "Morphine",
+      "title": "Spaceman Charm",
+      "album": "Spaceman Charm",
+      "uri": "spotify:track:0zwSBTwgTBfFkkgPR3QJq0",
+      "url": "https://open.spotify.com/track/0zwSBTwgTBfFkkgPR3QJq0",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-11-28 12:07:40Z",
+      "played_at_local": "2026-11-28 09:07:40 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Radiohead — I Will",
+      "artist": "Radiohead",
+      "title": "I Will",
+      "album": "Hail To the Thief",
+      "uri": "spotify:track:6GMGuW9ne8D3CvjkJoKJeg",
+      "url": "https://open.spotify.com/track/6GMGuW9ne8D3CvjkJoKJeg",
+      "artist_ids": [
+        "4Z8W4fKeB5YxbusRsdQVPb"
+      ],
+      "played_at_utc": "2026-11-27 00:23:26Z",
+      "played_at_local": "2026-11-26 21:23:26 -03",
+      "local_hour": 21,
+      "weekday": 3,
+      "context_type": "album",
+      "context_uri": "spotify:album:5mzoI3VH0ZWk1pLFR6RoYy",
+      "context_url": "https://open.spotify.com/album/5mzoI3VH0ZWk1pLFR6RoYy"
+    },
     {
       "track": "Radiohead — There, There",
       "artist": "Radiohead",
@@ -16601,6 +16756,12 @@
       "name": "Calming Sleep Music ",
       "uri": "spotify:playlist:6X7wz4cCUBR6p68mzM7mZ4",
       "url": "https://open.spotify.com/playlist/6X7wz4cCUBR6p68mzM7mZ4"
+    },
+    "7rIKNRccpF2uPdQezPFMRv": {
+      "id": "7rIKNRccpF2uPdQezPFMRv",
+      "name": "Ibiza Sonica",
+      "uri": "spotify:playlist:7rIKNRccpF2uPdQezPFMRv",
+      "url": "https://open.spotify.com/playlist/7rIKNRccpF2uPdQezPFMRv"
     }
   }
 }
