@@ -1,8 +1,8 @@
 {
-  "report_generated_utc": "2026-11-28 16:58:28Z",
+  "report_generated_utc": "2026-11-28 23:45:10Z",
   "status": "IDLE",
-  "last_track": "Gui Boratto — Too Late",
-  "last_played_utc": "2026-11-28 12:57:52Z",
+  "last_track": "Soundgarden — Zero Chance",
+  "last_played_utc": "2026-11-28 23:35:04Z",
   "sitrep": "AMBER",
   "artist_genre_cache": {
     "2MvVPVskst6WSd1JWA5311": [
@@ -2019,9 +2019,63 @@
       "modern blues"
     ]
   },
-  "last_successful_report": "SPOTIFY TELEMETRY — CLI FEED (Spotify ©)\n------------------------------------------------------------\nTelemetry source          : Spotify Developer Platform — Playback Telemetry ©\nAcquisition mode          : OAuth2 / automated workflow\nSnapshot type             : Historical playback telemetry + live signal\nObservation window        : 00:30:00\n------------------------------------------------------------\nLAST PLAYED SONG\n------------------------------------------------------------\nTrack                     : Gui Boratto — Too Late\nArtist                    : Gui Boratto\nTitle                     : Too Late\nAlbum                     : Abaporu\nSpotify URI               : spotify:track:5oqlHevgKZscodPjh0WgR2\nSpotify URL               : https://open.spotify.com/track/5oqlHevgKZscodPjh0WgR2\n------------------------------------------------------------\nPlayed at (UTC)           : 2026-11-28 12:57:52Z\nPlayed at (local)         : 2026-11-28 09:57:52 -03\nLocal hour                : 09:00\nDaypart                   : MORNING\nTime since play           : 04:00:37\nGap from previous play    : 00:11:49\n------------------------------------------------------------\nPrevious song             : Steve Mac, Paul Harris — You - FPS Remix\nSame artist as previous   : NO\nSame track as previous    : NO\nTrack plays (retained)    : 1\nArtist plays (retained)   : 1\nHistorical source         : Spotify recently-played + persistent journal\n------------------------------------------------------------\nRECENT PLAYBACK HISTORY\n------------------------------------------------------------\nPrevious track #1         : Steve Mac, Paul Harris — You - FPS Remix | 2026-11-28 09:46:03 -03\nPrevious track #2         : SFJ, SHOLTO, David Bardon — Shinobi | 2026-11-28 09:26:54 -03\nPrevious track #3         : Cam Cole — Feeling Me Now | 2026-11-28 09:23:29 -03\nPrevious track #4         : Morphine — A Good Woman Is Hard To Find | 2026-11-28 09:15:40 -03\nPrevious track #5         : Morphine — Cocoon | 2026-11-28 09:11:30 -03\nPrevious track #6         : Morphine — Spaceman Charm | 2026-11-28 09:07:40 -03\nPrevious track #7         : Radiohead — I Will | 2026-11-26 21:23:26 -03\nPrevious track #8         : Radiohead — There, There | 2026-11-26 20:58:16 -03\nPrevious track #9         : Radiohead — The Gloaming | 2026-11-26 20:52:52 -03\nPrevious track #10        : Radiohead — Where I End and You Begin | 2026-11-26 20:47:06 -03\nPrevious track #11        : Radiohead — Go To Sleep | 2026-11-26 20:42:37 -03\nPrevious track #12        : The Chemical Brothers, Q-Tip — Go | 2026-11-23 14:30:03 -03\nPrevious track #13        : Radiohead — Paranoid Android | 2026-11-22 05:41:10 -03\nPrevious track #14        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-22 04:09:49 -03\nPrevious track #15        : Limp Bizkit — Nookie | 2026-11-20 21:11:40 -03\nPrevious track #16        : Linkin Park — By Myself | 2026-11-20 20:53:10 -03\nPrevious track #17        : Rage Against The Machine — Wake Up | 2026-11-20 20:47:23 -03\nPrevious track #18        : Rage Against The Machine — Killing In the Name | 2026-11-20 17:51:46 -03\nPrevious track #19        : Rage Against The Machine — Bombtrack | 2026-11-20 16:22:43 -03\nPrevious track #20        : Kyuss — Demon Cleaner | 2026-11-20 16:18:30 -03\nPrevious track #21        : Gruntruck — Crazy Love | 2026-11-20 15:19:59 -03\nPrevious track #22        : Helmet — Exactly What You Wanted | 2026-11-20 15:14:27 -03\nPrevious track #23        : Mother Love Bone — Hold Your Head Up | 2026-11-20 15:11:02 -03\nPrevious track #24        : Silverchair — Leave Me Out | 2026-11-20 15:05:46 -03\nPrevious track #25        : Porno for Pyros — Pets | 2026-11-20 15:02:46 -03\nPrevious track #26        : Gruntruck — Machine Action | 2026-11-20 14:53:14 -03\nPrevious track #27        : Mad Season — Lifeless Dead | 2026-11-20 14:46:59 -03\nPrevious track #28        : Mother Love Bone — These R No Blues | 2026-11-20 14:42:15 -03\nPrevious track #29        : Helmet — Unsung | 2026-11-20 14:39:12 -03\nPrevious track #30        : Soundgarden — Birth Ritual | 2026-11-20 14:08:40 -03\nPrevious track #31        : Local H — High-Fiving MF | 2026-11-20 14:02:38 -03\nPrevious track #32        : Mad Season — Locomotive | 2026-11-20 13:57:14 -03\nPrevious track #33        : Helmet — Biscuits For Smut | 2026-11-20 13:52:45 -03\nPrevious track #34        : Silverchair — Shade | 2026-11-20 13:49:56 -03\nPrevious track #35        : Soundgarden — Pretty Noose | 2026-11-20 13:45:57 -03\nPrevious track #36        : Mother Love Bone — Chloe Dancer/Crown Of Thorns | 2026-11-20 13:41:49 -03\nPrevious track #37        : Second Coming — Soft | 2026-11-20 13:33:31 -03\nPrevious track #38        : Jane's Addiction — Then She Did... | 2026-11-20 13:29:21 -03\nPrevious track #39        : Seven Mary Three — Cumbersome | 2026-11-20 13:21:04 -03\nPrevious track #40        : Purple Holiday — Light Rays | 2026-11-20 13:17:41 -03\n------------------------------------------------------------\nLAST KNOWN PLAYLISTS\n------------------------------------------------------------\nLast playlist             : Ibiza Sonica\nContext observed (local)  : 2026-11-28 09:57:52 -03\nTrack observed in context : Gui Boratto — Too Late\nSpotify playlist URI      : spotify:playlist:7rIKNRccpF2uPdQezPFMRv\nSpotify playlist URL      : https://open.spotify.com/playlist/7rIKNRccpF2uPdQezPFMRv\n------------------------------------------------------------\nPrevious playlist #1      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03\nPrevious playlist #2      : N/A | 2026-11-20 16:18:30 -03\nPrevious playlist #3      : Calming Sleep Music  | 2026-11-20 13:17:41 -03\nPrevious playlist #4      : N/A | 2026-11-20 13:17:11 -03\nPrevious playlist #5      : Calming Sleep Music  | 2026-11-19 03:25:31 -03\nPrevious playlist #6      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03\nPrevious playlist #7      : N/A | 2026-10-22 06:23:12 -03\nPrevious playlist #8      : Homeland (TV Series) Jazz Collection | 2026-10-21 13:07:48 -03\nPrevious playlist #9      : N/A | 2026-09-26 21:36:29 -03\n------------------------------------------------------------\nLAST KNOWN PLAYBACK CONTEXT\n------------------------------------------------------------\nLast known device type    : Computer\nLast known device name    : Felipe’s MacBook Air Silicon\nLast known volume         : 90%\nVolume telemetry          : OK\nVolume bar                : ▁▁▂▃▃▄▅▅▆▇▇\nContext observed (UTC)    : 2026-11-14 20:47:09Z\n------------------------------------------------------------\nPLAYBACK BEHAVIOUR ANALYTICS (7d history)\n------------------------------------------------------------\nObserved events           : 15\nUnique tracks             : 15\nUnique artists            : 8\nReplay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%\nArtist diversity          : ██████████░░░░░░░░  53.3%\nDominant artist           : Radiohead\nDominant artist share     : ███████░░░░░░░░░░░  40.0%\nArtist switch ratio       : ██████████░░░░░░░░  57.1%\nLongest artist streak     : Radiohead × 5\n------------------------------------------------------------\nDAYPART DISTRIBUTION (7d history)\n------------------------------------------------------------\nNight      00–06           : ██░░░░░░░░░░░░░░░░   13.3%\nMorning    06–12           : ████████░░░░░░░░░░   46.7%\nAfternoon  12–18           : █░░░░░░░░░░░░░░░░░    6.7%\nEvening    18–24           : ██████░░░░░░░░░░░░   33.3%\nDominant period           : MORNING\n------------------------------------------------------------\nTEMPORAL PLAYBACK ANALYSIS (7d history)\n------------------------------------------------------------\nHistory first play (7d)   : 2026-11-22 07:09:49Z\nHistory last play (7d)    : 2026-11-28 12:57:52Z\nObserved time span        : 149:48:03\nMean inter-play gap       : 10:42:00\nMedian inter-play gap     : 00:09:49\nLongest inactivity gap    : 78:12:34\nListening intensity       : 0.10 tracks/hour\n------------------------------------------------------------\nLISTENING HOURS (local time)\n------------------------------------------------------------\nLocal timezone            : America/Santiago\nPeak hour (24h)           : 09:00\nPeak hour (7d)            : 09:00\nHeatmap (24h)             :          █              \nHeatmap (7d)              :     ▁▁   █    ▁     ▅▁  \n------------------------------------------------------------\nWEEK ACTIVITY (7d history)\n------------------------------------------------------------\nActivity (Mon→Sun)        : ▁  ▆ █▂\nDay order                 : Mon Tue Wed Thu Fri Sat Sun\nActivity trend (30d)      : █▅ ▁ ▁  ▁ ▃▁▂ ▁▃   ▄ ▄     ▁ ▁\nTrend order               : oldest → newest\n------------------------------------------------------------\nWEEKLY HOUR MATRIX (7d history)\n------------------------------------------------------------\nMon                       :               █         \nTue                       :                         \nWed                       :                         \nThu                       :                     █▂  \nFri                       :                         \nSat                       :          █              \nSun                       :     ██                  \nHour axis                 : 00      06      12      18     23\n------------------------------------------------------------\nDAILY SPOTIFY SITREP\n------------------------------------------------------------\nTracks played (last 24h)  : 7\nDominant artist           : Morphine\nListening pattern         : Light activity\nDaily activity status     : LOW\n------------------------------------------------------------\nWEEKLY CADENCE SUMMARY\n------------------------------------------------------------\nWeek window (UTC)         : 2026-11-21 16:58:28Z → 2026-11-28 16:58:28Z\nTracks played (7d)        : 15\nDominant artist           : Radiohead\nCadence classification    : MEDIUM\n------------------------------------------------------------\nSESSION ESTIMATES (inferred)\n------------------------------------------------------------\nSession gap threshold     : 25 minutes\nSessions (24h)            : 1\nSessions (7d)             : 6\nAvg inter-play gap        : 10:42:00\n------------------------------------------------------------\nGENRE INTEL (inferred)\n------------------------------------------------------------\nTop genres (24h)          : indie jazz(3) | nu jazz(2) | ambient jazz(1) | blues rock(1) | funky house(1) | jazz house(1)\nTop genres (7d)           : alternative rock(6) | art rock(6) | indie jazz(3) | ambient jazz(2) | nu jazz(2) | alternative dance(1)\nArtist lookups (this run) : 7 (cached)\n------------------------------------------------------------\nCHANGE TELEMETRY\n------------------------------------------------------------\nTrack transition          : Radiohead — There, There → Gui Boratto — Too Late\nPlayback timestamp Δ      : 2026-11-26 23:58:16Z → 2026-11-28 12:57:52Z\nState transition          : NO CHANGE\nTelemetry interval        : 08:55:14\n------------------------------------------------------------\nHISTORICAL DATA COVERAGE\n------------------------------------------------------------\nEvents retained           : 874\nOldest retained event     : 2026-08-13 11:54:14 -04\nNewest retained event     : 2026-11-28 09:57:52 -03\nEvents (24h)              : 7\nEvents (7d)               : 15\nEvents (30d)              : 350\nPlaylist contexts retained: 184\nStorage mode              : PERSISTENT LOCAL JOURNAL\nDeduplication             : played_at + track URI\n------------------------------------------------------------\nAPI / AUTHORIZATION TELEMETRY\n------------------------------------------------------------\nAPI response class        : 204 NO CONTENT\nAPI condition             : NORMAL\nAuthorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY\nPlayer endpoint           : 204 NO CONTENT\n------------------------------------------------------------\nDATA INTEGRITY\n------------------------------------------------------------\nData integrity            : OK\nConfidence level          : HIGH\n------------------------------------------------------------\nAUTHORIZATION WATCH\n------------------------------------------------------------\nClient ID state           : CONFIGURED\nClient secret state       : CONFIGURED\nRefresh token state       : PASSING\nUser action required      : NO\nSecret to update          : NONE\nRecovery repository       : felipealfonsog/felipealfonsog.github.io\nRecovery workflow         : update-spotify-callback.yml\nCallback page             : https://felipealfonsog.github.io/spotify-callback.html\nRecovery procedure        : NOT REQUIRED\n------------------------------------------------------------\nReport generated (UTC)    : 2026-11-28 16:58:28Z",
-  "last_successful_report_utc": "2026-11-28 16:58:28Z",
+  "last_successful_report": "SPOTIFY TELEMETRY — CLI FEED (Spotify ©)\n------------------------------------------------------------\nTelemetry source          : Spotify Developer Platform — Playback Telemetry ©\nAcquisition mode          : OAuth2 / automated workflow\nSnapshot type             : Historical playback telemetry + live signal\nObservation window        : 00:30:00\n------------------------------------------------------------\nLAST PLAYED SONG\n------------------------------------------------------------\nTrack                     : Soundgarden — Zero Chance\nArtist                    : Soundgarden\nTitle                     : Zero Chance\nAlbum                     : Down On The Upside\nSpotify URI               : spotify:track:2E7EVzgwxA6PtmBIXeaiV7\nSpotify URL               : https://open.spotify.com/track/2E7EVzgwxA6PtmBIXeaiV7\n------------------------------------------------------------\nPlayed at (UTC)           : 2026-11-28 23:35:04Z\nPlayed at (local)         : 2026-11-28 20:35:04 -03\nLocal hour                : 20:00\nDaypart                   : EVENING\nTime since play           : 00:10:07\nGap from previous play    : 00:04:19\n------------------------------------------------------------\nPrevious song             : Soundgarden — Rhinosaur\nSame artist as previous   : YES\nSame track as previous    : NO\nTrack plays (retained)    : 3\nArtist plays (retained)   : 57\nHistorical source         : Spotify recently-played + persistent journal\n------------------------------------------------------------\nRECENT PLAYBACK HISTORY\n------------------------------------------------------------\nPrevious track #1         : Soundgarden — Rhinosaur | 2026-11-28 20:30:45 -03\nPrevious track #2         : Soundgarden — Pretty Noose | 2026-11-28 20:27:31 -03\nPrevious track #3         : Gui Boratto — Too Late | 2026-11-28 09:57:52 -03\nPrevious track #4         : Steve Mac, Paul Harris — You - FPS Remix | 2026-11-28 09:46:03 -03\nPrevious track #5         : SFJ, SHOLTO, David Bardon — Shinobi | 2026-11-28 09:26:54 -03\nPrevious track #6         : Cam Cole — Feeling Me Now | 2026-11-28 09:23:29 -03\nPrevious track #7         : Morphine — A Good Woman Is Hard To Find | 2026-11-28 09:15:40 -03\nPrevious track #8         : Morphine — Cocoon | 2026-11-28 09:11:30 -03\nPrevious track #9         : Morphine — Spaceman Charm | 2026-11-28 09:07:40 -03\nPrevious track #10        : Radiohead — I Will | 2026-11-26 21:23:26 -03\nPrevious track #11        : Radiohead — There, There | 2026-11-26 20:58:16 -03\nPrevious track #12        : Radiohead — The Gloaming | 2026-11-26 20:52:52 -03\nPrevious track #13        : Radiohead — Where I End and You Begin | 2026-11-26 20:47:06 -03\nPrevious track #14        : Radiohead — Go To Sleep | 2026-11-26 20:42:37 -03\nPrevious track #15        : The Chemical Brothers, Q-Tip — Go | 2026-11-23 14:30:03 -03\nPrevious track #16        : Radiohead — Paranoid Android | 2026-11-22 05:41:10 -03\nPrevious track #17        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-22 04:09:49 -03\nPrevious track #18        : Limp Bizkit — Nookie | 2026-11-20 21:11:40 -03\nPrevious track #19        : Linkin Park — By Myself | 2026-11-20 20:53:10 -03\nPrevious track #20        : Rage Against The Machine — Wake Up | 2026-11-20 20:47:23 -03\nPrevious track #21        : Rage Against The Machine — Killing In the Name | 2026-11-20 17:51:46 -03\nPrevious track #22        : Rage Against The Machine — Bombtrack | 2026-11-20 16:22:43 -03\nPrevious track #23        : Kyuss — Demon Cleaner | 2026-11-20 16:18:30 -03\nPrevious track #24        : Gruntruck — Crazy Love | 2026-11-20 15:19:59 -03\nPrevious track #25        : Helmet — Exactly What You Wanted | 2026-11-20 15:14:27 -03\nPrevious track #26        : Mother Love Bone — Hold Your Head Up | 2026-11-20 15:11:02 -03\nPrevious track #27        : Silverchair — Leave Me Out | 2026-11-20 15:05:46 -03\nPrevious track #28        : Porno for Pyros — Pets | 2026-11-20 15:02:46 -03\nPrevious track #29        : Gruntruck — Machine Action | 2026-11-20 14:53:14 -03\nPrevious track #30        : Mad Season — Lifeless Dead | 2026-11-20 14:46:59 -03\nPrevious track #31        : Mother Love Bone — These R No Blues | 2026-11-20 14:42:15 -03\nPrevious track #32        : Helmet — Unsung | 2026-11-20 14:39:12 -03\nPrevious track #33        : Soundgarden — Birth Ritual | 2026-11-20 14:08:40 -03\nPrevious track #34        : Local H — High-Fiving MF | 2026-11-20 14:02:38 -03\nPrevious track #35        : Mad Season — Locomotive | 2026-11-20 13:57:14 -03\nPrevious track #36        : Helmet — Biscuits For Smut | 2026-11-20 13:52:45 -03\nPrevious track #37        : Silverchair — Shade | 2026-11-20 13:49:56 -03\nPrevious track #38        : Soundgarden — Pretty Noose | 2026-11-20 13:45:57 -03\nPrevious track #39        : Mother Love Bone — Chloe Dancer/Crown Of Thorns | 2026-11-20 13:41:49 -03\nPrevious track #40        : Second Coming — Soft | 2026-11-20 13:33:31 -03\n------------------------------------------------------------\nLAST KNOWN PLAYLISTS\n------------------------------------------------------------\nLast playlist             : Ibiza Sonica\nContext observed (local)  : 2026-11-28 09:57:52 -03\nTrack observed in context : Gui Boratto — Too Late\nSpotify playlist URI      : spotify:playlist:7rIKNRccpF2uPdQezPFMRv\nSpotify playlist URL      : https://open.spotify.com/playlist/7rIKNRccpF2uPdQezPFMRv\n------------------------------------------------------------\nPrevious playlist #1      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03\nPrevious playlist #2      : N/A | 2026-11-20 16:18:30 -03\nPrevious playlist #3      : Calming Sleep Music  | 2026-11-20 13:17:41 -03\nPrevious playlist #4      : N/A | 2026-11-20 13:17:11 -03\nPrevious playlist #5      : Calming Sleep Music  | 2026-11-19 03:25:31 -03\nPrevious playlist #6      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03\nPrevious playlist #7      : N/A | 2026-10-22 06:23:12 -03\nPrevious playlist #8      : Homeland (TV Series) Jazz Collection | 2026-10-21 13:07:48 -03\nPrevious playlist #9      : N/A | 2026-09-26 21:36:29 -03\n------------------------------------------------------------\nLAST KNOWN PLAYBACK CONTEXT\n------------------------------------------------------------\nLast known device type    : Computer\nLast known device name    : Felipe’s MacBook Air Silicon\nLast known volume         : 90%\nVolume telemetry          : IDLE (session present, no playback)\nVolume bar                : ▁▁▂▃▃▄▅▅▆▇▇\nContext observed (UTC)    : 2026-11-28 23:45:10Z\n------------------------------------------------------------\nPLAYBACK BEHAVIOUR ANALYTICS (7d history)\n------------------------------------------------------------\nObserved events           : 18\nUnique tracks             : 18\nUnique artists            : 9\nReplay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%\nArtist diversity          : █████████░░░░░░░░░  50.0%\nDominant artist           : Radiohead\nDominant artist share     : ██████░░░░░░░░░░░░  33.3%\nArtist switch ratio       : ██████████░░░░░░░░  52.9%\nLongest artist streak     : Radiohead × 5\n------------------------------------------------------------\nDAYPART DISTRIBUTION (7d history)\n------------------------------------------------------------\nNight      00–06           : ██░░░░░░░░░░░░░░░░   11.1%\nMorning    06–12           : ███████░░░░░░░░░░░   38.9%\nAfternoon  12–18           : █░░░░░░░░░░░░░░░░░    5.6%\nEvening    18–24           : ████████░░░░░░░░░░   44.4%\nDominant period           : EVENING\n------------------------------------------------------------\nTEMPORAL PLAYBACK ANALYSIS (7d history)\n------------------------------------------------------------\nHistory first play (7d)   : 2026-11-22 07:09:49Z\nHistory last play (7d)    : 2026-11-28 23:35:04Z\nObserved time span        : 160:25:15\nMean inter-play gap       : 09:26:11\nMedian inter-play gap     : 00:07:49\nLongest inactivity gap    : 78:12:34\nListening intensity       : 0.11 tracks/hour\n------------------------------------------------------------\nLISTENING HOURS (local time)\n------------------------------------------------------------\nLocal timezone            : America/Santiago\nPeak hour (24h)           : 09:00\nPeak hour (7d)            : 09:00\nHeatmap (24h)             :          █          ▃   \nHeatmap (7d)              :     ▁▁   █    ▁     █▁  \n------------------------------------------------------------\nWEEK ACTIVITY (7d history)\n------------------------------------------------------------\nActivity (Mon→Sun)        : ▁  ▄ █▂\nDay order                 : Mon Tue Wed Thu Fri Sat Sun\nActivity trend (30d)      : █▅ ▁ ▁  ▁ ▃▁▂ ▁▃   ▄ ▄     ▁ ▁\nTrend order               : oldest → newest\n------------------------------------------------------------\nWEEKLY HOUR MATRIX (7d history)\n------------------------------------------------------------\nMon                       :               █         \nTue                       :                         \nWed                       :                         \nThu                       :                     █▂  \nFri                       :                         \nSat                       :          █          ▃   \nSun                       :     ██                  \nHour axis                 : 00      06      12      18     23\n------------------------------------------------------------\nDAILY SPOTIFY SITREP\n------------------------------------------------------------\nTracks played (last 24h)  : 10\nDominant artist           : Soundgarden\nListening pattern         : Regular cadence\nDaily activity status     : MEDIUM\n------------------------------------------------------------\nWEEKLY CADENCE SUMMARY\n------------------------------------------------------------\nWeek window (UTC)         : 2026-11-21 23:45:10Z → 2026-11-28 23:45:10Z\nTracks played (7d)        : 18\nDominant artist           : Radiohead\nCadence classification    : MEDIUM\n------------------------------------------------------------\nSESSION ESTIMATES (inferred)\n------------------------------------------------------------\nSession gap threshold     : 25 minutes\nSessions (24h)            : 2\nSessions (7d)             : 7\nAvg inter-play gap        : 09:26:11\n------------------------------------------------------------\nGENRE INTEL (inferred)\n------------------------------------------------------------\nTop genres (24h)          : grunge(3) | hard rock(3) | indie jazz(3) | post-grunge(3) | nu jazz(2) | ambient jazz(1)\nTop genres (7d)           : alternative rock(6) | art rock(6) | grunge(3) | hard rock(3) | indie jazz(3) | post-grunge(3)\nArtist lookups (this run) : 0 (cached)\n------------------------------------------------------------\nCHANGE TELEMETRY\n------------------------------------------------------------\nTrack transition          : Gui Boratto — Too Late → Soundgarden — Zero Chance\nPlayback timestamp Δ      : 2026-11-28 12:57:52Z → 2026-11-28 23:35:04Z\nState transition          : NO CHANGE\nTelemetry interval        : 06:46:43\n------------------------------------------------------------\nHISTORICAL DATA COVERAGE\n------------------------------------------------------------\nEvents retained           : 877\nOldest retained event     : 2026-08-13 11:54:14 -04\nNewest retained event     : 2026-11-28 20:35:04 -03\nEvents (24h)              : 10\nEvents (7d)               : 18\nEvents (30d)              : 343\nPlaylist contexts retained: 184\nStorage mode              : PERSISTENT LOCAL JOURNAL\nDeduplication             : played_at + track URI\n------------------------------------------------------------\nAPI / AUTHORIZATION TELEMETRY\n------------------------------------------------------------\nAPI response class        : 200 OK\nAPI condition             : NORMAL\nAuthorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY\nPlayer endpoint           : 200 OK\n------------------------------------------------------------\nDATA INTEGRITY\n------------------------------------------------------------\nData integrity            : OK\nConfidence level          : HIGH\n------------------------------------------------------------\nAUTHORIZATION WATCH\n------------------------------------------------------------\nClient ID state           : CONFIGURED\nClient secret state       : CONFIGURED\nRefresh token state       : PASSING\nUser action required      : NO\nSecret to update          : NONE\nRecovery repository       : felipealfonsog/felipealfonsog.github.io\nRecovery workflow         : update-spotify-callback.yml\nCallback page             : https://felipealfonsog.github.io/spotify-callback.html\nRecovery procedure        : NOT REQUIRED\n------------------------------------------------------------\nReport generated (UTC)    : 2026-11-28 23:45:10Z",
+  "last_successful_report_utc": "2026-11-28 23:45:10Z",
   "recent_playback_history": [
+    {
+      "track": "Soundgarden — Zero Chance",
+      "artist": "Soundgarden",
+      "title": "Zero Chance",
+      "album": "Down On The Upside",
+      "uri": "spotify:track:2E7EVzgwxA6PtmBIXeaiV7",
+      "url": "https://open.spotify.com/track/2E7EVzgwxA6PtmBIXeaiV7",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-11-28 23:35:04Z",
+      "played_at_local": "2026-11-28 20:35:04 -03",
+      "local_hour": 20,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Soundgarden — Rhinosaur",
+      "artist": "Soundgarden",
+      "title": "Rhinosaur",
+      "album": "Down On The Upside",
+      "uri": "spotify:track:4XJq0ehSP5HXTUun2m4njP",
+      "url": "https://open.spotify.com/track/4XJq0ehSP5HXTUun2m4njP",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-11-28 23:30:45Z",
+      "played_at_local": "2026-11-28 20:30:45 -03",
+      "local_hour": 20,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Soundgarden — Pretty Noose",
+      "artist": "Soundgarden",
+      "title": "Pretty Noose",
+      "album": "Down On The Upside",
+      "uri": "spotify:track:6ZzeXWwDvMzrgCWt9RwBj1",
+      "url": "https://open.spotify.com/track/6ZzeXWwDvMzrgCWt9RwBj1",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-11-28 23:27:31Z",
+      "played_at_local": "2026-11-28 20:27:31 -03",
+      "local_hour": 20,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
     {
       "track": "Gui Boratto — Too Late",
       "artist": "Gui Boratto",
@@ -2790,98 +2844,32 @@
       "playlist_name": "N/A",
       "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
       "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Jane's Addiction — Then She Did...",
-      "artist": "Jane's Addiction",
-      "title": "Then She Did...",
-      "album": "Ritual De Lo Habitual",
-      "uri": "spotify:track:6Y8eB9Qcami03h8TcKnh0V",
-      "url": "https://open.spotify.com/track/6Y8eB9Qcami03h8TcKnh0V",
-      "artist_ids": [
-        "02NfyD6AlLA12crYzw5YcR"
-      ],
-      "played_at_utc": "2026-11-20 16:29:21Z",
-      "played_at_local": "2026-11-20 13:29:21 -03",
-      "local_hour": 13,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Seven Mary Three — Cumbersome",
-      "artist": "Seven Mary Three",
-      "title": "Cumbersome",
-      "album": "American Standard",
-      "uri": "spotify:track:6u1yKoh00WaoSpNp46RzKF",
-      "url": "https://open.spotify.com/track/6u1yKoh00WaoSpNp46RzKF",
-      "artist_ids": [
-        "2zsLaQhHFdQPdFXqG1nRmM"
-      ],
-      "played_at_utc": "2026-11-20 16:21:04Z",
-      "played_at_local": "2026-11-20 13:21:04 -03",
-      "local_hour": 13,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Purple Holiday — Light Rays",
-      "artist": "Purple Holiday",
-      "title": "Light Rays",
-      "album": "Light Rays",
-      "uri": "spotify:track:4DOtLT8ootj7e5cOLIJn6h",
-      "url": "https://open.spotify.com/track/4DOtLT8ootj7e5cOLIJn6h",
-      "artist_ids": [
-        "41ZgpkCgDfKPg0f59pnSNg"
-      ],
-      "played_at_utc": "2026-11-20 16:17:41Z",
-      "played_at_local": "2026-11-20 13:17:41 -03",
-      "local_hour": 13,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:6X7wz4cCUBR6p68mzM7mZ4",
-      "context_url": "https://open.spotify.com/playlist/6X7wz4cCUBR6p68mzM7mZ4",
-      "playlist_id": "6X7wz4cCUBR6p68mzM7mZ4",
-      "playlist_name": "Calming Sleep Music ",
-      "playlist_uri": "spotify:playlist:6X7wz4cCUBR6p68mzM7mZ4",
-      "playlist_url": "https://open.spotify.com/playlist/6X7wz4cCUBR6p68mzM7mZ4"
     }
   ],
   "last_known_device_type": "Computer",
   "last_known_device_name": "Felipe’s MacBook Air Silicon",
   "last_known_volume_percent": 90,
-  "last_known_volume_telemetry": "OK",
+  "last_known_volume_telemetry": "IDLE (session present, no playback)",
   "historical_listening_snapshot": {
-    "captured_utc": "2026-11-28 16:58:28Z",
-    "week_window_utc": "2026-11-21 16:58:28Z → 2026-11-28 16:58:28Z",
-    "tracks_24h": 7,
-    "tracks_7d": 15,
-    "dominant_artist_24h": "Morphine",
+    "captured_utc": "2026-11-28 23:45:10Z",
+    "week_window_utc": "2026-11-21 23:45:10Z → 2026-11-28 23:45:10Z",
+    "tracks_24h": 10,
+    "tracks_7d": 18,
+    "dominant_artist_24h": "Soundgarden",
     "dominant_artist_7d": "Radiohead",
-    "listening_pattern_24h": "Light activity",
-    "activity_status_24h": "LOW",
+    "listening_pattern_24h": "Regular cadence",
+    "activity_status_24h": "MEDIUM",
     "cadence_7d": "MEDIUM",
     "local_timezone": "America/Santiago",
     "peak_hour_24h": "09:00",
     "peak_hour_7d": "09:00",
-    "heatmap_24h": "         █              ",
-    "heatmap_7d": "    ▁▁   █    ▁     ▅▁  ",
-    "sessions_24h": 1,
-    "sessions_7d": 6,
-    "avg_inter_play_gap_7d": "10:42:00",
-    "top_genres_24h": "indie jazz(3) | nu jazz(2) | ambient jazz(1) | blues rock(1) | funky house(1) | jazz house(1)",
-    "top_genres_7d": "alternative rock(6) | art rock(6) | indie jazz(3) | ambient jazz(2) | nu jazz(2) | alternative dance(1)"
+    "heatmap_24h": "         █          ▃   ",
+    "heatmap_7d": "    ▁▁   █    ▁     █▁  ",
+    "sessions_24h": 2,
+    "sessions_7d": 7,
+    "avg_inter_play_gap_7d": "09:26:11",
+    "top_genres_24h": "grunge(3) | hard rock(3) | indie jazz(3) | post-grunge(3) | nu jazz(2) | ambient jazz(1)",
+    "top_genres_7d": "alternative rock(6) | art rock(6) | grunge(3) | hard rock(3) | indie jazz(3) | post-grunge(3)"
   },
-  "last_known_device_captured_utc": "2026-11-14 20:47:09Z"
+  "last_known_device_captured_utc": "2026-11-28 23:45:10Z"
 }

@@ -1,8 +1,62 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-11-28 16:58:28Z",
+  "updated_utc": "2026-11-28 23:45:10Z",
   "events": [
+    {
+      "track": "Soundgarden — Zero Chance",
+      "artist": "Soundgarden",
+      "title": "Zero Chance",
+      "album": "Down On The Upside",
+      "uri": "spotify:track:2E7EVzgwxA6PtmBIXeaiV7",
+      "url": "https://open.spotify.com/track/2E7EVzgwxA6PtmBIXeaiV7",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-11-28 23:35:04Z",
+      "played_at_local": "2026-11-28 20:35:04 -03",
+      "local_hour": 20,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Soundgarden — Rhinosaur",
+      "artist": "Soundgarden",
+      "title": "Rhinosaur",
+      "album": "Down On The Upside",
+      "uri": "spotify:track:4XJq0ehSP5HXTUun2m4njP",
+      "url": "https://open.spotify.com/track/4XJq0ehSP5HXTUun2m4njP",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-11-28 23:30:45Z",
+      "played_at_local": "2026-11-28 20:30:45 -03",
+      "local_hour": 20,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Soundgarden — Pretty Noose",
+      "artist": "Soundgarden",
+      "title": "Pretty Noose",
+      "album": "Down On The Upside",
+      "uri": "spotify:track:6ZzeXWwDvMzrgCWt9RwBj1",
+      "url": "https://open.spotify.com/track/6ZzeXWwDvMzrgCWt9RwBj1",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-11-28 23:27:31Z",
+      "played_at_local": "2026-11-28 20:27:31 -03",
+      "local_hour": 20,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
     {
       "track": "Gui Boratto — Too Late",
       "artist": "Gui Boratto",
@@ -16431,6 +16485,16 @@
     }
   ],
   "playback_context": [
+    {
+      "captured_utc": "2026-11-28 23:45:10Z",
+      "is_playing": false,
+      "track": null,
+      "playback_state": "ONLINE (idle session)",
+      "device_type": "Computer",
+      "device_name": "Felipe’s MacBook Air Silicon",
+      "volume_percent": 90,
+      "volume_telemetry": "IDLE (session present, no playback)"
+    },
     {
       "captured_utc": "2026-11-15 01:59:02Z",
       "is_playing": false,
