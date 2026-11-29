@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-11-28 23:45:10Z",
+  "updated_utc": "2026-11-29 07:41:14Z",
   "events": [
+    {
+      "track": "Morphine — Spaceman Charm",
+      "artist": "Morphine",
+      "title": "Spaceman Charm",
+      "album": "Spaceman Charm",
+      "uri": "spotify:track:0zwSBTwgTBfFkkgPR3QJq0",
+      "url": "https://open.spotify.com/track/0zwSBTwgTBfFkkgPR3QJq0",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-11-29 01:58:20Z",
+      "played_at_local": "2026-11-28 22:58:20 -03",
+      "local_hour": 22,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
     {
       "track": "Soundgarden — Zero Chance",
       "artist": "Soundgarden",
@@ -16485,6 +16503,16 @@
     }
   ],
   "playback_context": [
+    {
+      "captured_utc": "2026-11-29 07:41:14Z",
+      "is_playing": false,
+      "track": null,
+      "playback_state": "OFFLINE (no active session)",
+      "device_type": null,
+      "device_name": null,
+      "volume_percent": null,
+      "volume_telemetry": "NO ACTIVE SESSION"
+    },
     {
       "captured_utc": "2026-11-28 23:45:10Z",
       "is_playing": false,
