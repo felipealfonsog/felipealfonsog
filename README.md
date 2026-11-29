@@ -1512,7 +1512,7 @@ Played at (UTC)           : 2026-11-29 01:58:20Z
 Played at (local)         : 2026-11-28 22:58:20 -03
 Local hour                : 22:00
 Daypart                   : EVENING
-Time since play           : 05:42:55
+Time since play           : 15:00:55
 Gap from previous play    : 02:23:16
 ------------------------------------------------------------
 Previous song             : Soundgarden — Zero Chance
@@ -1594,45 +1594,45 @@ Context observed (UTC)    : 2026-11-28 23:45:10Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 18
-Unique tracks             : 17
+Observed events           : 17
+Unique tracks             : 16
 Unique artists            : 8
-Replay ratio              : █░░░░░░░░░░░░░░░░░  5.6%
-Artist diversity          : ████████░░░░░░░░░░  44.4%
+Replay ratio              : █░░░░░░░░░░░░░░░░░  5.9%
+Artist diversity          : ████████░░░░░░░░░░  47.1%
 Dominant artist           : Radiohead
-Dominant artist share     : ██████░░░░░░░░░░░░  33.3%
-Artist switch ratio       : ██████████░░░░░░░░  52.9%
+Dominant artist share     : █████░░░░░░░░░░░░░  29.4%
+Artist switch ratio       : █████████░░░░░░░░░  50.0%
 Longest artist streak     : Radiohead × 5
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : █░░░░░░░░░░░░░░░░░    5.6%
-Morning    06–12           : ███████░░░░░░░░░░░   38.9%
-Afternoon  12–18           : █░░░░░░░░░░░░░░░░░    5.6%
-Evening    18–24           : █████████░░░░░░░░░   50.0%
+Night      00–06           : ░░░░░░░░░░░░░░░░░░    0.0%
+Morning    06–12           : ███████░░░░░░░░░░░   41.2%
+Afternoon  12–18           : █░░░░░░░░░░░░░░░░░    5.9%
+Evening    18–24           : ██████████░░░░░░░░   52.9%
 Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-11-22 08:41:10Z
+History first play (7d)   : 2026-11-23 17:30:03Z
 History last play (7d)    : 2026-11-29 01:58:20Z
-Observed time span        : 161:17:10
-Mean inter-play gap       : 09:29:15
-Median inter-play gap     : 00:07:49
+Observed time span        : 128:28:17
+Mean inter-play gap       : 08:01:46
+Median inter-play gap     : 00:06:48
 Longest inactivity gap    : 78:12:34
-Listening intensity       : 0.11 tracks/hour
+Listening intensity       : 0.13 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 09:00
+Peak hour (24h)           : 20:00
 Peak hour (7d)            : 09:00
-Heatmap (24h)             :          █          ▃ ▁ 
-Heatmap (7d)              :      ▁   █    ▁     █▁▁ 
+Heatmap (24h)             :                     █ ▃ 
+Heatmap (7d)              :          █    ▁     █▁▁ 
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : ▁  ▄ █▁
+Activity (Mon→Sun)        : ▁  ▄ █ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
 Activity trend (30d)      : █ ▂ ▂  ▂ ▄▁▃ ▁▅   ▆▁▆     ▁ ▂ 
 Trend order               : oldest → newest
@@ -1645,51 +1645,51 @@ Wed                       :
 Thu                       :                     █▂  
 Fri                       :                         
 Sat                       :          █          ▃ ▁ 
-Sun                       :      █                  
+Sun                       :                         
 Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 11
-Dominant artist           : Morphine
-Listening pattern         : Regular cadence
-Daily activity status     : MEDIUM
+Tracks played (last 24h)  : 4
+Dominant artist           : Soundgarden
+Listening pattern         : Light activity
+Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-22 07:41:14Z → 2026-11-29 07:41:14Z
-Tracks played (7d)        : 18
+Week window (UTC)         : 2026-11-22 16:59:14Z → 2026-11-29 16:59:14Z
+Tracks played (7d)        : 17
 Dominant artist           : Radiohead
 Cadence classification    : MEDIUM
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 3
-Sessions (7d)             : 7
-Avg inter-play gap        : 09:29:15
+Sessions (24h)            : 2
+Sessions (7d)             : 6
+Avg inter-play gap        : 08:01:46
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : grunge(3) | hard rock(3) | indie jazz(3) | post-grunge(3) | nu jazz(2) | ambient jazz(1)
-Top genres (7d)           : alternative rock(6) | art rock(6) | grunge(3) | hard rock(3) | indie jazz(3) | post-grunge(3)
+Top genres (24h)          : grunge(3) | hard rock(3) | post-grunge(3)
+Top genres (7d)           : alternative rock(5) | art rock(5) | grunge(3) | hard rock(3) | indie jazz(3) | post-grunge(3)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Soundgarden — Zero Chance → Morphine — Spaceman Charm
-Playback timestamp Δ      : 2026-11-28 23:35:04Z → 2026-11-29 01:58:20Z
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 07:56:05
+Telemetry interval        : 09:18:01
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 878
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-11-28 22:58:20 -03
-Events (24h)              : 11
-Events (7d)               : 18
-Events (30d)              : 319
+Events (24h)              : 4
+Events (7d)               : 17
+Events (30d)              : 253
 Playlist contexts retained: 184
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1718,7 +1718,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-11-29 07:41:14Z
+Report generated (UTC)    : 2026-11-29 16:59:14Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
