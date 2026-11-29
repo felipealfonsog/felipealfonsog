@@ -784,19 +784,19 @@ Presence Vector Telemetry — Remote Node
 ────────────────────────────────────────────
 region         : Santiago, Chile
 zone           : Santiago Centro
-location       : transit_corridor
-latitude       : -33.446612
-longitude      : -70.661199
-altitude       : 18 m
-gps_accuracy   : ±3.9 m
-heading        : 183°
-speed          : 5.9 km/h
-status         : in_transit
-phase          : evening
-local_time     : 20:06
+location       : pedestrian_axis
+latitude       : -33.438013
+longitude      : -70.647169
+altitude       : 28 m
+gps_accuracy   : ±7.6 m
+heading        : 81°
+speed          : 0.2 km/h
+status         : resting
+phase          : overnight
+local_time     : 01:37
 timezone       : America/Santiago
-signal         : stable
-updated_utc    : 2026-11-28 23:06:35 UTC
+signal         : nominal
+updated_utc    : 2026-11-29 04:37:34 UTC
 ```
 <!-- telemetry-presence:end -->
 
