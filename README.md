@@ -1512,7 +1512,7 @@ Played at (UTC)           : 2026-11-29 01:58:20Z
 Played at (local)         : 2026-11-28 22:58:20 -03
 Local hour                : 22:00
 Daypart                   : EVENING
-Time since play           : 15:00:55
+Time since play           : 22:29:27
 Gap from previous play    : 02:23:16
 ------------------------------------------------------------
 Previous song             : Soundgarden — Zero Chance
@@ -1625,9 +1625,9 @@ Listening intensity       : 0.13 tracks/hour
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 20:00
+Peak hour (24h)           : 22:00
 Peak hour (7d)            : 09:00
-Heatmap (24h)             :                     █ ▃ 
+Heatmap (24h)             :                       █ 
 Heatmap (7d)              :          █    ▁     █▁▁ 
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
@@ -1650,14 +1650,14 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 4
-Dominant artist           : Soundgarden
+Tracks played (last 24h)  : 1
+Dominant artist           : Morphine
 Listening pattern         : Light activity
 Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-22 16:59:14Z → 2026-11-29 16:59:14Z
+Week window (UTC)         : 2026-11-23 00:27:46Z → 2026-11-30 00:27:46Z
 Tracks played (7d)        : 17
 Dominant artist           : Radiohead
 Cadence classification    : MEDIUM
@@ -1665,13 +1665,13 @@ Cadence classification    : MEDIUM
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 2
+Sessions (24h)            : 1
 Sessions (7d)             : 6
 Avg inter-play gap        : 08:01:46
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : grunge(3) | hard rock(3) | post-grunge(3)
+Top genres (24h)          : N/A
 Top genres (7d)           : alternative rock(5) | art rock(5) | grunge(3) | hard rock(3) | indie jazz(3) | post-grunge(3)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
@@ -1680,16 +1680,16 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 09:18:01
+Telemetry interval        : 07:28:33
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 878
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-11-28 22:58:20 -03
-Events (24h)              : 4
+Events (24h)              : 1
 Events (7d)               : 17
-Events (30d)              : 253
+Events (30d)              : 249
 Playlist contexts retained: 184
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1718,7 +1718,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-11-29 16:59:14Z
+Report generated (UTC)    : 2026-11-30 00:27:46Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
