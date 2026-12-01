@@ -1501,69 +1501,69 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster
-Artist                    : Stone Temple Pilots
-Title                     : Trippin' on a Hole in a Paper Heart - 2021 Remaster
-Album                     : Tiny Music... Songs From The Vatican Gift Shop (Super Deluxe Edition) [2021 Remaster]
-Spotify URI               : spotify:track:58D5bEOZ2LTnrrZZG3QeDS
-Spotify URL               : https://open.spotify.com/track/58D5bEOZ2LTnrrZZG3QeDS
+Track                     : Soundgarden — Holy Water - Remastered 2016
+Artist                    : Soundgarden
+Title                     : Holy Water - Remastered 2016
+Album                     : Badmotorfinger (25th Anniversary Remaster)
+Spotify URI               : spotify:track:79gz4gtaK0iewV0EWxtGyB
+Spotify URL               : https://open.spotify.com/track/79gz4gtaK0iewV0EWxtGyB
 ------------------------------------------------------------
-Played at (UTC)           : 2026-12-01 02:28:30Z
-Played at (local)         : 2026-11-30 23:28:30 -03
-Local hour                : 23:00
-Daypart                   : EVENING
-Time since play           : 00:07:11
-Gap from previous play    : 00:04:23
+Played at (UTC)           : 2026-12-01 06:16:30Z
+Played at (local)         : 2026-12-01 03:16:30 -03
+Local hour                : 03:00
+Daypart                   : NIGHT
+Time since play           : 16:33:29
+Gap from previous play    : 03:48:00
 ------------------------------------------------------------
-Previous song             : Helmet — Tic
+Previous song             : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster
 Same artist as previous   : NO
 Same track as previous    : NO
 Track plays (retained)    : 1
-Artist plays (retained)   : 5
+Artist plays (retained)   : 61
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : Helmet — Tic | 2026-11-30 23:24:07 -03
-Previous track #2         : Soundgarden — Room A Thousand Years Wide - Remastered 2016 | 2026-11-30 23:16:02 -03
-Previous track #3         : Kyuss — Demon Cleaner | 2026-11-30 23:12:00 -03
-Previous track #4         : Jerry Cantrell — Anger Rising | 2026-11-30 23:06:52 -03
-Previous track #5         : Rage Against The Machine — Born of a Broken Man | 2026-11-30 22:57:58 -03
-Previous track #6         : Helmet — Wilma's Rainbow | 2026-11-30 22:53:21 -03
-Previous track #7         : Soundgarden — Bones Of Birds | 2026-11-30 22:49:10 -03
-Previous track #8         : Rage Against The Machine — Freedom | 2026-11-30 22:40:55 -03
-Previous track #9         : Rage Against The Machine — Freedom | 2026-11-30 22:33:56 -03
-Previous track #10        : Helmet — He Feels Bad | 2026-11-30 20:32:51 -03
-Previous track #11        : Incubus — 11 am | 2026-11-30 20:14:58 -03
-Previous track #12        : Tad — Just Bought the Farm | 2026-11-30 20:05:37 -03
-Previous track #13        : Rage Against The Machine — Bombtrack | 2026-11-30 19:49:01 -03
-Previous track #14        : John Coltrane — Blue World | 2026-11-30 19:44:41 -03
-Previous track #15        : Tomasz Stanko Quartet — Trista | 2026-11-30 00:21:47 -03
-Previous track #16        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-30 00:17:11 -03
-Previous track #17        : Soundgarden — Dusty | 2026-11-29 04:25:02 -03
-Previous track #18        : Morphine — Spaceman Charm | 2026-11-28 22:58:20 -03
-Previous track #19        : Soundgarden — Zero Chance | 2026-11-28 20:35:04 -03
-Previous track #20        : Soundgarden — Rhinosaur | 2026-11-28 20:30:45 -03
-Previous track #21        : Soundgarden — Pretty Noose | 2026-11-28 20:27:31 -03
-Previous track #22        : Gui Boratto — Too Late | 2026-11-28 09:57:52 -03
-Previous track #23        : Steve Mac, Paul Harris — You - FPS Remix | 2026-11-28 09:46:03 -03
-Previous track #24        : SFJ, SHOLTO, David Bardon — Shinobi | 2026-11-28 09:26:54 -03
-Previous track #25        : Cam Cole — Feeling Me Now | 2026-11-28 09:23:29 -03
-Previous track #26        : Morphine — A Good Woman Is Hard To Find | 2026-11-28 09:15:40 -03
-Previous track #27        : Morphine — Cocoon | 2026-11-28 09:11:30 -03
-Previous track #28        : Morphine — Spaceman Charm | 2026-11-28 09:07:40 -03
-Previous track #29        : Radiohead — I Will | 2026-11-26 21:23:26 -03
-Previous track #30        : Radiohead — There, There | 2026-11-26 20:58:16 -03
-Previous track #31        : Radiohead — The Gloaming | 2026-11-26 20:52:52 -03
-Previous track #32        : Radiohead — Where I End and You Begin | 2026-11-26 20:47:06 -03
-Previous track #33        : Radiohead — Go To Sleep | 2026-11-26 20:42:37 -03
-Previous track #34        : The Chemical Brothers, Q-Tip — Go | 2026-11-23 14:30:03 -03
-Previous track #35        : Radiohead — Paranoid Android | 2026-11-22 05:41:10 -03
-Previous track #36        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-22 04:09:49 -03
-Previous track #37        : Limp Bizkit — Nookie | 2026-11-20 21:11:40 -03
-Previous track #38        : Linkin Park — By Myself | 2026-11-20 20:53:10 -03
-Previous track #39        : Rage Against The Machine — Wake Up | 2026-11-20 20:47:23 -03
-Previous track #40        : Rage Against The Machine — Killing In the Name | 2026-11-20 17:51:46 -03
+Previous track #1         : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster | 2026-11-30 23:28:30 -03
+Previous track #2         : Helmet — Tic | 2026-11-30 23:24:07 -03
+Previous track #3         : Soundgarden — Room A Thousand Years Wide - Remastered 2016 | 2026-11-30 23:16:02 -03
+Previous track #4         : Kyuss — Demon Cleaner | 2026-11-30 23:12:00 -03
+Previous track #5         : Jerry Cantrell — Anger Rising | 2026-11-30 23:06:52 -03
+Previous track #6         : Rage Against The Machine — Born of a Broken Man | 2026-11-30 22:57:58 -03
+Previous track #7         : Helmet — Wilma's Rainbow | 2026-11-30 22:53:21 -03
+Previous track #8         : Soundgarden — Bones Of Birds | 2026-11-30 22:49:10 -03
+Previous track #9         : Rage Against The Machine — Freedom | 2026-11-30 22:40:55 -03
+Previous track #10        : Rage Against The Machine — Freedom | 2026-11-30 22:33:56 -03
+Previous track #11        : Helmet — He Feels Bad | 2026-11-30 20:32:51 -03
+Previous track #12        : Incubus — 11 am | 2026-11-30 20:14:58 -03
+Previous track #13        : Tad — Just Bought the Farm | 2026-11-30 20:05:37 -03
+Previous track #14        : Rage Against The Machine — Bombtrack | 2026-11-30 19:49:01 -03
+Previous track #15        : John Coltrane — Blue World | 2026-11-30 19:44:41 -03
+Previous track #16        : Tomasz Stanko Quartet — Trista | 2026-11-30 00:21:47 -03
+Previous track #17        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-30 00:17:11 -03
+Previous track #18        : Soundgarden — Dusty | 2026-11-29 04:25:02 -03
+Previous track #19        : Morphine — Spaceman Charm | 2026-11-28 22:58:20 -03
+Previous track #20        : Soundgarden — Zero Chance | 2026-11-28 20:35:04 -03
+Previous track #21        : Soundgarden — Rhinosaur | 2026-11-28 20:30:45 -03
+Previous track #22        : Soundgarden — Pretty Noose | 2026-11-28 20:27:31 -03
+Previous track #23        : Gui Boratto — Too Late | 2026-11-28 09:57:52 -03
+Previous track #24        : Steve Mac, Paul Harris — You - FPS Remix | 2026-11-28 09:46:03 -03
+Previous track #25        : SFJ, SHOLTO, David Bardon — Shinobi | 2026-11-28 09:26:54 -03
+Previous track #26        : Cam Cole — Feeling Me Now | 2026-11-28 09:23:29 -03
+Previous track #27        : Morphine — A Good Woman Is Hard To Find | 2026-11-28 09:15:40 -03
+Previous track #28        : Morphine — Cocoon | 2026-11-28 09:11:30 -03
+Previous track #29        : Morphine — Spaceman Charm | 2026-11-28 09:07:40 -03
+Previous track #30        : Radiohead — I Will | 2026-11-26 21:23:26 -03
+Previous track #31        : Radiohead — There, There | 2026-11-26 20:58:16 -03
+Previous track #32        : Radiohead — The Gloaming | 2026-11-26 20:52:52 -03
+Previous track #33        : Radiohead — Where I End and You Begin | 2026-11-26 20:47:06 -03
+Previous track #34        : Radiohead — Go To Sleep | 2026-11-26 20:42:37 -03
+Previous track #35        : The Chemical Brothers, Q-Tip — Go | 2026-11-23 14:30:03 -03
+Previous track #36        : Radiohead — Paranoid Android | 2026-11-22 05:41:10 -03
+Previous track #37        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-22 04:09:49 -03
+Previous track #38        : Limp Bizkit — Nookie | 2026-11-20 21:11:40 -03
+Previous track #39        : Linkin Park — By Myself | 2026-11-20 20:53:10 -03
+Previous track #40        : Rage Against The Machine — Wake Up | 2026-11-20 20:47:23 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
@@ -1594,31 +1594,31 @@ Context observed (UTC)    : 2026-12-01 02:35:40Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 34
-Unique tracks             : 32
+Observed events           : 35
+Unique tracks             : 33
 Unique artists            : 17
-Replay ratio              : █░░░░░░░░░░░░░░░░░  5.9%
-Artist diversity          : █████████░░░░░░░░░  50.0%
+Replay ratio              : █░░░░░░░░░░░░░░░░░  5.7%
+Artist diversity          : █████████░░░░░░░░░  48.6%
 Dominant artist           : Soundgarden
-Dominant artist share     : ███░░░░░░░░░░░░░░░  17.6%
-Artist switch ratio       : █████████████░░░░░  72.7%
+Dominant artist share     : ████░░░░░░░░░░░░░░  20.0%
+Artist switch ratio       : █████████████░░░░░  73.5%
 Longest artist streak     : Radiohead × 5
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : ██░░░░░░░░░░░░░░░░    8.8%
-Morning    06–12           : ████░░░░░░░░░░░░░░   20.6%
+Night      00–06           : ██░░░░░░░░░░░░░░░░   11.4%
+Morning    06–12           : ████░░░░░░░░░░░░░░   20.0%
 Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    0.0%
-Evening    18–24           : █████████████░░░░░   70.6%
+Evening    18–24           : ████████████░░░░░░   68.6%
 Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
 History first play (7d)   : 2026-11-26 23:42:37Z
-History last play (7d)    : 2026-12-01 02:28:30Z
-Observed time span        : 98:45:53
-Mean inter-play gap       : 02:59:34
-Median inter-play gap     : 00:07:49
+History last play (7d)    : 2026-12-01 06:16:30Z
+Observed time span        : 102:33:53
+Mean inter-play gap       : 03:01:00
+Median inter-play gap     : 00:07:57
 Longest inactivity gap    : 35:44:14
 Listening intensity       : 0.34 tracks/hour
 ------------------------------------------------------------
@@ -1627,20 +1627,20 @@ LISTENING HOURS (local time)
 Local timezone            : America/Santiago
 Peak hour (24h)           : 22:00
 Peak hour (7d)            : 20:00
-Heatmap (24h)             : ▃                  ▃▅ ██
-Heatmap (7d)              : ▂   ▁    ▆         ▂█▁▅▄
+Heatmap (24h)             :    ▂                ▅ ██
+Heatmap (7d)              : ▂  ▁▁    ▆         ▂█▁▅▄
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : █  ▂ ▅ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :  ▃ ▃  ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄
+Activity trend (30d)      : ▃ ▃  ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄ 
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
 Mon                       : ▃                  ▃▅ ██
-Tue                       :                         
+Tue                       :    █                    
 Wed                       :                         
 Thu                       :                     █▂  
 Fri                       :                         
@@ -1650,15 +1650,15 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 17
-Dominant artist           : Rage Against The Machine
+Tracks played (last 24h)  : 14
+Dominant artist           : Soundgarden
 Listening pattern         : Regular cadence
 Daily activity status     : MEDIUM
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-24 02:35:40Z → 2026-12-01 02:35:40Z
-Tracks played (7d)        : 34
+Week window (UTC)         : 2026-11-24 22:49:58Z → 2026-12-01 22:49:58Z
+Tracks played (7d)        : 35
 Dominant artist           : Soundgarden
 Cadence classification    : MEDIUM
 ------------------------------------------------------------
@@ -1666,40 +1666,40 @@ SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
 Sessions (24h)            : 3
-Sessions (7d)             : 9
-Avg inter-play gap        : 02:59:34
+Sessions (7d)             : 10
+Avg inter-play gap        : 03:01:00
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : alternative metal(8) | grunge(8) | nu metal(5) | post-grunge(5) | noise rock(4) | rap metal(4)
-Top genres (7d)           : grunge(12) | post-grunge(9) | alternative metal(8) | alternative rock(7) | hard rock(6) | art rock(5)
+Top genres (24h)          : grunge(9) | alternative metal(7) | post-grunge(6) | noise rock(4) | nu metal(4) | groove metal(3)
+Top genres (7d)           : grunge(13) | post-grunge(10) | alternative metal(8) | alternative rock(7) | hard rock(7) | art rock(5)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Tomasz Stanko Quartet — Trista → Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster
-Playback timestamp Δ      : 2026-11-30 03:21:47Z → 2026-12-01 02:28:30Z
+Track transition          : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster → Soundgarden — Holy Water - Remastered 2016
+Playback timestamp Δ      : 2026-12-01 02:28:30Z → 2026-12-01 06:16:30Z
 State transition          : NO CHANGE
-Telemetry interval        : 14:43:13
+Telemetry interval        : 20:14:19
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 896
+Events retained           : 897
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-11-30 23:28:30 -03
-Events (24h)              : 17
-Events (7d)               : 34
-Events (30d)              : 220
+Newest retained event     : 2026-12-01 03:16:30 -03
+Events (24h)              : 14
+Events (7d)               : 35
+Events (30d)              : 221
 Playlist contexts retained: 187
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
 ------------------------------------------------------------
 API / AUTHORIZATION TELEMETRY
 ------------------------------------------------------------
-API response class        : 200 OK
+API response class        : 204 NO CONTENT
 API condition             : NORMAL
 Authorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY
-Player endpoint           : 200 OK
+Player endpoint           : 204 NO CONTENT
 ------------------------------------------------------------
 DATA INTEGRITY
 ------------------------------------------------------------
@@ -1718,7 +1718,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-01 02:35:40Z
+Report generated (UTC)    : 2026-12-01 22:49:58Z
 ```
 <!-- SPOTIFY_TEL:END -->
 

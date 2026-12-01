@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-01 02:35:40Z",
+  "updated_utc": "2026-12-01 22:49:58Z",
   "events": [
+    {
+      "track": "Soundgarden — Holy Water - Remastered 2016",
+      "artist": "Soundgarden",
+      "title": "Holy Water - Remastered 2016",
+      "album": "Badmotorfinger (25th Anniversary Remaster)",
+      "uri": "spotify:track:79gz4gtaK0iewV0EWxtGyB",
+      "url": "https://open.spotify.com/track/79gz4gtaK0iewV0EWxtGyB",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-12-01 06:16:30Z",
+      "played_at_local": "2026-12-01 03:16:30 -03",
+      "local_hour": 3,
+      "weekday": 1,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
     {
       "track": "Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster",
       "artist": "Stone Temple Pilots",
@@ -16839,6 +16857,16 @@
     }
   ],
   "playback_context": [
+    {
+      "captured_utc": "2026-12-01 22:49:58Z",
+      "is_playing": false,
+      "track": null,
+      "playback_state": "OFFLINE (no active session)",
+      "device_type": null,
+      "device_name": null,
+      "volume_percent": null,
+      "volume_telemetry": "NO ACTIVE SESSION"
+    },
     {
       "captured_utc": "2026-12-01 02:35:40Z",
       "is_playing": false,
