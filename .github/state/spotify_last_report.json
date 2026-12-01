@@ -1,8 +1,8 @@
 {
-  "report_generated_utc": "2026-11-30 11:52:28Z",
+  "report_generated_utc": "2026-12-01 02:35:40Z",
   "status": "IDLE",
-  "last_track": "Tomasz Stanko Quartet — Trista",
-  "last_played_utc": "2026-11-30 03:21:47Z",
+  "last_track": "Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster",
+  "last_played_utc": "2026-12-01 02:28:30Z",
   "sitrep": "AMBER",
   "artist_genre_cache": {
     "2MvVPVskst6WSd1JWA5311": [
@@ -2019,9 +2019,283 @@
       "modern blues"
     ]
   },
-  "last_successful_report": "SPOTIFY TELEMETRY — CLI FEED (Spotify ©)\n------------------------------------------------------------\nTelemetry source          : Spotify Developer Platform — Playback Telemetry ©\nAcquisition mode          : OAuth2 / automated workflow\nSnapshot type             : Historical playback telemetry + live signal\nObservation window        : 00:30:00\n------------------------------------------------------------\nLAST PLAYED SONG\n------------------------------------------------------------\nTrack                     : Tomasz Stanko Quartet — Trista\nArtist                    : Tomasz Stanko Quartet\nTitle                     : Trista\nAlbum                     : Lontano\nSpotify URI               : spotify:track:4371532zjTS1Llm2ZBxyEn\nSpotify URL               : https://open.spotify.com/track/4371532zjTS1Llm2ZBxyEn\n------------------------------------------------------------\nPlayed at (UTC)           : 2026-11-30 03:21:47Z\nPlayed at (local)         : 2026-11-30 00:21:47 -03\nLocal hour                : 00:00\nDaypart                   : NIGHT\nTime since play           : 08:30:41\nGap from previous play    : 00:04:36\n------------------------------------------------------------\nPrevious song             : Tomasz Stanko Quintet — Terminal 7\nSame artist as previous   : NO\nSame track as previous    : NO\nTrack plays (retained)    : 11\nArtist plays (retained)   : 11\nHistorical source         : Spotify recently-played + persistent journal\n------------------------------------------------------------\nRECENT PLAYBACK HISTORY\n------------------------------------------------------------\nPrevious track #1         : Tomasz Stanko Quintet — Terminal 7 | 2026-11-30 00:17:11 -03\nPrevious track #2         : Soundgarden — Dusty | 2026-11-29 04:25:02 -03\nPrevious track #3         : Morphine — Spaceman Charm | 2026-11-28 22:58:20 -03\nPrevious track #4         : Soundgarden — Zero Chance | 2026-11-28 20:35:04 -03\nPrevious track #5         : Soundgarden — Rhinosaur | 2026-11-28 20:30:45 -03\nPrevious track #6         : Soundgarden — Pretty Noose | 2026-11-28 20:27:31 -03\nPrevious track #7         : Gui Boratto — Too Late | 2026-11-28 09:57:52 -03\nPrevious track #8         : Steve Mac, Paul Harris — You - FPS Remix | 2026-11-28 09:46:03 -03\nPrevious track #9         : SFJ, SHOLTO, David Bardon — Shinobi | 2026-11-28 09:26:54 -03\nPrevious track #10        : Cam Cole — Feeling Me Now | 2026-11-28 09:23:29 -03\nPrevious track #11        : Morphine — A Good Woman Is Hard To Find | 2026-11-28 09:15:40 -03\nPrevious track #12        : Morphine — Cocoon | 2026-11-28 09:11:30 -03\nPrevious track #13        : Morphine — Spaceman Charm | 2026-11-28 09:07:40 -03\nPrevious track #14        : Radiohead — I Will | 2026-11-26 21:23:26 -03\nPrevious track #15        : Radiohead — There, There | 2026-11-26 20:58:16 -03\nPrevious track #16        : Radiohead — The Gloaming | 2026-11-26 20:52:52 -03\nPrevious track #17        : Radiohead — Where I End and You Begin | 2026-11-26 20:47:06 -03\nPrevious track #18        : Radiohead — Go To Sleep | 2026-11-26 20:42:37 -03\nPrevious track #19        : The Chemical Brothers, Q-Tip — Go | 2026-11-23 14:30:03 -03\nPrevious track #20        : Radiohead — Paranoid Android | 2026-11-22 05:41:10 -03\nPrevious track #21        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-22 04:09:49 -03\nPrevious track #22        : Limp Bizkit — Nookie | 2026-11-20 21:11:40 -03\nPrevious track #23        : Linkin Park — By Myself | 2026-11-20 20:53:10 -03\nPrevious track #24        : Rage Against The Machine — Wake Up | 2026-11-20 20:47:23 -03\nPrevious track #25        : Rage Against The Machine — Killing In the Name | 2026-11-20 17:51:46 -03\nPrevious track #26        : Rage Against The Machine — Bombtrack | 2026-11-20 16:22:43 -03\nPrevious track #27        : Kyuss — Demon Cleaner | 2026-11-20 16:18:30 -03\nPrevious track #28        : Gruntruck — Crazy Love | 2026-11-20 15:19:59 -03\nPrevious track #29        : Helmet — Exactly What You Wanted | 2026-11-20 15:14:27 -03\nPrevious track #30        : Mother Love Bone — Hold Your Head Up | 2026-11-20 15:11:02 -03\nPrevious track #31        : Silverchair — Leave Me Out | 2026-11-20 15:05:46 -03\nPrevious track #32        : Porno for Pyros — Pets | 2026-11-20 15:02:46 -03\nPrevious track #33        : Gruntruck — Machine Action | 2026-11-20 14:53:14 -03\nPrevious track #34        : Mad Season — Lifeless Dead | 2026-11-20 14:46:59 -03\nPrevious track #35        : Mother Love Bone — These R No Blues | 2026-11-20 14:42:15 -03\nPrevious track #36        : Helmet — Unsung | 2026-11-20 14:39:12 -03\nPrevious track #37        : Soundgarden — Birth Ritual | 2026-11-20 14:08:40 -03\nPrevious track #38        : Local H — High-Fiving MF | 2026-11-20 14:02:38 -03\nPrevious track #39        : Mad Season — Locomotive | 2026-11-20 13:57:14 -03\nPrevious track #40        : Helmet — Biscuits For Smut | 2026-11-20 13:52:45 -03\n------------------------------------------------------------\nLAST KNOWN PLAYLISTS\n------------------------------------------------------------\nLast playlist             : Homeland (TV Series) Jazz Collection\nContext observed (local)  : 2026-11-30 00:21:47 -03\nTrack observed in context : Tomasz Stanko Quartet — Trista\nSpotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi\nSpotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi\n------------------------------------------------------------\nPrevious playlist #1      : Ibiza Sonica | 2026-11-28 09:57:52 -03\nPrevious playlist #2      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03\nPrevious playlist #3      : N/A | 2026-11-20 16:18:30 -03\nPrevious playlist #4      : Calming Sleep Music  | 2026-11-20 13:17:41 -03\nPrevious playlist #5      : N/A | 2026-11-20 13:17:11 -03\nPrevious playlist #6      : Calming Sleep Music  | 2026-11-19 03:25:31 -03\nPrevious playlist #7      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03\nPrevious playlist #8      : N/A | 2026-10-22 06:23:12 -03\nPrevious playlist #9      : Homeland (TV Series) Jazz Collection | 2026-10-21 13:07:48 -03\n------------------------------------------------------------\nLAST KNOWN PLAYBACK CONTEXT\n------------------------------------------------------------\nLast known device type    : Computer\nLast known device name    : Felipe’s MacBook Air Silicon\nLast known volume         : 90%\nVolume telemetry          : IDLE (session present, no playback)\nVolume bar                : ▁▁▂▃▃▄▅▅▆▇▇\nContext observed (UTC)    : 2026-11-28 23:45:10Z\n------------------------------------------------------------\nPLAYBACK BEHAVIOUR ANALYTICS (7d history)\n------------------------------------------------------------\nObserved events           : 20\nUnique tracks             : 19\nUnique artists            : 10\nReplay ratio              : █░░░░░░░░░░░░░░░░░  5.0%\nArtist diversity          : █████████░░░░░░░░░  50.0%\nDominant artist           : Radiohead\nDominant artist share     : ████░░░░░░░░░░░░░░  25.0%\nArtist switch ratio       : ██████████░░░░░░░░  57.9%\nLongest artist streak     : Radiohead × 5\n------------------------------------------------------------\nDAYPART DISTRIBUTION (7d history)\n------------------------------------------------------------\nNight      00–06           : ███░░░░░░░░░░░░░░░   15.0%\nMorning    06–12           : ██████░░░░░░░░░░░░   35.0%\nAfternoon  12–18           : █░░░░░░░░░░░░░░░░░    5.0%\nEvening    18–24           : ████████░░░░░░░░░░   45.0%\nDominant period           : EVENING\n------------------------------------------------------------\nTEMPORAL PLAYBACK ANALYSIS (7d history)\n------------------------------------------------------------\nHistory first play (7d)   : 2026-11-23 17:30:03Z\nHistory last play (7d)    : 2026-11-30 03:21:47Z\nObserved time span        : 153:51:44\nMean inter-play gap       : 08:05:53\nMedian inter-play gap     : 00:07:49\nLongest inactivity gap    : 78:12:34\nListening intensity       : 0.13 tracks/hour\n------------------------------------------------------------\nLISTENING HOURS (local time)\n------------------------------------------------------------\nLocal timezone            : America/Santiago\nPeak hour (24h)           : 00:00\nPeak hour (7d)            : 09:00\nHeatmap (24h)             : █                       \nHeatmap (7d)              : ▂   ▁    █    ▁     █▁▁ \n------------------------------------------------------------\nWEEK ACTIVITY (7d history)\n------------------------------------------------------------\nActivity (Mon→Sun)        : ▂  ▄ █▁\nDay order                 : Mon Tue Wed Thu Fri Sat Sun\nActivity trend (30d)      :  ▃ ▃  ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃  \nTrend order               : oldest → newest\n------------------------------------------------------------\nWEEKLY HOUR MATRIX (7d history)\n------------------------------------------------------------\nMon                       : █             ▄         \nTue                       :                         \nWed                       :                         \nThu                       :                     █▂  \nFri                       :                         \nSat                       :          █          ▃ ▁ \nSun                       :     █                   \nHour axis                 : 00      06      12      18     23\n------------------------------------------------------------\nDAILY SPOTIFY SITREP\n------------------------------------------------------------\nTracks played (last 24h)  : 2\nDominant artist           : Tomasz Stanko Quartet\nListening pattern         : Light activity\nDaily activity status     : LOW\n------------------------------------------------------------\nWEEKLY CADENCE SUMMARY\n------------------------------------------------------------\nWeek window (UTC)         : 2026-11-23 11:52:28Z → 2026-11-30 11:52:28Z\nTracks played (7d)        : 20\nDominant artist           : Radiohead\nCadence classification    : MEDIUM\n------------------------------------------------------------\nSESSION ESTIMATES (inferred)\n------------------------------------------------------------\nSession gap threshold     : 25 minutes\nSessions (24h)            : 1\nSessions (7d)             : 8\nAvg inter-play gap        : 08:05:53\n------------------------------------------------------------\nGENRE INTEL (inferred)\n------------------------------------------------------------\nTop genres (24h)          : ambient jazz(2) | free jazz(2) | jazz(2)\nTop genres (7d)           : alternative rock(5) | art rock(5) | grunge(4) | hard rock(4) | post-grunge(4) | ambient jazz(3)\nArtist lookups (this run) : 0 (cached)\n------------------------------------------------------------\nCHANGE TELEMETRY\n------------------------------------------------------------\nTrack transition          : Morphine — Spaceman Charm → Tomasz Stanko Quartet — Trista\nPlayback timestamp Δ      : 2026-11-29 01:58:20Z → 2026-11-30 03:21:47Z\nState transition          : NO CHANGE\nTelemetry interval        : 11:24:42\n------------------------------------------------------------\nHISTORICAL DATA COVERAGE\n------------------------------------------------------------\nEvents retained           : 881\nOldest retained event     : 2026-08-13 11:54:14 -04\nNewest retained event     : 2026-11-30 00:21:47 -03\nEvents (24h)              : 2\nEvents (7d)               : 20\nEvents (30d)              : 250\nPlaylist contexts retained: 186\nStorage mode              : PERSISTENT LOCAL JOURNAL\nDeduplication             : played_at + track URI\n------------------------------------------------------------\nAPI / AUTHORIZATION TELEMETRY\n------------------------------------------------------------\nAPI response class        : 204 NO CONTENT\nAPI condition             : NORMAL\nAuthorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY\nPlayer endpoint           : 204 NO CONTENT\n------------------------------------------------------------\nDATA INTEGRITY\n------------------------------------------------------------\nData integrity            : OK\nConfidence level          : HIGH\n------------------------------------------------------------\nAUTHORIZATION WATCH\n------------------------------------------------------------\nClient ID state           : CONFIGURED\nClient secret state       : CONFIGURED\nRefresh token state       : PASSING\nUser action required      : NO\nSecret to update          : NONE\nRecovery repository       : felipealfonsog/felipealfonsog.github.io\nRecovery workflow         : update-spotify-callback.yml\nCallback page             : https://felipealfonsog.github.io/spotify-callback.html\nRecovery procedure        : NOT REQUIRED\n------------------------------------------------------------\nReport generated (UTC)    : 2026-11-30 11:52:28Z",
-  "last_successful_report_utc": "2026-11-30 11:52:28Z",
+  "last_successful_report": "SPOTIFY TELEMETRY — CLI FEED (Spotify ©)\n------------------------------------------------------------\nTelemetry source          : Spotify Developer Platform — Playback Telemetry ©\nAcquisition mode          : OAuth2 / automated workflow\nSnapshot type             : Historical playback telemetry + live signal\nObservation window        : 00:30:00\n------------------------------------------------------------\nLAST PLAYED SONG\n------------------------------------------------------------\nTrack                     : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster\nArtist                    : Stone Temple Pilots\nTitle                     : Trippin' on a Hole in a Paper Heart - 2021 Remaster\nAlbum                     : Tiny Music... Songs From The Vatican Gift Shop (Super Deluxe Edition) [2021 Remaster]\nSpotify URI               : spotify:track:58D5bEOZ2LTnrrZZG3QeDS\nSpotify URL               : https://open.spotify.com/track/58D5bEOZ2LTnrrZZG3QeDS\n------------------------------------------------------------\nPlayed at (UTC)           : 2026-12-01 02:28:30Z\nPlayed at (local)         : 2026-11-30 23:28:30 -03\nLocal hour                : 23:00\nDaypart                   : EVENING\nTime since play           : 00:07:11\nGap from previous play    : 00:04:23\n------------------------------------------------------------\nPrevious song             : Helmet — Tic\nSame artist as previous   : NO\nSame track as previous    : NO\nTrack plays (retained)    : 1\nArtist plays (retained)   : 5\nHistorical source         : Spotify recently-played + persistent journal\n------------------------------------------------------------\nRECENT PLAYBACK HISTORY\n------------------------------------------------------------\nPrevious track #1         : Helmet — Tic | 2026-11-30 23:24:07 -03\nPrevious track #2         : Soundgarden — Room A Thousand Years Wide - Remastered 2016 | 2026-11-30 23:16:02 -03\nPrevious track #3         : Kyuss — Demon Cleaner | 2026-11-30 23:12:00 -03\nPrevious track #4         : Jerry Cantrell — Anger Rising | 2026-11-30 23:06:52 -03\nPrevious track #5         : Rage Against The Machine — Born of a Broken Man | 2026-11-30 22:57:58 -03\nPrevious track #6         : Helmet — Wilma's Rainbow | 2026-11-30 22:53:21 -03\nPrevious track #7         : Soundgarden — Bones Of Birds | 2026-11-30 22:49:10 -03\nPrevious track #8         : Rage Against The Machine — Freedom | 2026-11-30 22:40:55 -03\nPrevious track #9         : Rage Against The Machine — Freedom | 2026-11-30 22:33:56 -03\nPrevious track #10        : Helmet — He Feels Bad | 2026-11-30 20:32:51 -03\nPrevious track #11        : Incubus — 11 am | 2026-11-30 20:14:58 -03\nPrevious track #12        : Tad — Just Bought the Farm | 2026-11-30 20:05:37 -03\nPrevious track #13        : Rage Against The Machine — Bombtrack | 2026-11-30 19:49:01 -03\nPrevious track #14        : John Coltrane — Blue World | 2026-11-30 19:44:41 -03\nPrevious track #15        : Tomasz Stanko Quartet — Trista | 2026-11-30 00:21:47 -03\nPrevious track #16        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-30 00:17:11 -03\nPrevious track #17        : Soundgarden — Dusty | 2026-11-29 04:25:02 -03\nPrevious track #18        : Morphine — Spaceman Charm | 2026-11-28 22:58:20 -03\nPrevious track #19        : Soundgarden — Zero Chance | 2026-11-28 20:35:04 -03\nPrevious track #20        : Soundgarden — Rhinosaur | 2026-11-28 20:30:45 -03\nPrevious track #21        : Soundgarden — Pretty Noose | 2026-11-28 20:27:31 -03\nPrevious track #22        : Gui Boratto — Too Late | 2026-11-28 09:57:52 -03\nPrevious track #23        : Steve Mac, Paul Harris — You - FPS Remix | 2026-11-28 09:46:03 -03\nPrevious track #24        : SFJ, SHOLTO, David Bardon — Shinobi | 2026-11-28 09:26:54 -03\nPrevious track #25        : Cam Cole — Feeling Me Now | 2026-11-28 09:23:29 -03\nPrevious track #26        : Morphine — A Good Woman Is Hard To Find | 2026-11-28 09:15:40 -03\nPrevious track #27        : Morphine — Cocoon | 2026-11-28 09:11:30 -03\nPrevious track #28        : Morphine — Spaceman Charm | 2026-11-28 09:07:40 -03\nPrevious track #29        : Radiohead — I Will | 2026-11-26 21:23:26 -03\nPrevious track #30        : Radiohead — There, There | 2026-11-26 20:58:16 -03\nPrevious track #31        : Radiohead — The Gloaming | 2026-11-26 20:52:52 -03\nPrevious track #32        : Radiohead — Where I End and You Begin | 2026-11-26 20:47:06 -03\nPrevious track #33        : Radiohead — Go To Sleep | 2026-11-26 20:42:37 -03\nPrevious track #34        : The Chemical Brothers, Q-Tip — Go | 2026-11-23 14:30:03 -03\nPrevious track #35        : Radiohead — Paranoid Android | 2026-11-22 05:41:10 -03\nPrevious track #36        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-22 04:09:49 -03\nPrevious track #37        : Limp Bizkit — Nookie | 2026-11-20 21:11:40 -03\nPrevious track #38        : Linkin Park — By Myself | 2026-11-20 20:53:10 -03\nPrevious track #39        : Rage Against The Machine — Wake Up | 2026-11-20 20:47:23 -03\nPrevious track #40        : Rage Against The Machine — Killing In the Name | 2026-11-20 17:51:46 -03\n------------------------------------------------------------\nLAST KNOWN PLAYLISTS\n------------------------------------------------------------\nLast playlist             : Homeland (TV Series) Jazz Collection\nContext observed (local)  : 2026-11-30 19:44:41 -03\nTrack observed in context : John Coltrane — Blue World\nSpotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi\nSpotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi\n------------------------------------------------------------\nPrevious playlist #1      : Ibiza Sonica | 2026-11-28 09:57:52 -03\nPrevious playlist #2      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03\nPrevious playlist #3      : N/A | 2026-11-20 16:18:30 -03\nPrevious playlist #4      : Calming Sleep Music  | 2026-11-20 13:17:41 -03\nPrevious playlist #5      : N/A | 2026-11-20 13:17:11 -03\nPrevious playlist #6      : Calming Sleep Music  | 2026-11-19 03:25:31 -03\nPrevious playlist #7      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03\nPrevious playlist #8      : N/A | 2026-10-22 06:23:12 -03\nPrevious playlist #9      : Homeland (TV Series) Jazz Collection | 2026-10-21 13:07:48 -03\n------------------------------------------------------------\nLAST KNOWN PLAYBACK CONTEXT\n------------------------------------------------------------\nLast known device type    : Smartphone\nLast known device name    : iPhone\nLast known volume         : 100%\nVolume telemetry          : IDLE (session present, no playback)\nVolume bar                : ▁▁▂▃▃▄▅▅▆▇▇█\nContext observed (UTC)    : 2026-12-01 02:35:40Z\n------------------------------------------------------------\nPLAYBACK BEHAVIOUR ANALYTICS (7d history)\n------------------------------------------------------------\nObserved events           : 34\nUnique tracks             : 32\nUnique artists            : 17\nReplay ratio              : █░░░░░░░░░░░░░░░░░  5.9%\nArtist diversity          : █████████░░░░░░░░░  50.0%\nDominant artist           : Soundgarden\nDominant artist share     : ███░░░░░░░░░░░░░░░  17.6%\nArtist switch ratio       : █████████████░░░░░  72.7%\nLongest artist streak     : Radiohead × 5\n------------------------------------------------------------\nDAYPART DISTRIBUTION (7d history)\n------------------------------------------------------------\nNight      00–06           : ██░░░░░░░░░░░░░░░░    8.8%\nMorning    06–12           : ████░░░░░░░░░░░░░░   20.6%\nAfternoon  12–18           : ░░░░░░░░░░░░░░░░░░    0.0%\nEvening    18–24           : █████████████░░░░░   70.6%\nDominant period           : EVENING\n------------------------------------------------------------\nTEMPORAL PLAYBACK ANALYSIS (7d history)\n------------------------------------------------------------\nHistory first play (7d)   : 2026-11-26 23:42:37Z\nHistory last play (7d)    : 2026-12-01 02:28:30Z\nObserved time span        : 98:45:53\nMean inter-play gap       : 02:59:34\nMedian inter-play gap     : 00:07:49\nLongest inactivity gap    : 35:44:14\nListening intensity       : 0.34 tracks/hour\n------------------------------------------------------------\nLISTENING HOURS (local time)\n------------------------------------------------------------\nLocal timezone            : America/Santiago\nPeak hour (24h)           : 22:00\nPeak hour (7d)            : 20:00\nHeatmap (24h)             : ▃                  ▃▅ ██\nHeatmap (7d)              : ▂   ▁    ▆         ▂█▁▅▄\n------------------------------------------------------------\nWEEK ACTIVITY (7d history)\n------------------------------------------------------------\nActivity (Mon→Sun)        : █  ▂ ▅ \nDay order                 : Mon Tue Wed Thu Fri Sat Sun\nActivity trend (30d)      :  ▃ ▃  ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄\nTrend order               : oldest → newest\n------------------------------------------------------------\nWEEKLY HOUR MATRIX (7d history)\n------------------------------------------------------------\nMon                       : ▃                  ▃▅ ██\nTue                       :                         \nWed                       :                         \nThu                       :                     █▂  \nFri                       :                         \nSat                       :          █          ▃ ▁ \nSun                       :     █                   \nHour axis                 : 00      06      12      18     23\n------------------------------------------------------------\nDAILY SPOTIFY SITREP\n------------------------------------------------------------\nTracks played (last 24h)  : 17\nDominant artist           : Rage Against The Machine\nListening pattern         : Regular cadence\nDaily activity status     : MEDIUM\n------------------------------------------------------------\nWEEKLY CADENCE SUMMARY\n------------------------------------------------------------\nWeek window (UTC)         : 2026-11-24 02:35:40Z → 2026-12-01 02:35:40Z\nTracks played (7d)        : 34\nDominant artist           : Soundgarden\nCadence classification    : MEDIUM\n------------------------------------------------------------\nSESSION ESTIMATES (inferred)\n------------------------------------------------------------\nSession gap threshold     : 25 minutes\nSessions (24h)            : 3\nSessions (7d)             : 9\nAvg inter-play gap        : 02:59:34\n------------------------------------------------------------\nGENRE INTEL (inferred)\n------------------------------------------------------------\nTop genres (24h)          : alternative metal(8) | grunge(8) | nu metal(5) | post-grunge(5) | noise rock(4) | rap metal(4)\nTop genres (7d)           : grunge(12) | post-grunge(9) | alternative metal(8) | alternative rock(7) | hard rock(6) | art rock(5)\nArtist lookups (this run) : 0 (cached)\n------------------------------------------------------------\nCHANGE TELEMETRY\n------------------------------------------------------------\nTrack transition          : Tomasz Stanko Quartet — Trista → Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster\nPlayback timestamp Δ      : 2026-11-30 03:21:47Z → 2026-12-01 02:28:30Z\nState transition          : NO CHANGE\nTelemetry interval        : 14:43:13\n------------------------------------------------------------\nHISTORICAL DATA COVERAGE\n------------------------------------------------------------\nEvents retained           : 896\nOldest retained event     : 2026-08-13 11:54:14 -04\nNewest retained event     : 2026-11-30 23:28:30 -03\nEvents (24h)              : 17\nEvents (7d)               : 34\nEvents (30d)              : 220\nPlaylist contexts retained: 187\nStorage mode              : PERSISTENT LOCAL JOURNAL\nDeduplication             : played_at + track URI\n------------------------------------------------------------\nAPI / AUTHORIZATION TELEMETRY\n------------------------------------------------------------\nAPI response class        : 200 OK\nAPI condition             : NORMAL\nAuthorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY\nPlayer endpoint           : 200 OK\n------------------------------------------------------------\nDATA INTEGRITY\n------------------------------------------------------------\nData integrity            : OK\nConfidence level          : HIGH\n------------------------------------------------------------\nAUTHORIZATION WATCH\n------------------------------------------------------------\nClient ID state           : CONFIGURED\nClient secret state       : CONFIGURED\nRefresh token state       : PASSING\nUser action required      : NO\nSecret to update          : NONE\nRecovery repository       : felipealfonsog/felipealfonsog.github.io\nRecovery workflow         : update-spotify-callback.yml\nCallback page             : https://felipealfonsog.github.io/spotify-callback.html\nRecovery procedure        : NOT REQUIRED\n------------------------------------------------------------\nReport generated (UTC)    : 2026-12-01 02:35:40Z",
+  "last_successful_report_utc": "2026-12-01 02:35:40Z",
   "recent_playback_history": [
+    {
+      "track": "Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster",
+      "artist": "Stone Temple Pilots",
+      "title": "Trippin' on a Hole in a Paper Heart - 2021 Remaster",
+      "album": "Tiny Music... Songs From The Vatican Gift Shop (Super Deluxe Edition) [2021 Remaster]",
+      "uri": "spotify:track:58D5bEOZ2LTnrrZZG3QeDS",
+      "url": "https://open.spotify.com/track/58D5bEOZ2LTnrrZZG3QeDS",
+      "artist_ids": [
+        "2UazAtjfzqBF0Nho2awK4z"
+      ],
+      "played_at_utc": "2026-12-01 02:28:30Z",
+      "played_at_local": "2026-11-30 23:28:30 -03",
+      "local_hour": 23,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Helmet — Tic",
+      "artist": "Helmet",
+      "title": "Tic",
+      "album": "Betty",
+      "uri": "spotify:track:4iyW4RQlmcGj1i1igx17RD",
+      "url": "https://open.spotify.com/track/4iyW4RQlmcGj1i1igx17RD",
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "played_at_utc": "2026-12-01 02:24:07Z",
+      "played_at_local": "2026-11-30 23:24:07 -03",
+      "local_hour": 23,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Soundgarden — Room A Thousand Years Wide - Remastered 2016",
+      "artist": "Soundgarden",
+      "title": "Room A Thousand Years Wide - Remastered 2016",
+      "album": "Badmotorfinger (25th Anniversary Remaster)",
+      "uri": "spotify:track:7boH85nh2V0H59Lp9AJ0Wk",
+      "url": "https://open.spotify.com/track/7boH85nh2V0H59Lp9AJ0Wk",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-12-01 02:16:02Z",
+      "played_at_local": "2026-11-30 23:16:02 -03",
+      "local_hour": 23,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Kyuss — Demon Cleaner",
+      "artist": "Kyuss",
+      "title": "Demon Cleaner",
+      "album": "Welcome to Sky Valley",
+      "uri": "spotify:track:3HzOTfm6FVu4qXRDDdT3t0",
+      "url": "https://open.spotify.com/track/3HzOTfm6FVu4qXRDDdT3t0",
+      "artist_ids": [
+        "3HCpwNmFp2rvjkdjTs4uxs"
+      ],
+      "played_at_utc": "2026-12-01 02:12:00Z",
+      "played_at_local": "2026-11-30 23:12:00 -03",
+      "local_hour": 23,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Jerry Cantrell — Anger Rising",
+      "artist": "Jerry Cantrell",
+      "title": "Anger Rising",
+      "album": "Degradation Trip",
+      "uri": "spotify:track:0Q66odIBzoE4HR5xyEvqmr",
+      "url": "https://open.spotify.com/track/0Q66odIBzoE4HR5xyEvqmr",
+      "artist_ids": [
+        "5HUFo8AH9ZILmlyKFfEMNP"
+      ],
+      "played_at_utc": "2026-12-01 02:06:52Z",
+      "played_at_local": "2026-11-30 23:06:52 -03",
+      "local_hour": 23,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Rage Against The Machine — Born of a Broken Man",
+      "artist": "Rage Against The Machine",
+      "title": "Born of a Broken Man",
+      "album": "The Battle Of Los Angeles",
+      "uri": "spotify:track:2LXPNLSMAauNJfnC58lSqY",
+      "url": "https://open.spotify.com/track/2LXPNLSMAauNJfnC58lSqY",
+      "artist_ids": [
+        "2d0hyoQ5ynDBnkvAbJKORj"
+      ],
+      "played_at_utc": "2026-12-01 01:57:58Z",
+      "played_at_local": "2026-11-30 22:57:58 -03",
+      "local_hour": 22,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Helmet — Wilma's Rainbow",
+      "artist": "Helmet",
+      "title": "Wilma's Rainbow",
+      "album": "Betty",
+      "uri": "spotify:track:3QKloANAAhqsgRXAuBioYv",
+      "url": "https://open.spotify.com/track/3QKloANAAhqsgRXAuBioYv",
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "played_at_utc": "2026-12-01 01:53:21Z",
+      "played_at_local": "2026-11-30 22:53:21 -03",
+      "local_hour": 22,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Soundgarden — Bones Of Birds",
+      "artist": "Soundgarden",
+      "title": "Bones Of Birds",
+      "album": "King Animal",
+      "uri": "spotify:track:5rVGJzB86YpW3PzlHeptEE",
+      "url": "https://open.spotify.com/track/5rVGJzB86YpW3PzlHeptEE",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-12-01 01:49:10Z",
+      "played_at_local": "2026-11-30 22:49:10 -03",
+      "local_hour": 22,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Rage Against The Machine — Freedom",
+      "artist": "Rage Against The Machine",
+      "title": "Freedom",
+      "album": "Rage Against The Machine - XX (20th Anniversary Special Edition)",
+      "uri": "spotify:track:48lQegoLqGAzaRLnMwK0mO",
+      "url": "https://open.spotify.com/track/48lQegoLqGAzaRLnMwK0mO",
+      "artist_ids": [
+        "2d0hyoQ5ynDBnkvAbJKORj"
+      ],
+      "played_at_utc": "2026-12-01 01:40:55Z",
+      "played_at_local": "2026-11-30 22:40:55 -03",
+      "local_hour": 22,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Rage Against The Machine — Freedom",
+      "artist": "Rage Against The Machine",
+      "title": "Freedom",
+      "album": "Rage Against The Machine - XX (20th Anniversary Special Edition)",
+      "uri": "spotify:track:48lQegoLqGAzaRLnMwK0mO",
+      "url": "https://open.spotify.com/track/48lQegoLqGAzaRLnMwK0mO",
+      "artist_ids": [
+        "2d0hyoQ5ynDBnkvAbJKORj"
+      ],
+      "played_at_utc": "2026-12-01 01:33:56Z",
+      "played_at_local": "2026-11-30 22:33:56 -03",
+      "local_hour": 22,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Helmet — He Feels Bad",
+      "artist": "Helmet",
+      "title": "He Feels Bad",
+      "album": "Meantime",
+      "uri": "spotify:track:580vmwV7m3VncbxaWdc8q4",
+      "url": "https://open.spotify.com/track/580vmwV7m3VncbxaWdc8q4",
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "played_at_utc": "2026-11-30 23:32:51Z",
+      "played_at_local": "2026-11-30 20:32:51 -03",
+      "local_hour": 20,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Incubus — 11 am",
+      "artist": "Incubus",
+      "title": "11 am",
+      "album": "Morning View",
+      "uri": "spotify:track:23Cr3klTV6cX5zuv8AySyI",
+      "url": "https://open.spotify.com/track/23Cr3klTV6cX5zuv8AySyI",
+      "artist_ids": [
+        "3YcBF2ttyueytpXtEzn1Za"
+      ],
+      "played_at_utc": "2026-11-30 23:14:58Z",
+      "played_at_local": "2026-11-30 20:14:58 -03",
+      "local_hour": 20,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Tad — Just Bought the Farm",
+      "artist": "Tad",
+      "title": "Just Bought the Farm",
+      "album": "Inhaler",
+      "uri": "spotify:track:50iTjs34QlA6f91Wv0HH8p",
+      "url": "https://open.spotify.com/track/50iTjs34QlA6f91Wv0HH8p",
+      "artist_ids": [
+        "2mncWLPUUFpNvBLkHzTsDO"
+      ],
+      "played_at_utc": "2026-11-30 23:05:37Z",
+      "played_at_local": "2026-11-30 20:05:37 -03",
+      "local_hour": 20,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Rage Against The Machine — Bombtrack",
+      "artist": "Rage Against The Machine",
+      "title": "Bombtrack",
+      "album": "Rage Against The Machine",
+      "uri": "spotify:track:6ZU9RJIZ0fNaFuQM57bDIA",
+      "url": "https://open.spotify.com/track/6ZU9RJIZ0fNaFuQM57bDIA",
+      "artist_ids": [
+        "2d0hyoQ5ynDBnkvAbJKORj"
+      ],
+      "played_at_utc": "2026-11-30 22:49:01Z",
+      "played_at_local": "2026-11-30 19:49:01 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:4LaRYkT4oy47wEuQgkLBul",
+      "context_url": "https://open.spotify.com/album/4LaRYkT4oy47wEuQgkLBul"
+    },
+    {
+      "track": "John Coltrane — Blue World",
+      "artist": "John Coltrane",
+      "title": "Blue World",
+      "album": "Blue World",
+      "uri": "spotify:track:0RHEzMQT9Vw9GvSdVA5TLC",
+      "url": "https://open.spotify.com/track/0RHEzMQT9Vw9GvSdVA5TLC",
+      "artist_ids": [
+        "2hGh5VOeeqimQFxqXvfCUf"
+      ],
+      "played_at_utc": "2026-11-30 22:44:41Z",
+      "played_at_local": "2026-11-30 19:44:41 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
     {
       "track": "Tomasz Stanko Quartet — Trista",
       "artist": "Tomasz Stanko Quartet",
@@ -2510,358 +2784,32 @@
       "context_type": "album",
       "context_uri": "spotify:album:4LaRYkT4oy47wEuQgkLBul",
       "context_url": "https://open.spotify.com/album/4LaRYkT4oy47wEuQgkLBul"
-    },
-    {
-      "track": "Rage Against The Machine — Bombtrack",
-      "artist": "Rage Against The Machine",
-      "title": "Bombtrack",
-      "album": "Rage Against The Machine",
-      "uri": "spotify:track:6ZU9RJIZ0fNaFuQM57bDIA",
-      "url": "https://open.spotify.com/track/6ZU9RJIZ0fNaFuQM57bDIA",
-      "artist_ids": [
-        "2d0hyoQ5ynDBnkvAbJKORj"
-      ],
-      "played_at_utc": "2026-11-20 19:22:43Z",
-      "played_at_local": "2026-11-20 16:22:43 -03",
-      "local_hour": 16,
-      "weekday": 4,
-      "context_type": "album",
-      "context_uri": "spotify:album:4LaRYkT4oy47wEuQgkLBul",
-      "context_url": "https://open.spotify.com/album/4LaRYkT4oy47wEuQgkLBul"
-    },
-    {
-      "track": "Kyuss — Demon Cleaner",
-      "artist": "Kyuss",
-      "title": "Demon Cleaner",
-      "album": "Welcome to Sky Valley",
-      "uri": "spotify:track:3HzOTfm6FVu4qXRDDdT3t0",
-      "url": "https://open.spotify.com/track/3HzOTfm6FVu4qXRDDdT3t0",
-      "artist_ids": [
-        "3HCpwNmFp2rvjkdjTs4uxs"
-      ],
-      "played_at_utc": "2026-11-20 19:18:30Z",
-      "played_at_local": "2026-11-20 16:18:30 -03",
-      "local_hour": 16,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Gruntruck — Crazy Love",
-      "artist": "Gruntruck",
-      "title": "Crazy Love",
-      "album": "Push",
-      "uri": "spotify:track:50f5BoytJN3FrlUtDgltO5",
-      "url": "https://open.spotify.com/track/50f5BoytJN3FrlUtDgltO5",
-      "artist_ids": [
-        "40akJv6gxzx8uyRg3vBRuX"
-      ],
-      "played_at_utc": "2026-11-20 18:19:59Z",
-      "played_at_local": "2026-11-20 15:19:59 -03",
-      "local_hour": 15,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Helmet — Exactly What You Wanted",
-      "artist": "Helmet",
-      "title": "Exactly What You Wanted",
-      "album": "Aftertaste",
-      "uri": "spotify:track:1xl9a6GICzJisksmdrljt2",
-      "url": "https://open.spotify.com/track/1xl9a6GICzJisksmdrljt2",
-      "artist_ids": [
-        "0qB0cTENhSUc0feov5qbg0"
-      ],
-      "played_at_utc": "2026-11-20 18:14:27Z",
-      "played_at_local": "2026-11-20 15:14:27 -03",
-      "local_hour": 15,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Mother Love Bone — Hold Your Head Up",
-      "artist": "Mother Love Bone",
-      "title": "Hold Your Head Up",
-      "album": "On Earth As It Is: The Complete Works",
-      "uri": "spotify:track:79FCUoYORpePrAP9F1xEtY",
-      "url": "https://open.spotify.com/track/79FCUoYORpePrAP9F1xEtY",
-      "artist_ids": [
-        "3XR64HmFo4OvexUUNW7TP0"
-      ],
-      "played_at_utc": "2026-11-20 18:11:02Z",
-      "played_at_local": "2026-11-20 15:11:02 -03",
-      "local_hour": 15,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Silverchair — Leave Me Out",
-      "artist": "Silverchair",
-      "title": "Leave Me Out",
-      "album": "Frogstomp (Deluxe Edition) [Remastered]",
-      "uri": "spotify:track:1BDBs8P8JpqsuO9cWyfPlN",
-      "url": "https://open.spotify.com/track/1BDBs8P8JpqsuO9cWyfPlN",
-      "artist_ids": [
-        "4iudEcmuPlYNdbP3e1bdn1"
-      ],
-      "played_at_utc": "2026-11-20 18:05:46Z",
-      "played_at_local": "2026-11-20 15:05:46 -03",
-      "local_hour": 15,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Porno for Pyros — Pets",
-      "artist": "Porno for Pyros",
-      "title": "Pets",
-      "album": "Porno For Pyros",
-      "uri": "spotify:track:5kcQEPksJHTOLQ4In5oGN2",
-      "url": "https://open.spotify.com/track/5kcQEPksJHTOLQ4In5oGN2",
-      "artist_ids": [
-        "58etTNn7xmsQZhjnfjpAXL"
-      ],
-      "played_at_utc": "2026-11-20 18:02:46Z",
-      "played_at_local": "2026-11-20 15:02:46 -03",
-      "local_hour": 15,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Gruntruck — Machine Action",
-      "artist": "Gruntruck",
-      "title": "Machine Action",
-      "album": "Push",
-      "uri": "spotify:track:1e78sNPCgJjuuOO61wXLbd",
-      "url": "https://open.spotify.com/track/1e78sNPCgJjuuOO61wXLbd",
-      "artist_ids": [
-        "40akJv6gxzx8uyRg3vBRuX"
-      ],
-      "played_at_utc": "2026-11-20 17:53:14Z",
-      "played_at_local": "2026-11-20 14:53:14 -03",
-      "local_hour": 14,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Mad Season — Lifeless Dead",
-      "artist": "Mad Season",
-      "title": "Lifeless Dead",
-      "album": "Above (Deluxe Edition)",
-      "uri": "spotify:track:1VRgs7pDXFcWARLa17HE9n",
-      "url": "https://open.spotify.com/track/1VRgs7pDXFcWARLa17HE9n",
-      "artist_ids": [
-        "0T7JQxpy1Li93vLNirbv0Z"
-      ],
-      "played_at_utc": "2026-11-20 17:46:59Z",
-      "played_at_local": "2026-11-20 14:46:59 -03",
-      "local_hour": 14,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Mother Love Bone — These R No Blues",
-      "artist": "Mother Love Bone",
-      "title": "These R No Blues",
-      "album": "On Earth As It Is: The Complete Works",
-      "uri": "spotify:track:4Ee3XZ0bsVwDuKcb6Rsth2",
-      "url": "https://open.spotify.com/track/4Ee3XZ0bsVwDuKcb6Rsth2",
-      "artist_ids": [
-        "3XR64HmFo4OvexUUNW7TP0"
-      ],
-      "played_at_utc": "2026-11-20 17:42:15Z",
-      "played_at_local": "2026-11-20 14:42:15 -03",
-      "local_hour": 14,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Helmet — Unsung",
-      "artist": "Helmet",
-      "title": "Unsung",
-      "album": "Meantime",
-      "uri": "spotify:track:0z25tUQgEI4cIyNZ1TgWig",
-      "url": "https://open.spotify.com/track/0z25tUQgEI4cIyNZ1TgWig",
-      "artist_ids": [
-        "0qB0cTENhSUc0feov5qbg0"
-      ],
-      "played_at_utc": "2026-11-20 17:39:12Z",
-      "played_at_local": "2026-11-20 14:39:12 -03",
-      "local_hour": 14,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Soundgarden — Birth Ritual",
-      "artist": "Soundgarden",
-      "title": "Birth Ritual",
-      "album": "Telephantasm",
-      "uri": "spotify:track:0NI4NnOb5B20mYTJqqJlb6",
-      "url": "https://open.spotify.com/track/0NI4NnOb5B20mYTJqqJlb6",
-      "artist_ids": [
-        "5xUf6j4upBrXZPg6AI4MRK"
-      ],
-      "played_at_utc": "2026-11-20 17:08:40Z",
-      "played_at_local": "2026-11-20 14:08:40 -03",
-      "local_hour": 14,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Local H — High-Fiving MF",
-      "artist": "Local H",
-      "title": "High-Fiving MF",
-      "album": "As Good As Dead",
-      "uri": "spotify:track:1FYtUAJCY4cETakYJaxfZI",
-      "url": "https://open.spotify.com/track/1FYtUAJCY4cETakYJaxfZI",
-      "artist_ids": [
-        "415JrPfN7ukaTu8JV8BLE8"
-      ],
-      "played_at_utc": "2026-11-20 17:02:38Z",
-      "played_at_local": "2026-11-20 14:02:38 -03",
-      "local_hour": 14,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Mad Season — Locomotive",
-      "artist": "Mad Season",
-      "title": "Locomotive",
-      "album": "Above (Deluxe Edition)",
-      "uri": "spotify:track:3XHCh9F789Jl3gzv3C7VI3",
-      "url": "https://open.spotify.com/track/3XHCh9F789Jl3gzv3C7VI3",
-      "artist_ids": [
-        "0T7JQxpy1Li93vLNirbv0Z"
-      ],
-      "played_at_utc": "2026-11-20 16:57:14Z",
-      "played_at_local": "2026-11-20 13:57:14 -03",
-      "local_hour": 13,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
-    },
-    {
-      "track": "Helmet — Biscuits For Smut",
-      "artist": "Helmet",
-      "title": "Biscuits For Smut",
-      "album": "Betty",
-      "uri": "spotify:track:18hQBshq6PncOwt4LRCA05",
-      "url": "https://open.spotify.com/track/18hQBshq6PncOwt4LRCA05",
-      "artist_ids": [
-        "0qB0cTENhSUc0feov5qbg0"
-      ],
-      "played_at_utc": "2026-11-20 16:52:45Z",
-      "played_at_local": "2026-11-20 13:52:45 -03",
-      "local_hour": 13,
-      "weekday": 4,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "context_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_id": "37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_name": "N/A",
-      "playlist_uri": "spotify:playlist:37i9dQZF1E4u5s5XLtXt3b",
-      "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1E4u5s5XLtXt3b"
     }
   ],
-  "last_known_device_type": "Computer",
-  "last_known_device_name": "Felipe’s MacBook Air Silicon",
-  "last_known_volume_percent": 90,
+  "last_known_device_type": "Smartphone",
+  "last_known_device_name": "iPhone",
+  "last_known_volume_percent": 100,
   "last_known_volume_telemetry": "IDLE (session present, no playback)",
   "historical_listening_snapshot": {
-    "captured_utc": "2026-11-30 11:52:28Z",
-    "week_window_utc": "2026-11-23 11:52:28Z → 2026-11-30 11:52:28Z",
-    "tracks_24h": 2,
-    "tracks_7d": 20,
-    "dominant_artist_24h": "Tomasz Stanko Quartet",
-    "dominant_artist_7d": "Radiohead",
-    "listening_pattern_24h": "Light activity",
-    "activity_status_24h": "LOW",
+    "captured_utc": "2026-12-01 02:35:40Z",
+    "week_window_utc": "2026-11-24 02:35:40Z → 2026-12-01 02:35:40Z",
+    "tracks_24h": 17,
+    "tracks_7d": 34,
+    "dominant_artist_24h": "Rage Against The Machine",
+    "dominant_artist_7d": "Soundgarden",
+    "listening_pattern_24h": "Regular cadence",
+    "activity_status_24h": "MEDIUM",
     "cadence_7d": "MEDIUM",
     "local_timezone": "America/Santiago",
-    "peak_hour_24h": "00:00",
-    "peak_hour_7d": "09:00",
-    "heatmap_24h": "█                       ",
-    "heatmap_7d": "▂   ▁    █    ▁     █▁▁ ",
-    "sessions_24h": 1,
-    "sessions_7d": 8,
-    "avg_inter_play_gap_7d": "08:05:53",
-    "top_genres_24h": "ambient jazz(2) | free jazz(2) | jazz(2)",
-    "top_genres_7d": "alternative rock(5) | art rock(5) | grunge(4) | hard rock(4) | post-grunge(4) | ambient jazz(3)"
+    "peak_hour_24h": "22:00",
+    "peak_hour_7d": "20:00",
+    "heatmap_24h": "▃                  ▃▅ ██",
+    "heatmap_7d": "▂   ▁    ▆         ▂█▁▅▄",
+    "sessions_24h": 3,
+    "sessions_7d": 9,
+    "avg_inter_play_gap_7d": "02:59:34",
+    "top_genres_24h": "alternative metal(8) | grunge(8) | nu metal(5) | post-grunge(5) | noise rock(4) | rap metal(4)",
+    "top_genres_7d": "grunge(12) | post-grunge(9) | alternative metal(8) | alternative rock(7) | hard rock(6) | art rock(5)"
   },
-  "last_known_device_captured_utc": "2026-11-28 23:45:10Z"
+  "last_known_device_captured_utc": "2026-12-01 02:35:40Z"
 }

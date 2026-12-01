@@ -1,8 +1,282 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-11-30 11:52:28Z",
+  "updated_utc": "2026-12-01 02:35:40Z",
   "events": [
+    {
+      "track": "Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster",
+      "artist": "Stone Temple Pilots",
+      "title": "Trippin' on a Hole in a Paper Heart - 2021 Remaster",
+      "album": "Tiny Music... Songs From The Vatican Gift Shop (Super Deluxe Edition) [2021 Remaster]",
+      "uri": "spotify:track:58D5bEOZ2LTnrrZZG3QeDS",
+      "url": "https://open.spotify.com/track/58D5bEOZ2LTnrrZZG3QeDS",
+      "artist_ids": [
+        "2UazAtjfzqBF0Nho2awK4z"
+      ],
+      "played_at_utc": "2026-12-01 02:28:30Z",
+      "played_at_local": "2026-11-30 23:28:30 -03",
+      "local_hour": 23,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Helmet — Tic",
+      "artist": "Helmet",
+      "title": "Tic",
+      "album": "Betty",
+      "uri": "spotify:track:4iyW4RQlmcGj1i1igx17RD",
+      "url": "https://open.spotify.com/track/4iyW4RQlmcGj1i1igx17RD",
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "played_at_utc": "2026-12-01 02:24:07Z",
+      "played_at_local": "2026-11-30 23:24:07 -03",
+      "local_hour": 23,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Soundgarden — Room A Thousand Years Wide - Remastered 2016",
+      "artist": "Soundgarden",
+      "title": "Room A Thousand Years Wide - Remastered 2016",
+      "album": "Badmotorfinger (25th Anniversary Remaster)",
+      "uri": "spotify:track:7boH85nh2V0H59Lp9AJ0Wk",
+      "url": "https://open.spotify.com/track/7boH85nh2V0H59Lp9AJ0Wk",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-12-01 02:16:02Z",
+      "played_at_local": "2026-11-30 23:16:02 -03",
+      "local_hour": 23,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Kyuss — Demon Cleaner",
+      "artist": "Kyuss",
+      "title": "Demon Cleaner",
+      "album": "Welcome to Sky Valley",
+      "uri": "spotify:track:3HzOTfm6FVu4qXRDDdT3t0",
+      "url": "https://open.spotify.com/track/3HzOTfm6FVu4qXRDDdT3t0",
+      "artist_ids": [
+        "3HCpwNmFp2rvjkdjTs4uxs"
+      ],
+      "played_at_utc": "2026-12-01 02:12:00Z",
+      "played_at_local": "2026-11-30 23:12:00 -03",
+      "local_hour": 23,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Jerry Cantrell — Anger Rising",
+      "artist": "Jerry Cantrell",
+      "title": "Anger Rising",
+      "album": "Degradation Trip",
+      "uri": "spotify:track:0Q66odIBzoE4HR5xyEvqmr",
+      "url": "https://open.spotify.com/track/0Q66odIBzoE4HR5xyEvqmr",
+      "artist_ids": [
+        "5HUFo8AH9ZILmlyKFfEMNP"
+      ],
+      "played_at_utc": "2026-12-01 02:06:52Z",
+      "played_at_local": "2026-11-30 23:06:52 -03",
+      "local_hour": 23,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Rage Against The Machine — Born of a Broken Man",
+      "artist": "Rage Against The Machine",
+      "title": "Born of a Broken Man",
+      "album": "The Battle Of Los Angeles",
+      "uri": "spotify:track:2LXPNLSMAauNJfnC58lSqY",
+      "url": "https://open.spotify.com/track/2LXPNLSMAauNJfnC58lSqY",
+      "artist_ids": [
+        "2d0hyoQ5ynDBnkvAbJKORj"
+      ],
+      "played_at_utc": "2026-12-01 01:57:58Z",
+      "played_at_local": "2026-11-30 22:57:58 -03",
+      "local_hour": 22,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Helmet — Wilma's Rainbow",
+      "artist": "Helmet",
+      "title": "Wilma's Rainbow",
+      "album": "Betty",
+      "uri": "spotify:track:3QKloANAAhqsgRXAuBioYv",
+      "url": "https://open.spotify.com/track/3QKloANAAhqsgRXAuBioYv",
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "played_at_utc": "2026-12-01 01:53:21Z",
+      "played_at_local": "2026-11-30 22:53:21 -03",
+      "local_hour": 22,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Soundgarden — Bones Of Birds",
+      "artist": "Soundgarden",
+      "title": "Bones Of Birds",
+      "album": "King Animal",
+      "uri": "spotify:track:5rVGJzB86YpW3PzlHeptEE",
+      "url": "https://open.spotify.com/track/5rVGJzB86YpW3PzlHeptEE",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-12-01 01:49:10Z",
+      "played_at_local": "2026-11-30 22:49:10 -03",
+      "local_hour": 22,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Rage Against The Machine — Freedom",
+      "artist": "Rage Against The Machine",
+      "title": "Freedom",
+      "album": "Rage Against The Machine - XX (20th Anniversary Special Edition)",
+      "uri": "spotify:track:48lQegoLqGAzaRLnMwK0mO",
+      "url": "https://open.spotify.com/track/48lQegoLqGAzaRLnMwK0mO",
+      "artist_ids": [
+        "2d0hyoQ5ynDBnkvAbJKORj"
+      ],
+      "played_at_utc": "2026-12-01 01:40:55Z",
+      "played_at_local": "2026-11-30 22:40:55 -03",
+      "local_hour": 22,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Rage Against The Machine — Freedom",
+      "artist": "Rage Against The Machine",
+      "title": "Freedom",
+      "album": "Rage Against The Machine - XX (20th Anniversary Special Edition)",
+      "uri": "spotify:track:48lQegoLqGAzaRLnMwK0mO",
+      "url": "https://open.spotify.com/track/48lQegoLqGAzaRLnMwK0mO",
+      "artist_ids": [
+        "2d0hyoQ5ynDBnkvAbJKORj"
+      ],
+      "played_at_utc": "2026-12-01 01:33:56Z",
+      "played_at_local": "2026-11-30 22:33:56 -03",
+      "local_hour": 22,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Helmet — He Feels Bad",
+      "artist": "Helmet",
+      "title": "He Feels Bad",
+      "album": "Meantime",
+      "uri": "spotify:track:580vmwV7m3VncbxaWdc8q4",
+      "url": "https://open.spotify.com/track/580vmwV7m3VncbxaWdc8q4",
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "played_at_utc": "2026-11-30 23:32:51Z",
+      "played_at_local": "2026-11-30 20:32:51 -03",
+      "local_hour": 20,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Incubus — 11 am",
+      "artist": "Incubus",
+      "title": "11 am",
+      "album": "Morning View",
+      "uri": "spotify:track:23Cr3klTV6cX5zuv8AySyI",
+      "url": "https://open.spotify.com/track/23Cr3klTV6cX5zuv8AySyI",
+      "artist_ids": [
+        "3YcBF2ttyueytpXtEzn1Za"
+      ],
+      "played_at_utc": "2026-11-30 23:14:58Z",
+      "played_at_local": "2026-11-30 20:14:58 -03",
+      "local_hour": 20,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Tad — Just Bought the Farm",
+      "artist": "Tad",
+      "title": "Just Bought the Farm",
+      "album": "Inhaler",
+      "uri": "spotify:track:50iTjs34QlA6f91Wv0HH8p",
+      "url": "https://open.spotify.com/track/50iTjs34QlA6f91Wv0HH8p",
+      "artist_ids": [
+        "2mncWLPUUFpNvBLkHzTsDO"
+      ],
+      "played_at_utc": "2026-11-30 23:05:37Z",
+      "played_at_local": "2026-11-30 20:05:37 -03",
+      "local_hour": 20,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Rage Against The Machine — Bombtrack",
+      "artist": "Rage Against The Machine",
+      "title": "Bombtrack",
+      "album": "Rage Against The Machine",
+      "uri": "spotify:track:6ZU9RJIZ0fNaFuQM57bDIA",
+      "url": "https://open.spotify.com/track/6ZU9RJIZ0fNaFuQM57bDIA",
+      "artist_ids": [
+        "2d0hyoQ5ynDBnkvAbJKORj"
+      ],
+      "played_at_utc": "2026-11-30 22:49:01Z",
+      "played_at_local": "2026-11-30 19:49:01 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:4LaRYkT4oy47wEuQgkLBul",
+      "context_url": "https://open.spotify.com/album/4LaRYkT4oy47wEuQgkLBul"
+    },
+    {
+      "track": "John Coltrane — Blue World",
+      "artist": "John Coltrane",
+      "title": "Blue World",
+      "album": "Blue World",
+      "uri": "spotify:track:0RHEzMQT9Vw9GvSdVA5TLC",
+      "url": "https://open.spotify.com/track/0RHEzMQT9Vw9GvSdVA5TLC",
+      "artist_ids": [
+        "2hGh5VOeeqimQFxqXvfCUf"
+      ],
+      "played_at_utc": "2026-11-30 22:44:41Z",
+      "played_at_local": "2026-11-30 19:44:41 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
     {
       "track": "Tomasz Stanko Quartet — Trista",
       "artist": "Tomasz Stanko Quartet",
@@ -16565,6 +16839,16 @@
     }
   ],
   "playback_context": [
+    {
+      "captured_utc": "2026-12-01 02:35:40Z",
+      "is_playing": false,
+      "track": null,
+      "playback_state": "ONLINE (idle session)",
+      "device_type": "Smartphone",
+      "device_name": "iPhone",
+      "volume_percent": 100,
+      "volume_telemetry": "IDLE (session present, no playback)"
+    },
     {
       "captured_utc": "2026-11-29 07:41:14Z",
       "is_playing": false,
