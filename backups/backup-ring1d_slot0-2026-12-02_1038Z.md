@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-01_0144Z
+ snapshot_utc : 2026-12-02_1038Z
  ring_days    : 1
  slot         : 0/2
  period_hours : 12
@@ -546,7 +546,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-11-30T07:56:53+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-02T02:02:34+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -716,13 +716,13 @@ TARGET.............. gnlz.cl
 PROFILE............. FULL-SPECTRUM
 STATUS.............. ONLINE
 HTTP................ 200 OK
-LATENCY............. 183 ms
-TTFB................ 182 ms
+LATENCY............. 346 ms
+TTFB................ 345 ms
 UPTIME_24H.......... 100.000%
 UPTIME_7D........... 99.987%
 UPTIME_30D.......... 99.982%
 TLS_POSTURE......... ACCEPTABLE
-TLS_EXPIRY.......... 89d
+TLS_EXPIRY.......... 87d
 EDGE_SIGNAL......... PRESENT
 ORIGIN_EXPOSURE..... EDGE MASKED
 DNS_FOOTPRINT....... CLEAN
@@ -751,7 +751,7 @@ BOT_RATIO........... 11.8%
 CACHE_SIGNAL........ ACTIVE
 CONTENT_LENGTH...... 10 KB
 ANOMALY_SIGNAL...... NONE
-LAST_PROBE_UTC...... 2026-11-30T13:15:50Z
+LAST_PROBE_UTC...... 2026-12-01T20:44:05Z
 DATA_STATE.......... LIVE
 PROBE_CONFIDENCE.... HIGH
 ```
@@ -791,19 +791,19 @@ Presence Vector Telemetry — Remote Node
 ────────────────────────────────────────────
 region         : Santiago, Chile
 zone           : Santiago Centro
-location       : urban_sector
-latitude       : -33.443747
-longitude      : -70.650406
-altitude       : 135 m
-gps_accuracy   : ±4.8 m
-heading        : 342°
-speed          : 0.4 km/h
+location       : pedestrian_axis
+latitude       : -33.437308
+longitude      : -70.647103
+altitude       : 101 m
+gps_accuracy   : ±5.0 m
+heading        : 299°
+speed          : 0.6 km/h
 status         : stationary
-phase          : workday
-local_time     : 14:46
+phase          : early_morning
+local_time     : 06:45
 timezone       : America/Santiago
 signal         : nominal
-updated_utc    : 2026-11-30 17:46:45 UTC
+updated_utc    : 2026-12-02 09:45:11 UTC
 ```
 <!-- telemetry-presence:end -->
 
@@ -922,7 +922,7 @@ A reminder that we are star-stuff — and that the universe can be understood, m
 VOYAGER TELEMETRY — CLI FEED (NASA/JPL)
 ------------------------------------------------------------
 DSN endpoint (source)    : https://eyes.jpl.nasa.gov/dsn/data/dsn.xml
-DSN snapshot (UTC)       : 2026-11-30 08:38:04Z
+DSN snapshot (UTC)       : 2026-12-02 02:56:33Z
 ------------------------------------------------------------
 Target                   : VOYAGER 1
 SITREP                   : AMBER
@@ -933,15 +933,15 @@ Downlink                 : INACTIVE
 Uplink                   : INACTIVE
 Signal (power/freq)      : N/A
 ------------------------------------------------------------
-Earth distance           : 25.93e9 km | 173.303 AU
-Heliocentric distance    : 172.506 AU
-Relative speed           : 37.225 km/s
+Earth distance           : 25.93e9 km | 173.323 AU
+Heliocentric distance    : 172.523 AU
+Relative speed           : 36.900 km/s
 ------------------------------------------------------------
-One-way light time       : 24:01:19
-Round-trip latency       : 48:02:38
+One-way light time       : 24:01:29
+Round-trip latency       : 48:02:58
 ------------------------------------------------------------
-Δ distance (since last)  : +889,228 km
-Mission age              : 49 years, 98 days
+Δ distance (since last)  : +1.758e6 km
+Mission age              : 49 years, 100 days
 ------------------------------------------------------------
 Target                   : VOYAGER 2
 SITREP                   : AMBER
@@ -952,19 +952,19 @@ Downlink                 : INACTIVE
 Uplink                   : INACTIVE
 Signal (power/freq)      : N/A
 ------------------------------------------------------------
-Earth distance           : 21.72e9 km | 145.177 AU
-Heliocentric distance    : 144.610 AU
-Relative speed           : 39.862 km/s
+Earth distance           : 21.72e9 km | 145.208 AU
+Heliocentric distance    : 144.625 AU
+Relative speed           : 39.706 km/s
 ------------------------------------------------------------
-One-way light time       : 20:07:24
-Round-trip latency       : 40:14:48
+One-way light time       : 20:07:40
+Round-trip latency       : 40:15:19
 ------------------------------------------------------------
-Δ distance (since last)  : +1.337e6 km
-Mission age              : 49 years, 114 days
+Δ distance (since last)  : +2.687e6 km
+Mission age              : 49 years, 116 days
 ------------------------------------------------------------
 Interstellar data (ref)  : >65,000,000,000 bits returned (historical NASA milestone)
 ------------------------------------------------------------
-Report generated (UTC)   : 2026-11-30 08:38:06Z
+Report generated (UTC)   : 2026-12-02 02:56:36Z
 ```
 
 <!-- VOYAGER:END -->
@@ -1508,75 +1508,75 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : Tomasz Stanko Quartet — Trista
-Artist                    : Tomasz Stanko Quartet
-Title                     : Trista
-Album                     : Lontano
-Spotify URI               : spotify:track:4371532zjTS1Llm2ZBxyEn
-Spotify URL               : https://open.spotify.com/track/4371532zjTS1Llm2ZBxyEn
+Track                     : Soundgarden — Holy Water - Remastered 2016
+Artist                    : Soundgarden
+Title                     : Holy Water - Remastered 2016
+Album                     : Badmotorfinger (25th Anniversary Remaster)
+Spotify URI               : spotify:track:79gz4gtaK0iewV0EWxtGyB
+Spotify URL               : https://open.spotify.com/track/79gz4gtaK0iewV0EWxtGyB
 ------------------------------------------------------------
-Played at (UTC)           : 2026-11-30 03:21:47Z
-Played at (local)         : 2026-11-30 00:21:47 -03
-Local hour                : 00:00
+Played at (UTC)           : 2026-12-01 06:16:30Z
+Played at (local)         : 2026-12-01 03:16:30 -03
+Local hour                : 03:00
 Daypart                   : NIGHT
-Time since play           : 08:30:41
-Gap from previous play    : 00:04:36
+Time since play           : 16:33:29
+Gap from previous play    : 03:48:00
 ------------------------------------------------------------
-Previous song             : Tomasz Stanko Quintet — Terminal 7
+Previous song             : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster
 Same artist as previous   : NO
 Same track as previous    : NO
-Track plays (retained)    : 11
-Artist plays (retained)   : 11
+Track plays (retained)    : 1
+Artist plays (retained)   : 61
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : Tomasz Stanko Quintet — Terminal 7 | 2026-11-30 00:17:11 -03
-Previous track #2         : Soundgarden — Dusty | 2026-11-29 04:25:02 -03
-Previous track #3         : Morphine — Spaceman Charm | 2026-11-28 22:58:20 -03
-Previous track #4         : Soundgarden — Zero Chance | 2026-11-28 20:35:04 -03
-Previous track #5         : Soundgarden — Rhinosaur | 2026-11-28 20:30:45 -03
-Previous track #6         : Soundgarden — Pretty Noose | 2026-11-28 20:27:31 -03
-Previous track #7         : Gui Boratto — Too Late | 2026-11-28 09:57:52 -03
-Previous track #8         : Steve Mac, Paul Harris — You - FPS Remix | 2026-11-28 09:46:03 -03
-Previous track #9         : SFJ, SHOLTO, David Bardon — Shinobi | 2026-11-28 09:26:54 -03
-Previous track #10        : Cam Cole — Feeling Me Now | 2026-11-28 09:23:29 -03
-Previous track #11        : Morphine — A Good Woman Is Hard To Find | 2026-11-28 09:15:40 -03
-Previous track #12        : Morphine — Cocoon | 2026-11-28 09:11:30 -03
-Previous track #13        : Morphine — Spaceman Charm | 2026-11-28 09:07:40 -03
-Previous track #14        : Radiohead — I Will | 2026-11-26 21:23:26 -03
-Previous track #15        : Radiohead — There, There | 2026-11-26 20:58:16 -03
-Previous track #16        : Radiohead — The Gloaming | 2026-11-26 20:52:52 -03
-Previous track #17        : Radiohead — Where I End and You Begin | 2026-11-26 20:47:06 -03
-Previous track #18        : Radiohead — Go To Sleep | 2026-11-26 20:42:37 -03
-Previous track #19        : The Chemical Brothers, Q-Tip — Go | 2026-11-23 14:30:03 -03
-Previous track #20        : Radiohead — Paranoid Android | 2026-11-22 05:41:10 -03
-Previous track #21        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-22 04:09:49 -03
-Previous track #22        : Limp Bizkit — Nookie | 2026-11-20 21:11:40 -03
-Previous track #23        : Linkin Park — By Myself | 2026-11-20 20:53:10 -03
-Previous track #24        : Rage Against The Machine — Wake Up | 2026-11-20 20:47:23 -03
-Previous track #25        : Rage Against The Machine — Killing In the Name | 2026-11-20 17:51:46 -03
-Previous track #26        : Rage Against The Machine — Bombtrack | 2026-11-20 16:22:43 -03
-Previous track #27        : Kyuss — Demon Cleaner | 2026-11-20 16:18:30 -03
-Previous track #28        : Gruntruck — Crazy Love | 2026-11-20 15:19:59 -03
-Previous track #29        : Helmet — Exactly What You Wanted | 2026-11-20 15:14:27 -03
-Previous track #30        : Mother Love Bone — Hold Your Head Up | 2026-11-20 15:11:02 -03
-Previous track #31        : Silverchair — Leave Me Out | 2026-11-20 15:05:46 -03
-Previous track #32        : Porno for Pyros — Pets | 2026-11-20 15:02:46 -03
-Previous track #33        : Gruntruck — Machine Action | 2026-11-20 14:53:14 -03
-Previous track #34        : Mad Season — Lifeless Dead | 2026-11-20 14:46:59 -03
-Previous track #35        : Mother Love Bone — These R No Blues | 2026-11-20 14:42:15 -03
-Previous track #36        : Helmet — Unsung | 2026-11-20 14:39:12 -03
-Previous track #37        : Soundgarden — Birth Ritual | 2026-11-20 14:08:40 -03
-Previous track #38        : Local H — High-Fiving MF | 2026-11-20 14:02:38 -03
-Previous track #39        : Mad Season — Locomotive | 2026-11-20 13:57:14 -03
-Previous track #40        : Helmet — Biscuits For Smut | 2026-11-20 13:52:45 -03
+Previous track #1         : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster | 2026-11-30 23:28:30 -03
+Previous track #2         : Helmet — Tic | 2026-11-30 23:24:07 -03
+Previous track #3         : Soundgarden — Room A Thousand Years Wide - Remastered 2016 | 2026-11-30 23:16:02 -03
+Previous track #4         : Kyuss — Demon Cleaner | 2026-11-30 23:12:00 -03
+Previous track #5         : Jerry Cantrell — Anger Rising | 2026-11-30 23:06:52 -03
+Previous track #6         : Rage Against The Machine — Born of a Broken Man | 2026-11-30 22:57:58 -03
+Previous track #7         : Helmet — Wilma's Rainbow | 2026-11-30 22:53:21 -03
+Previous track #8         : Soundgarden — Bones Of Birds | 2026-11-30 22:49:10 -03
+Previous track #9         : Rage Against The Machine — Freedom | 2026-11-30 22:40:55 -03
+Previous track #10        : Rage Against The Machine — Freedom | 2026-11-30 22:33:56 -03
+Previous track #11        : Helmet — He Feels Bad | 2026-11-30 20:32:51 -03
+Previous track #12        : Incubus — 11 am | 2026-11-30 20:14:58 -03
+Previous track #13        : Tad — Just Bought the Farm | 2026-11-30 20:05:37 -03
+Previous track #14        : Rage Against The Machine — Bombtrack | 2026-11-30 19:49:01 -03
+Previous track #15        : John Coltrane — Blue World | 2026-11-30 19:44:41 -03
+Previous track #16        : Tomasz Stanko Quartet — Trista | 2026-11-30 00:21:47 -03
+Previous track #17        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-30 00:17:11 -03
+Previous track #18        : Soundgarden — Dusty | 2026-11-29 04:25:02 -03
+Previous track #19        : Morphine — Spaceman Charm | 2026-11-28 22:58:20 -03
+Previous track #20        : Soundgarden — Zero Chance | 2026-11-28 20:35:04 -03
+Previous track #21        : Soundgarden — Rhinosaur | 2026-11-28 20:30:45 -03
+Previous track #22        : Soundgarden — Pretty Noose | 2026-11-28 20:27:31 -03
+Previous track #23        : Gui Boratto — Too Late | 2026-11-28 09:57:52 -03
+Previous track #24        : Steve Mac, Paul Harris — You - FPS Remix | 2026-11-28 09:46:03 -03
+Previous track #25        : SFJ, SHOLTO, David Bardon — Shinobi | 2026-11-28 09:26:54 -03
+Previous track #26        : Cam Cole — Feeling Me Now | 2026-11-28 09:23:29 -03
+Previous track #27        : Morphine — A Good Woman Is Hard To Find | 2026-11-28 09:15:40 -03
+Previous track #28        : Morphine — Cocoon | 2026-11-28 09:11:30 -03
+Previous track #29        : Morphine — Spaceman Charm | 2026-11-28 09:07:40 -03
+Previous track #30        : Radiohead — I Will | 2026-11-26 21:23:26 -03
+Previous track #31        : Radiohead — There, There | 2026-11-26 20:58:16 -03
+Previous track #32        : Radiohead — The Gloaming | 2026-11-26 20:52:52 -03
+Previous track #33        : Radiohead — Where I End and You Begin | 2026-11-26 20:47:06 -03
+Previous track #34        : Radiohead — Go To Sleep | 2026-11-26 20:42:37 -03
+Previous track #35        : The Chemical Brothers, Q-Tip — Go | 2026-11-23 14:30:03 -03
+Previous track #36        : Radiohead — Paranoid Android | 2026-11-22 05:41:10 -03
+Previous track #37        : Tomasz Stanko Quintet — Terminal 7 | 2026-11-22 04:09:49 -03
+Previous track #38        : Limp Bizkit — Nookie | 2026-11-20 21:11:40 -03
+Previous track #39        : Linkin Park — By Myself | 2026-11-20 20:53:10 -03
+Previous track #40        : Rage Against The Machine — Wake Up | 2026-11-20 20:47:23 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
 Last playlist             : Homeland (TV Series) Jazz Collection
-Context observed (local)  : 2026-11-30 00:21:47 -03
-Track observed in context : Tomasz Stanko Quartet — Trista
+Context observed (local)  : 2026-11-30 19:44:41 -03
+Track observed in context : John Coltrane — Blue World
 Spotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi
 Spotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi
 ------------------------------------------------------------
@@ -1592,62 +1592,62 @@ Previous playlist #9      : Homeland (TV Series) Jazz Collection | 2026-10-21 13
 ------------------------------------------------------------
 LAST KNOWN PLAYBACK CONTEXT
 ------------------------------------------------------------
-Last known device type    : Computer
-Last known device name    : Felipe’s MacBook Air Silicon
-Last known volume         : 90%
+Last known device type    : Smartphone
+Last known device name    : iPhone
+Last known volume         : 100%
 Volume telemetry          : IDLE (session present, no playback)
-Volume bar                : ▁▁▂▃▃▄▅▅▆▇▇
-Context observed (UTC)    : 2026-11-28 23:45:10Z
+Volume bar                : ▁▁▂▃▃▄▅▅▆▇▇█
+Context observed (UTC)    : 2026-12-01 02:35:40Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 20
-Unique tracks             : 19
-Unique artists            : 10
-Replay ratio              : █░░░░░░░░░░░░░░░░░  5.0%
-Artist diversity          : █████████░░░░░░░░░  50.0%
-Dominant artist           : Radiohead
-Dominant artist share     : ████░░░░░░░░░░░░░░  25.0%
-Artist switch ratio       : ██████████░░░░░░░░  57.9%
+Observed events           : 35
+Unique tracks             : 33
+Unique artists            : 17
+Replay ratio              : █░░░░░░░░░░░░░░░░░  5.7%
+Artist diversity          : █████████░░░░░░░░░  48.6%
+Dominant artist           : Soundgarden
+Dominant artist share     : ████░░░░░░░░░░░░░░  20.0%
+Artist switch ratio       : █████████████░░░░░  73.5%
 Longest artist streak     : Radiohead × 5
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : ███░░░░░░░░░░░░░░░   15.0%
-Morning    06–12           : ██████░░░░░░░░░░░░   35.0%
-Afternoon  12–18           : █░░░░░░░░░░░░░░░░░    5.0%
-Evening    18–24           : ████████░░░░░░░░░░   45.0%
+Night      00–06           : ██░░░░░░░░░░░░░░░░   11.4%
+Morning    06–12           : ████░░░░░░░░░░░░░░   20.0%
+Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    0.0%
+Evening    18–24           : ████████████░░░░░░   68.6%
 Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-11-23 17:30:03Z
-History last play (7d)    : 2026-11-30 03:21:47Z
-Observed time span        : 153:51:44
-Mean inter-play gap       : 08:05:53
-Median inter-play gap     : 00:07:49
-Longest inactivity gap    : 78:12:34
-Listening intensity       : 0.13 tracks/hour
+History first play (7d)   : 2026-11-26 23:42:37Z
+History last play (7d)    : 2026-12-01 06:16:30Z
+Observed time span        : 102:33:53
+Mean inter-play gap       : 03:01:00
+Median inter-play gap     : 00:07:57
+Longest inactivity gap    : 35:44:14
+Listening intensity       : 0.34 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 00:00
-Peak hour (7d)            : 09:00
-Heatmap (24h)             : █                       
-Heatmap (7d)              : ▂   ▁    █    ▁     █▁▁ 
+Peak hour (24h)           : 22:00
+Peak hour (7d)            : 20:00
+Heatmap (24h)             :    ▂                ▅ ██
+Heatmap (7d)              : ▂  ▁▁    ▆         ▂█▁▅▄
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : ▂  ▄ █▁
+Activity (Mon→Sun)        : █  ▂ ▅ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :  ▃ ▃  ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃  
+Activity trend (30d)      : ▃ ▃  ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄ 
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
-Mon                       : █             ▄         
-Tue                       :                         
+Mon                       : ▃                  ▃▅ ██
+Tue                       :    █                    
 Wed                       :                         
 Thu                       :                     █▂  
 Fri                       :                         
@@ -1657,47 +1657,47 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 2
-Dominant artist           : Tomasz Stanko Quartet
-Listening pattern         : Light activity
-Daily activity status     : LOW
+Tracks played (last 24h)  : 14
+Dominant artist           : Soundgarden
+Listening pattern         : Regular cadence
+Daily activity status     : MEDIUM
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-23 11:52:28Z → 2026-11-30 11:52:28Z
-Tracks played (7d)        : 20
-Dominant artist           : Radiohead
+Week window (UTC)         : 2026-11-24 22:49:58Z → 2026-12-01 22:49:58Z
+Tracks played (7d)        : 35
+Dominant artist           : Soundgarden
 Cadence classification    : MEDIUM
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 1
-Sessions (7d)             : 8
-Avg inter-play gap        : 08:05:53
+Sessions (24h)            : 3
+Sessions (7d)             : 10
+Avg inter-play gap        : 03:01:00
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : ambient jazz(2) | free jazz(2) | jazz(2)
-Top genres (7d)           : alternative rock(5) | art rock(5) | grunge(4) | hard rock(4) | post-grunge(4) | ambient jazz(3)
+Top genres (24h)          : grunge(9) | alternative metal(7) | post-grunge(6) | noise rock(4) | nu metal(4) | groove metal(3)
+Top genres (7d)           : grunge(13) | post-grunge(10) | alternative metal(8) | alternative rock(7) | hard rock(7) | art rock(5)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Morphine — Spaceman Charm → Tomasz Stanko Quartet — Trista
-Playback timestamp Δ      : 2026-11-29 01:58:20Z → 2026-11-30 03:21:47Z
+Track transition          : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster → Soundgarden — Holy Water - Remastered 2016
+Playback timestamp Δ      : 2026-12-01 02:28:30Z → 2026-12-01 06:16:30Z
 State transition          : NO CHANGE
-Telemetry interval        : 11:24:42
+Telemetry interval        : 20:14:19
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 881
+Events retained           : 897
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-11-30 00:21:47 -03
-Events (24h)              : 2
-Events (7d)               : 20
-Events (30d)              : 250
-Playlist contexts retained: 186
+Newest retained event     : 2026-12-01 03:16:30 -03
+Events (24h)              : 14
+Events (7d)               : 35
+Events (30d)              : 221
+Playlist contexts retained: 187
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
 ------------------------------------------------------------
@@ -1725,7 +1725,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-11-30 11:52:28Z
+Report generated (UTC)    : 2026-12-01 22:49:58Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -2164,7 +2164,7 @@ Building       0 secs         ○○○○○○○○○○○○○○○○�
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 30/11/2026 18:09:29 UTC
+Last updated     : 01/12/2026 13:54:13 UTC
 
 ```
 <!--END_SECTION:wakastats-->
