@@ -915,7 +915,7 @@ A reminder that we are star-stuff — and that the universe can be understood, m
 VOYAGER TELEMETRY — CLI FEED (NASA/JPL)
 ------------------------------------------------------------
 DSN endpoint (source)    : https://eyes.jpl.nasa.gov/dsn/data/dsn.xml
-DSN snapshot (UTC)       : 2026-12-01 02:29:12Z
+DSN snapshot (UTC)       : 2026-12-02 02:56:33Z
 ------------------------------------------------------------
 Target                   : VOYAGER 1
 SITREP                   : AMBER
@@ -926,15 +926,15 @@ Downlink                 : INACTIVE
 Uplink                   : INACTIVE
 Signal (power/freq)      : N/A
 ------------------------------------------------------------
-Earth distance           : 25.93e9 km | 173.312 AU
-Heliocentric distance    : 172.513 AU
-Relative speed           : 37.088 km/s
+Earth distance           : 25.93e9 km | 173.323 AU
+Heliocentric distance    : 172.523 AU
+Relative speed           : 36.900 km/s
 ------------------------------------------------------------
-One-way light time       : 24:01:23
-Round-trip latency       : 48:02:47
+One-way light time       : 24:01:29
+Round-trip latency       : 48:02:58
 ------------------------------------------------------------
-Δ distance (since last)  : +1.308e6 km
-Mission age              : 49 years, 99 days
+Δ distance (since last)  : +1.758e6 km
+Mission age              : 49 years, 100 days
 ------------------------------------------------------------
 Target                   : VOYAGER 2
 SITREP                   : AMBER
@@ -945,19 +945,19 @@ Downlink                 : INACTIVE
 Uplink                   : INACTIVE
 Signal (power/freq)      : N/A
 ------------------------------------------------------------
-Earth distance           : 21.72e9 km | 145.190 AU
-Heliocentric distance    : 144.617 AU
-Relative speed           : 39.797 km/s
+Earth distance           : 21.72e9 km | 145.208 AU
+Heliocentric distance    : 144.625 AU
+Relative speed           : 39.706 km/s
 ------------------------------------------------------------
-One-way light time       : 20:07:31
-Round-trip latency       : 40:15:01
+One-way light time       : 20:07:40
+Round-trip latency       : 40:15:19
 ------------------------------------------------------------
-Δ distance (since last)  : +1.979e6 km
-Mission age              : 49 years, 115 days
+Δ distance (since last)  : +2.687e6 km
+Mission age              : 49 years, 116 days
 ------------------------------------------------------------
 Interstellar data (ref)  : >65,000,000,000 bits returned (historical NASA milestone)
 ------------------------------------------------------------
-Report generated (UTC)   : 2026-12-01 02:29:15Z
+Report generated (UTC)   : 2026-12-02 02:56:36Z
 ```
 
 <!-- VOYAGER:END -->
