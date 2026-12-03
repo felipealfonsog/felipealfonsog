@@ -1,8 +1,98 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-02 21:43:10Z",
+  "updated_utc": "2026-12-03 21:36:04Z",
   "events": [
+    {
+      "track": "Godsmack — Dead And Broken",
+      "artist": "Godsmack",
+      "title": "Dead And Broken",
+      "album": "Faceless",
+      "uri": "spotify:track:5pMGIkjvSAH4Y6riePiBZz",
+      "url": "https://open.spotify.com/track/5pMGIkjvSAH4Y6riePiBZz",
+      "artist_ids": [
+        "6gZq1Q6bdOxsUPUG1TaFbF"
+      ],
+      "played_at_utc": "2026-12-03 00:48:16Z",
+      "played_at_local": "2026-12-02 21:48:16 -03",
+      "local_hour": 21,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:1iNAtkD0iP1wEE8ItzfjZk",
+      "context_url": "https://open.spotify.com/album/1iNAtkD0iP1wEE8ItzfjZk"
+    },
+    {
+      "track": "Godsmack — I Fucking Hate You",
+      "artist": "Godsmack",
+      "title": "I Fucking Hate You",
+      "album": "Faceless",
+      "uri": "spotify:track:2Uilp8alSjAxV0IXorUk9l",
+      "url": "https://open.spotify.com/track/2Uilp8alSjAxV0IXorUk9l",
+      "artist_ids": [
+        "6gZq1Q6bdOxsUPUG1TaFbF"
+      ],
+      "played_at_utc": "2026-12-03 00:42:42Z",
+      "played_at_local": "2026-12-02 21:42:42 -03",
+      "local_hour": 21,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:1iNAtkD0iP1wEE8ItzfjZk",
+      "context_url": "https://open.spotify.com/album/1iNAtkD0iP1wEE8ItzfjZk"
+    },
+    {
+      "track": "Godsmack — Re-Align",
+      "artist": "Godsmack",
+      "title": "Re-Align",
+      "album": "Faceless",
+      "uri": "spotify:track:5QxSNwBnEmCOUyos3iMjmd",
+      "url": "https://open.spotify.com/track/5QxSNwBnEmCOUyos3iMjmd",
+      "artist_ids": [
+        "6gZq1Q6bdOxsUPUG1TaFbF"
+      ],
+      "played_at_utc": "2026-12-03 00:38:35Z",
+      "played_at_local": "2026-12-02 21:38:35 -03",
+      "local_hour": 21,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:1iNAtkD0iP1wEE8ItzfjZk",
+      "context_url": "https://open.spotify.com/album/1iNAtkD0iP1wEE8ItzfjZk"
+    },
+    {
+      "track": "Godsmack — I Stand Alone",
+      "artist": "Godsmack",
+      "title": "I Stand Alone",
+      "album": "Faceless",
+      "uri": "spotify:track:6eYUbXmncekAKMYZcsSkyD",
+      "url": "https://open.spotify.com/track/6eYUbXmncekAKMYZcsSkyD",
+      "artist_ids": [
+        "6gZq1Q6bdOxsUPUG1TaFbF"
+      ],
+      "played_at_utc": "2026-12-03 00:34:14Z",
+      "played_at_local": "2026-12-02 21:34:14 -03",
+      "local_hour": 21,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:1iNAtkD0iP1wEE8ItzfjZk",
+      "context_url": "https://open.spotify.com/album/1iNAtkD0iP1wEE8ItzfjZk"
+    },
+    {
+      "track": "Godsmack — Make Me Believe",
+      "artist": "Godsmack",
+      "title": "Make Me Believe",
+      "album": "Faceless",
+      "uri": "spotify:track:5boASBhBqRFYdD7V4VqfpQ",
+      "url": "https://open.spotify.com/track/5boASBhBqRFYdD7V4VqfpQ",
+      "artist_ids": [
+        "6gZq1Q6bdOxsUPUG1TaFbF"
+      ],
+      "played_at_utc": "2026-12-03 00:29:52Z",
+      "played_at_local": "2026-12-02 21:29:52 -03",
+      "local_hour": 21,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:1iNAtkD0iP1wEE8ItzfjZk",
+      "context_url": "https://open.spotify.com/album/1iNAtkD0iP1wEE8ItzfjZk"
+    },
     {
       "track": "Kamasi Washington — Truth",
       "artist": "Kamasi Washington",
