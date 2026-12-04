@@ -2076,9 +2076,9 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 02 December 2026
+From: 04 December 2023 - To: 03 December 2026
 
-Total Time       : 1,078 hrs 12 mins
+Total Time       : 1,078 hrs 18 mins
 Mostly coding in : Other
 Daily average    : 59 mins
 Best day         : 2026-11-26 — 21 hrs 27 mins
@@ -2087,7 +2087,7 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,077 hrs 15 mins ●●●●●●●●●●●●●●●●●●●●●●●●●◔  99.91 %
+Other          1,080 hrs 3 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
 Bash           177 hrs 35 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.47 %
 Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.19 %
 HTML           141 hrs 2 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.08 %
@@ -2099,7 +2099,7 @@ C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○�
 YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.54 %
 INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.37 %
 JavaScript     35 hrs 50 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.32 %
-Common Lisp    24 hrs 3 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.23 %
+Common Lisp    24 hrs 9 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.24 %
 CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.05 %
 TeX            13 hrs 34 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.26 %
 Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
@@ -2115,32 +2115,32 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 
 OPERATING SYSTEMS
 -----------------
-Mac            1,437 hrs      ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          715 hrs 2 mins ●●●●●●●●●●●●●●●●●○○○○○○○○○  66.32 %
+Mac            1,439 hrs 53 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Linux          715 hrs 2 mins ●●●●●●●●●●●●●●●●●○○○○○○○○○  66.31 %
 
 EDITORS - APPS
 --------------
-Firefox        732 hrs 35 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  67.94 %
-VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  61.18 %
+Firefox        735 hrs 8 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  68.18 %
+VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  61.17 %
 Vim            338 hrs 28 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.39 %
-Spotify        78 hrs         ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.24 %
-Terminal       65 hrs 4 mins  ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.04 %
-‎WhatsApp      51 hrs 6 mins  ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.74 %
-Acrobat        34 hrs 1 min   ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
+Spotify        78 hrs 1 min   ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.24 %
+Terminal       65 hrs 5 mins  ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.04 %
+‎WhatsApp      51 hrs 8 mins  ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.74 %
+Acrobat        34 hrs 5 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
 Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.65 %
 Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.26 %
 Dia            22 hrs 27 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.08 %
-FileZilla      21 hrs 29 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   1.99 %
+FileZilla      21 hrs 36 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.00 %
 TeXstudio      14 hrs 55 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.38 %
 Chrome         14 hrs 1 min   ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.30 %
 Notes          12 hrs 30 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.16 %
-Codex Vscode   12 hrs 23 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.15 %
+Codex Vscode   12 hrs 26 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.15 %
 TextMate       11 hrs 35 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.07 %
 Preview        6 hrs 18 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.59 %
 Antigravity    6 hrs 16 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.58 %
 Zoom           5 hrs 30 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
 Skim           4 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.37 %
-TorBrowser     3 hrs 21 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.31 %
+TorBrowser     3 hrs 23 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.31 %
 Cyberduck      1 hr 19 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.12 %
 TeXShop        51 mins        ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.08 %
 Textmate       44 mins        ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.07 %
@@ -2148,16 +2148,16 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 
 CATEGORIES
 ----------
-Coding         1,313 hrs 31 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       733 hrs 38 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  68.04 %
-Meeting        62 hrs 1 min   ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.75 %
-AI Coding      29 hrs         ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.69 %
+Coding         1,313 hrs 46 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Browsing       736 hrs 12 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  68.27 %
+Meeting        62 hrs 3 mins  ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.75 %
+AI Coding      29 hrs 3 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.70 %
 Writing Docs   17 hrs 14 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.60 %
 Building       0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 03/12/2026 19:14:47 UTC
+Last updated     : 04/12/2026 12:38:58 UTC
 
 ```
 <!--END_SECTION:wakastats-->
