@@ -1512,7 +1512,7 @@ Played at (UTC)           : 2026-12-03 00:48:16Z
 Played at (local)         : 2026-12-02 21:48:16 -03
 Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 20:47:48
+Time since play           : 34:17:31
 Gap from previous play    : 00:05:34
 ------------------------------------------------------------
 Previous song             : Godsmack — I Fucking Hate You
@@ -1594,47 +1594,47 @@ Context observed (UTC)    : 2026-12-01 02:35:40Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 50
-Unique tracks             : 45
-Unique artists            : 24
-Replay ratio              : ██░░░░░░░░░░░░░░░░  10.0%
-Artist diversity          : █████████░░░░░░░░░  48.0%
+Observed events           : 45
+Unique tracks             : 40
+Unique artists            : 23
+Replay ratio              : ██░░░░░░░░░░░░░░░░  11.1%
+Artist diversity          : █████████░░░░░░░░░  51.1%
 Dominant artist           : Soundgarden
-Dominant artist share     : ███░░░░░░░░░░░░░░░  14.0%
-Artist switch ratio       : █████████████░░░░░  73.5%
-Longest artist streak     : Radiohead × 5
+Dominant artist share     : ███░░░░░░░░░░░░░░░  15.6%
+Artist switch ratio       : ██████████████░░░░  79.5%
+Longest artist streak     : Godsmack × 5
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : ██░░░░░░░░░░░░░░░░   10.0%
-Morning    06–12           : ███░░░░░░░░░░░░░░░   14.0%
+Night      00–06           : ██░░░░░░░░░░░░░░░░   11.1%
+Morning    06–12           : ███░░░░░░░░░░░░░░░   15.6%
 Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    0.0%
-Evening    18–24           : ██████████████░░░░   76.0%
+Evening    18–24           : █████████████░░░░░   73.3%
 Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-11-26 23:42:37Z
+History first play (7d)   : 2026-11-28 12:07:40Z
 History last play (7d)    : 2026-12-03 00:48:16Z
-Observed time span        : 145:05:39
-Mean inter-play gap       : 02:57:40
-Median inter-play gap     : 00:05:46
-Longest inactivity gap    : 35:44:14
-Listening intensity       : 0.34 tracks/hour
+Observed time span        : 108:40:36
+Mean inter-play gap       : 02:28:12
+Median inter-play gap     : 00:05:48
+Longest inactivity gap    : 24:06:12
+Listening intensity       : 0.41 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 21:00
+Peak hour (24h)           : N/A
 Peak hour (7d)            : 20:00
-Heatmap (24h)             :                      █  
-Heatmap (7d)              : ▁  ▁▁    ▄         ▁█▅▃▃
+Heatmap (24h)             : N/A
+Heatmap (7d)              : ▁  ▁▁    ▅         ▁█▇▄▄
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : █▅▂▂ ▅ 
+Activity (Mon→Sun)        : █▅▂  ▅ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▃  ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁ 
+Activity trend (30d)      :   ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1642,7 +1642,7 @@ WEEKLY HOUR MATRIX (7d history)
 Mon                       : ▃                  ▃▅ ██
 Tue                       :    ▃                █▆  
 Wed                       :                      █  
-Thu                       :                     █▂  
+Thu                       :                         
 Fri                       :                         
 Sat                       :          █          ▃ ▁ 
 Sun                       :     █                   
@@ -1650,46 +1650,46 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 5
-Dominant artist           : Godsmack
-Listening pattern         : Light activity
-Daily activity status     : LOW
+Tracks played (last 24h)  : 0
+Dominant artist           : N/A
+Listening pattern         : No activity
+Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-26 21:36:04Z → 2026-12-03 21:36:04Z
-Tracks played (7d)        : 50
+Week window (UTC)         : 2026-11-27 11:05:47Z → 2026-12-04 11:05:47Z
+Tracks played (7d)        : 45
 Dominant artist           : Soundgarden
 Cadence classification    : HIGH
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 1
-Sessions (7d)             : 12
-Avg inter-play gap        : 02:57:40
+Sessions (24h)            : N/A
+Sessions (7d)             : 10
+Avg inter-play gap        : 02:28:12
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : alternative metal(5) | hard rock(5) | metal(5) | nu metal(5) | rap metal(5)
+Top genres (24h)          : N/A
 Top genres (7d)           : jazz(14) | alternative metal(13) | grunge(13) | hard rock(12) | nu metal(10) | post-grunge(10)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Kamasi Washington — Truth → Godsmack — Dead And Broken
-Playback timestamp Δ      : 2026-12-02 00:23:40Z → 2026-12-03 00:48:16Z
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 23:52:54
+Telemetry interval        : 13:29:43
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 912
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-02 21:48:16 -03
-Events (24h)              : 5
-Events (7d)               : 50
-Events (30d)              : 223
+Events (24h)              : 0
+Events (7d)               : 45
+Events (30d)              : 216
 Playlist contexts retained: 196
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1718,7 +1718,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-03 21:36:04Z
+Report generated (UTC)    : 2026-12-04 11:05:47Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
