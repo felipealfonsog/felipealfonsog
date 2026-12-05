@@ -1,8 +1,206 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-05 13:29:23Z",
+  "updated_utc": "2026-12-05 21:56:24Z",
   "events": [
+    {
+      "track": "Silverchair — Israel's Son",
+      "artist": "Silverchair",
+      "title": "Israel's Son",
+      "album": "Israel's Son",
+      "uri": "spotify:track:2fahqVU2lfnlzvgNwCnEwD",
+      "url": "https://open.spotify.com/track/2fahqVU2lfnlzvgNwCnEwD",
+      "artist_ids": [
+        "4iudEcmuPlYNdbP3e1bdn1"
+      ],
+      "played_at_utc": "2026-12-05 21:52:30Z",
+      "played_at_local": "2026-12-05 18:52:30 -03",
+      "local_hour": 18,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:4kp8sfeCDUMm4JKRdrD3aC",
+      "context_url": "https://open.spotify.com/album/4kp8sfeCDUMm4JKRdrD3aC"
+    },
+    {
+      "track": "Helmet — Unsung",
+      "artist": "Helmet",
+      "title": "Unsung",
+      "album": "Unsung",
+      "uri": "spotify:track:5ZBg3sIQYw2lAjJZo95LOh",
+      "url": "https://open.spotify.com/track/5ZBg3sIQYw2lAjJZo95LOh",
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "played_at_utc": "2026-12-05 21:46:59Z",
+      "played_at_local": "2026-12-05 18:46:59 -03",
+      "local_hour": 18,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:0U7asaf4jS8EORTjHEWNcJ",
+      "context_url": "https://open.spotify.com/album/0U7asaf4jS8EORTjHEWNcJ"
+    },
+    {
+      "track": "Origin — The Aftermath",
+      "artist": "Origin",
+      "title": "The Aftermath",
+      "album": "Antithesis",
+      "uri": "spotify:track:5y25DV4hGYUizcnAH1kFgM",
+      "url": "https://open.spotify.com/track/5y25DV4hGYUizcnAH1kFgM",
+      "artist_ids": [
+        "4Mmo0f1kp7dyyH3UbK9vUU"
+      ],
+      "played_at_utc": "2026-12-05 21:45:25Z",
+      "played_at_local": "2026-12-05 18:45:25 -03",
+      "local_hour": 18,
+      "weekday": 5,
+      "context_type": "artist",
+      "context_uri": "spotify:artist:4Mmo0f1kp7dyyH3UbK9vUU",
+      "context_url": "https://open.spotify.com/artist/4Mmo0f1kp7dyyH3UbK9vUU"
+    },
+    {
+      "track": "Helmet — Give It",
+      "artist": "Helmet",
+      "title": "Give It",
+      "album": "Meantime",
+      "uri": "spotify:track:6rVleAFgtmJ04Omk6Mmon5",
+      "url": "https://open.spotify.com/track/6rVleAFgtmJ04Omk6Mmon5",
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "played_at_utc": "2026-12-05 21:43:02Z",
+      "played_at_local": "2026-12-05 18:43:02 -03",
+      "local_hour": 18,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:0U7asaf4jS8EORTjHEWNcJ",
+      "context_url": "https://open.spotify.com/album/0U7asaf4jS8EORTjHEWNcJ"
+    },
+    {
+      "track": "Helmet — Iron Head",
+      "artist": "Helmet",
+      "title": "Iron Head",
+      "album": "Meantime",
+      "uri": "spotify:track:2FhUbI3O3YQ3N5eGSUDwbX",
+      "url": "https://open.spotify.com/track/2FhUbI3O3YQ3N5eGSUDwbX",
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "played_at_utc": "2026-12-05 21:38:45Z",
+      "played_at_local": "2026-12-05 18:38:45 -03",
+      "local_hour": 18,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:0U7asaf4jS8EORTjHEWNcJ",
+      "context_url": "https://open.spotify.com/album/0U7asaf4jS8EORTjHEWNcJ"
+    },
+    {
+      "track": "Helmet — In The Meantime",
+      "artist": "Helmet",
+      "title": "In The Meantime",
+      "album": "In The Meantime",
+      "uri": "spotify:track:2dMDDhsY8IwkbGNRzH2Gbf",
+      "url": "https://open.spotify.com/track/2dMDDhsY8IwkbGNRzH2Gbf",
+      "artist_ids": [
+        "0qB0cTENhSUc0feov5qbg0"
+      ],
+      "played_at_utc": "2026-12-05 21:35:23Z",
+      "played_at_local": "2026-12-05 18:35:23 -03",
+      "local_hour": 18,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:0U7asaf4jS8EORTjHEWNcJ",
+      "context_url": "https://open.spotify.com/album/0U7asaf4jS8EORTjHEWNcJ"
+    },
+    {
+      "track": "Soundgarden — Power Trip",
+      "artist": "Soundgarden",
+      "title": "Power Trip",
+      "album": "Louder Than Love",
+      "uri": "spotify:track:2itgUw0RkrEcqmMxtBzDM7",
+      "url": "https://open.spotify.com/track/2itgUw0RkrEcqmMxtBzDM7",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-12-05 21:29:59Z",
+      "played_at_local": "2026-12-05 18:29:59 -03",
+      "local_hour": 18,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:4Q1HXCFg84PfQRZlPCA4SH",
+      "context_url": "https://open.spotify.com/album/4Q1HXCFg84PfQRZlPCA4SH"
+    },
+    {
+      "track": "Soundgarden — Gun",
+      "artist": "Soundgarden",
+      "title": "Gun",
+      "album": "Louder Than Love",
+      "uri": "spotify:track:2ewbtB0DZhtkoFALbJhxxV",
+      "url": "https://open.spotify.com/track/2ewbtB0DZhtkoFALbJhxxV",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-12-05 21:25:50Z",
+      "played_at_local": "2026-12-05 18:25:50 -03",
+      "local_hour": 18,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:4Q1HXCFg84PfQRZlPCA4SH",
+      "context_url": "https://open.spotify.com/album/4Q1HXCFg84PfQRZlPCA4SH"
+    },
+    {
+      "track": "Soundgarden — Hands All Over",
+      "artist": "Soundgarden",
+      "title": "Hands All Over",
+      "album": "Louder Than Love",
+      "uri": "spotify:track:1P4NeCeT76MGWkgVV8uRxP",
+      "url": "https://open.spotify.com/track/1P4NeCeT76MGWkgVV8uRxP",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-12-05 21:21:08Z",
+      "played_at_local": "2026-12-05 18:21:08 -03",
+      "local_hour": 18,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:4Q1HXCFg84PfQRZlPCA4SH",
+      "context_url": "https://open.spotify.com/album/4Q1HXCFg84PfQRZlPCA4SH"
+    },
+    {
+      "track": "Soundgarden — Ugly Truth",
+      "artist": "Soundgarden",
+      "title": "Ugly Truth",
+      "album": "Louder Than Love",
+      "uri": "spotify:track:50qtzo7XUCP8JSgcpVcvHj",
+      "url": "https://open.spotify.com/track/50qtzo7XUCP8JSgcpVcvHj",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-12-05 21:15:07Z",
+      "played_at_local": "2026-12-05 18:15:07 -03",
+      "local_hour": 18,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:4Q1HXCFg84PfQRZlPCA4SH",
+      "context_url": "https://open.spotify.com/album/4Q1HXCFg84PfQRZlPCA4SH"
+    },
+    {
+      "track": "Morphine — Cocoon",
+      "artist": "Morphine",
+      "title": "Cocoon",
+      "album": "Cocoon",
+      "uri": "spotify:track:4r4IzMPDhN0CK5IoZXDW9n",
+      "url": "https://open.spotify.com/track/4r4IzMPDhN0CK5IoZXDW9n",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-05 17:42:24Z",
+      "played_at_local": "2026-12-05 14:42:24 -03",
+      "local_hour": 14,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
     {
       "track": "Morphine — Pretty Face",
       "artist": "Morphine",
@@ -17326,6 +17524,16 @@
     }
   ],
   "playback_context": [
+    {
+      "captured_utc": "2026-12-05 21:56:24Z",
+      "is_playing": true,
+      "track": "Silverchair — Tomorrow",
+      "playback_state": "ONLINE (active session)",
+      "device_type": "Computer",
+      "device_name": "Felipe’s MacBook Air Silicon",
+      "volume_percent": 90,
+      "volume_telemetry": "OK"
+    },
     {
       "captured_utc": "2026-12-01 22:49:58Z",
       "is_playing": false,
