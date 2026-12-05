@@ -2186,6 +2186,8 @@ Last updated     : 05/12/2026 15:05:23 UTC
 
 [![committers.top badge](https://user-badge.committers.top/chile/felipealfonsog.svg)](https://user-badge.committers.top/chile/felipealfonsog)
 
+[![committers.top badge](https://user-badge.committers.top/chile_public/felipealfonsog.svg)](https://user-badge.committers.top/chile_public/felipealfonsog)
+
 [![committers.top badge](https://user-badge.committers.top/chile_private/felipealfonsog.svg)](https://user-badge.committers.top/chile_private/felipealfonsog)
 
 <sub>*More information about the top committers in Chile [here](https://committers.top/chile_private).
