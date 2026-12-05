@@ -1,8 +1,170 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-05 03:41:07Z",
+  "updated_utc": "2026-12-05 13:29:23Z",
   "events": [
+    {
+      "track": "Morphine — Pretty Face",
+      "artist": "Morphine",
+      "title": "Pretty Face",
+      "album": "Cocoon",
+      "uri": "spotify:track:2pajMqsbRkwdUppNmjxdC7",
+      "url": "https://open.spotify.com/track/2pajMqsbRkwdUppNmjxdC7",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-05 12:51:35Z",
+      "played_at_local": "2026-12-05 09:51:35 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Cocoon",
+      "artist": "Morphine",
+      "title": "Cocoon",
+      "album": "Cocoon",
+      "uri": "spotify:track:4r4IzMPDhN0CK5IoZXDW9n",
+      "url": "https://open.spotify.com/track/4r4IzMPDhN0CK5IoZXDW9n",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-05 12:45:59Z",
+      "played_at_local": "2026-12-05 09:45:59 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Cocoon",
+      "artist": "Morphine",
+      "title": "Cocoon",
+      "album": "Cocoon",
+      "uri": "spotify:track:1pf9jX7Gp4917jQ1FA04by",
+      "url": "https://open.spotify.com/track/1pf9jX7Gp4917jQ1FA04by",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-05 12:42:16Z",
+      "played_at_local": "2026-12-05 09:42:16 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Justine",
+      "artist": "Morphine",
+      "title": "Justine",
+      "album": "Cocoon",
+      "uri": "spotify:track:6yiK95ZTP3q5iSVvKEEhvZ",
+      "url": "https://open.spotify.com/track/6yiK95ZTP3q5iSVvKEEhvZ",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-05 12:41:05Z",
+      "played_at_local": "2026-12-05 09:41:05 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Spaceman Charm",
+      "artist": "Morphine",
+      "title": "Spaceman Charm",
+      "album": "Cocoon",
+      "uri": "spotify:track:6xPb6xsbkQ5520W8GCjccg",
+      "url": "https://open.spotify.com/track/6xPb6xsbkQ5520W8GCjccg",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-05 12:36:39Z",
+      "played_at_local": "2026-12-05 09:36:39 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Patience",
+      "artist": "Morphine",
+      "title": "Patience",
+      "album": "Cocoon",
+      "uri": "spotify:track:1INpNUFFFAjmfvB632en8u",
+      "url": "https://open.spotify.com/track/1INpNUFFFAjmfvB632en8u",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-05 12:33:37Z",
+      "played_at_local": "2026-12-05 09:33:37 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Wig",
+      "artist": "Morphine",
+      "title": "Wig",
+      "album": "Cocoon",
+      "uri": "spotify:track:4yoj675QBKSlOA1OqfzDIC",
+      "url": "https://open.spotify.com/track/4yoj675QBKSlOA1OqfzDIC",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-05 12:29:51Z",
+      "played_at_local": "2026-12-05 09:29:51 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Tomorrow",
+      "artist": "Morphine",
+      "title": "Tomorrow",
+      "album": "Cocoon",
+      "uri": "spotify:track:7K8DhTEv1kLqWDHhra6R4V",
+      "url": "https://open.spotify.com/track/7K8DhTEv1kLqWDHhra6R4V",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-05 12:26:27Z",
+      "played_at_local": "2026-12-05 09:26:27 -03",
+      "local_hour": 9,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Godsmack — I Am",
+      "artist": "Godsmack",
+      "title": "I Am",
+      "album": "Faceless",
+      "uri": "spotify:track:72m1yQR3vB5If20JrsOHic",
+      "url": "https://open.spotify.com/track/72m1yQR3vB5If20JrsOHic",
+      "artist_ids": [
+        "6gZq1Q6bdOxsUPUG1TaFbF"
+      ],
+      "played_at_utc": "2026-12-03 05:47:49Z",
+      "played_at_local": "2026-12-03 02:47:49 -03",
+      "local_hour": 2,
+      "weekday": 3,
+      "context_type": "album",
+      "context_uri": "spotify:album:1iNAtkD0iP1wEE8ItzfjZk",
+      "context_url": "https://open.spotify.com/album/1iNAtkD0iP1wEE8ItzfjZk"
+    },
     {
       "track": "Godsmack — Dead And Broken",
       "artist": "Godsmack",
