@@ -1512,7 +1512,7 @@ Played at (UTC)           : 2026-12-03 00:48:16Z
 Played at (local)         : 2026-12-02 21:48:16 -03
 Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 44:10:56
+Time since play           : 50:52:51
 Gap from previous play    : 00:05:34
 ------------------------------------------------------------
 Previous song             : Godsmack — I Fucking Hate You
@@ -1634,7 +1634,7 @@ WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : █▅▂  ▅ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :   ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  
+Activity trend (30d)      :  ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁   
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1657,7 +1657,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-27 20:59:11Z → 2026-12-04 20:59:11Z
+Week window (UTC)         : 2026-11-28 03:41:07Z → 2026-12-05 03:41:07Z
 Tracks played (7d)        : 45
 Dominant artist           : Soundgarden
 Cadence classification    : HIGH
@@ -1680,7 +1680,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 09:53:25
+Telemetry interval        : 06:41:56
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1689,7 +1689,7 @@ Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-02 21:48:16 -03
 Events (24h)              : 0
 Events (7d)               : 45
-Events (30d)              : 213
+Events (30d)              : 212
 Playlist contexts retained: 196
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1718,7 +1718,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-04 20:59:11Z
+Report generated (UTC)    : 2026-12-05 03:41:07Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
