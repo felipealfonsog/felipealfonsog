@@ -539,7 +539,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-11-26T08:01:38+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-05T07:27:57+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -709,13 +709,13 @@ TARGET.............. gnlz.cl
 PROFILE............. FULL-SPECTRUM
 STATUS.............. ONLINE
 HTTP................ 200 OK
-LATENCY............. 244 ms
-TTFB................ 243 ms
+LATENCY............. 205 ms
+TTFB................ 204 ms
 UPTIME_24H.......... 100.000%
 UPTIME_7D........... 99.987%
 UPTIME_30D.......... 99.982%
 TLS_POSTURE......... ACCEPTABLE
-TLS_EXPIRY.......... 34d
+TLS_EXPIRY.......... 84d
 EDGE_SIGNAL......... PRESENT
 ORIGIN_EXPOSURE..... EDGE MASKED
 DNS_FOOTPRINT....... CLEAN
@@ -728,9 +728,9 @@ REFPOL.............. MISS
 PERMPOL............. MISS
 ROBOTS.............. PRESENT
 SECURITYTXT......... ABSENT
-TOR_BROWSER_COMPAT.. PASS
+TOR_BROWSER_COMPAT.. FAIL
 TOR_FETCH_MODE...... SOCKS5
-TOR_EXIT_RESULT..... SUCCESS
+TOR_EXIT_RESULT..... TIMEOUT_OR_DENY
 ONION_STATUS........ NOT_PRESENT
 ONION_LOCATION...... ABSENT
 SERVER_HINT......... Application-fronted
@@ -744,7 +744,7 @@ BOT_RATIO........... 11.8%
 CACHE_SIGNAL........ ACTIVE
 CONTENT_LENGTH...... 10 KB
 ANOMALY_SIGNAL...... NONE
-LAST_PROBE_UTC...... 2026-11-25T12:26:16Z
+LAST_PROBE_UTC...... 2026-12-05T11:42:09Z
 DATA_STATE.......... LIVE
 PROBE_CONFIDENCE.... HIGH
 ```
@@ -785,18 +785,18 @@ Presence Vector Telemetry — Remote Node
 region         : Santiago, Chile
 zone           : Santiago Centro
 location       : pedestrian_axis
-latitude       : -33.437846
-longitude      : -70.646991
-altitude       : 116 m
-gps_accuracy   : ±4.3 m
-heading        : 257°
-speed          : 0.7 km/h
-status         : resting
-phase          : overnight
-local_time     : 22:18
+latitude       : -33.437505
+longitude      : -70.647032
+altitude       : 118 m
+gps_accuracy   : ±6.2 m
+heading        : 253°
+speed          : 7.8 km/h
+status         : in_transit
+phase          : morning
+local_time     : 11:53
 timezone       : America/Santiago
-signal         : stable
-updated_utc    : 2026-11-26 01:18:36 UTC
+signal         : nominal
+updated_utc    : 2026-12-05 14:53:59 UTC
 ```
 <!-- telemetry-presence:end -->
 
@@ -915,7 +915,7 @@ A reminder that we are star-stuff — and that the universe can be understood, m
 VOYAGER TELEMETRY — CLI FEED (NASA/JPL)
 ------------------------------------------------------------
 DSN endpoint (source)    : https://eyes.jpl.nasa.gov/dsn/data/dsn.xml
-DSN snapshot (UTC)       : 2026-11-26 08:32:14Z
+DSN snapshot (UTC)       : 2026-12-05 07:58:49Z
 ------------------------------------------------------------
 Target                   : VOYAGER 1
 SITREP                   : AMBER
@@ -926,15 +926,15 @@ Downlink                 : INACTIVE
 Uplink                   : INACTIVE
 Signal (power/freq)      : N/A
 ------------------------------------------------------------
-Earth distance           : 25.92e9 km | 173.254 AU
-Heliocentric distance    : 172.467 AU
-Relative speed           : 37.941 km/s
+Earth distance           : 25.93e9 km | 173.359 AU
+Heliocentric distance    : 172.554 AU
+Relative speed           : 36.290 km/s
 ------------------------------------------------------------
-One-way light time       : 24:00:54
-Round-trip latency       : 48:01:49
+One-way light time       : 24:01:47
+Round-trip latency       : 48:03:34
 ------------------------------------------------------------
-Δ distance (since last)  : +860,706 km
-Mission age              : 49 years, 94 days
+Δ distance (since last)  : +733,174 km
+Mission age              : 49 years, 103 days
 ------------------------------------------------------------
 Target                   : VOYAGER 2
 SITREP                   : AMBER
@@ -945,19 +945,19 @@ Downlink                 : INACTIVE
 Uplink                   : INACTIVE
 Signal (power/freq)      : N/A
 ------------------------------------------------------------
-Earth distance           : 21.71e9 km | 145.104 AU
-Heliocentric distance    : 144.575 AU
-Relative speed           : 40.193 km/s
+Earth distance           : 21.73e9 km | 145.263 AU
+Heliocentric distance    : 144.653 AU
+Relative speed           : 39.403 km/s
 ------------------------------------------------------------
-One-way light time       : 20:06:48
-Round-trip latency       : 40:13:35
+One-way light time       : 20:08:07
+Round-trip latency       : 40:16:14
 ------------------------------------------------------------
-Δ distance (since last)  : +1.241e6 km
-Mission age              : 49 years, 110 days
+Δ distance (since last)  : +1.167e6 km
+Mission age              : 49 years, 119 days
 ------------------------------------------------------------
 Interstellar data (ref)  : >65,000,000,000 bits returned (historical NASA milestone)
 ------------------------------------------------------------
-Report generated (UTC)   : 2026-11-26 08:32:18Z
+Report generated (UTC)   : 2026-12-05 07:58:56Z
 ```
 
 <!-- VOYAGER:END -->
@@ -1501,196 +1501,196 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : Radiohead — Paranoid Android
-Artist                    : Radiohead
-Title                     : Paranoid Android
-Album                     : OK Computer
-Spotify URI               : spotify:track:6LgJvl0Xdtc73RJ1mmpotq
-Spotify URL               : https://open.spotify.com/track/6LgJvl0Xdtc73RJ1mmpotq
+Track                     : Morphine — Pretty Face
+Artist                    : Morphine
+Title                     : Pretty Face
+Album                     : Cocoon
+Spotify URI               : spotify:track:2pajMqsbRkwdUppNmjxdC7
+Spotify URL               : https://open.spotify.com/track/2pajMqsbRkwdUppNmjxdC7
 ------------------------------------------------------------
-Played at (UTC)           : 2026-11-22 08:41:10Z
-Played at (local)         : 2026-11-22 05:41:10 -03
-Local hour                : 05:00
-Daypart                   : NIGHT
-Time since play           : 87:49:56
-Gap from previous play    : 01:31:21
+Played at (UTC)           : 2026-12-05 12:51:35Z
+Played at (local)         : 2026-12-05 09:51:35 -03
+Local hour                : 09:00
+Daypart                   : MORNING
+Time since play           : 00:37:48
+Gap from previous play    : 00:05:36
 ------------------------------------------------------------
-Previous song             : Tomasz Stanko Quintet — Terminal 7
-Same artist as previous   : NO
+Previous song             : Morphine — Cocoon
+Same artist as previous   : YES
 Same track as previous    : NO
 Track plays (retained)    : 1
-Artist plays (retained)   : 9
+Artist plays (retained)   : 27
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : Tomasz Stanko Quintet — Terminal 7 | 2026-11-22 04:09:49 -03
-Previous track #2         : Limp Bizkit — Nookie | 2026-11-20 21:11:40 -03
-Previous track #3         : Linkin Park — By Myself | 2026-11-20 20:53:10 -03
-Previous track #4         : Rage Against The Machine — Wake Up | 2026-11-20 20:47:23 -03
-Previous track #5         : Rage Against The Machine — Killing In the Name | 2026-11-20 17:51:46 -03
-Previous track #6         : Rage Against The Machine — Bombtrack | 2026-11-20 16:22:43 -03
-Previous track #7         : Kyuss — Demon Cleaner | 2026-11-20 16:18:30 -03
-Previous track #8         : Gruntruck — Crazy Love | 2026-11-20 15:19:59 -03
-Previous track #9         : Helmet — Exactly What You Wanted | 2026-11-20 15:14:27 -03
-Previous track #10        : Mother Love Bone — Hold Your Head Up | 2026-11-20 15:11:02 -03
-Previous track #11        : Silverchair — Leave Me Out | 2026-11-20 15:05:46 -03
-Previous track #12        : Porno for Pyros — Pets | 2026-11-20 15:02:46 -03
-Previous track #13        : Gruntruck — Machine Action | 2026-11-20 14:53:14 -03
-Previous track #14        : Mad Season — Lifeless Dead | 2026-11-20 14:46:59 -03
-Previous track #15        : Mother Love Bone — These R No Blues | 2026-11-20 14:42:15 -03
-Previous track #16        : Helmet — Unsung | 2026-11-20 14:39:12 -03
-Previous track #17        : Soundgarden — Birth Ritual | 2026-11-20 14:08:40 -03
-Previous track #18        : Local H — High-Fiving MF | 2026-11-20 14:02:38 -03
-Previous track #19        : Mad Season — Locomotive | 2026-11-20 13:57:14 -03
-Previous track #20        : Helmet — Biscuits For Smut | 2026-11-20 13:52:45 -03
-Previous track #21        : Silverchair — Shade | 2026-11-20 13:49:56 -03
-Previous track #22        : Soundgarden — Pretty Noose | 2026-11-20 13:45:57 -03
-Previous track #23        : Mother Love Bone — Chloe Dancer/Crown Of Thorns | 2026-11-20 13:41:49 -03
-Previous track #24        : Second Coming — Soft | 2026-11-20 13:33:31 -03
-Previous track #25        : Jane's Addiction — Then She Did... | 2026-11-20 13:29:21 -03
-Previous track #26        : Seven Mary Three — Cumbersome | 2026-11-20 13:21:04 -03
-Previous track #27        : Purple Holiday — Light Rays | 2026-11-20 13:17:41 -03
-Previous track #28        : Days Of The New — Where I Stand | 2026-11-20 13:17:11 -03
-Previous track #29        : Mother Love Bone — Capricorn Sister - 2025 Remaster | 2026-11-20 13:11:36 -03
-Previous track #30        : Tad — Grease Box | 2026-11-20 13:05:40 -03
-Previous track #31        : Jerry Cantrell — Angel Eyes | 2026-11-20 13:01:51 -03
-Previous track #32        : Helmet — Give It | 2026-11-20 12:57:11 -03
-Previous track #33        : Silverchair — Abuse Me | 2026-11-20 12:52:58 -03
-Previous track #34        : Mother Love Bone — Crown Of Thorns | 2026-11-20 12:49:01 -03
-Previous track #35        : AtomFlow — Blooming | 2026-11-19 03:25:31 -03
-Previous track #36        : Retrosoft — Analogue Dreams | 2026-11-19 03:23:28 -03
-Previous track #37        : Aurora Beach — Cliffside | 2026-11-19 03:20:31 -03
-Previous track #38        : Silverchair — Faultline | 2026-11-19 03:15:50 -03
-Previous track #39        : Dinosaur Jr. — Start Choppin' | 2026-11-18 20:41:18 -03
-Previous track #40        : All Them Witches — Alabaster | 2026-11-18 20:35:41 -03
+Previous track #1         : Morphine — Cocoon | 2026-12-05 09:45:59 -03
+Previous track #2         : Morphine — Cocoon | 2026-12-05 09:42:16 -03
+Previous track #3         : Morphine — Justine | 2026-12-05 09:41:05 -03
+Previous track #4         : Morphine — Spaceman Charm | 2026-12-05 09:36:39 -03
+Previous track #5         : Morphine — Patience | 2026-12-05 09:33:37 -03
+Previous track #6         : Morphine — Wig | 2026-12-05 09:29:51 -03
+Previous track #7         : Morphine — Tomorrow | 2026-12-05 09:26:27 -03
+Previous track #8         : Godsmack — I Am | 2026-12-03 02:47:49 -03
+Previous track #9         : Godsmack — Dead And Broken | 2026-12-02 21:48:16 -03
+Previous track #10        : Godsmack — I Fucking Hate You | 2026-12-02 21:42:42 -03
+Previous track #11        : Godsmack — Re-Align | 2026-12-02 21:38:35 -03
+Previous track #12        : Godsmack — I Stand Alone | 2026-12-02 21:34:14 -03
+Previous track #13        : Godsmack — Make Me Believe | 2026-12-02 21:29:52 -03
+Previous track #14        : Kamasi Washington — Truth | 2026-12-01 21:23:40 -03
+Previous track #15        : Miles Davis Quintet — My Funny Valentine | 2026-12-01 21:11:54 -03
+Previous track #16        : Thelonious Monk — Straight No Chaser | 2026-12-01 21:05:52 -03
+Previous track #17        : Forward Jazz Series — Homeland | 2026-12-01 21:02:54 -03
+Previous track #18        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-01 20:58:30 -03
+Previous track #19        : John Coltrane — Blue World | 2026-12-01 20:53:29 -03
+Previous track #20        : Tomasz Stanko Quartet — Trista | 2026-12-01 20:47:21 -03
+Previous track #21        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-01 20:42:40 -03
+Previous track #22        : Forward Jazz Series — Homeland (Series) | 2026-12-01 20:37:09 -03
+Previous track #23        : Roberto Carlos — Caminhoneiro - Versão Remasterizada | 2026-12-01 03:20:32 -03
+Previous track #24        : Soundgarden — Holy Water - Remastered 2016 | 2026-12-01 03:16:30 -03
+Previous track #25        : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster | 2026-11-30 23:28:30 -03
+Previous track #26        : Helmet — Tic | 2026-11-30 23:24:07 -03
+Previous track #27        : Soundgarden — Room A Thousand Years Wide - Remastered 2016 | 2026-11-30 23:16:02 -03
+Previous track #28        : Kyuss — Demon Cleaner | 2026-11-30 23:12:00 -03
+Previous track #29        : Jerry Cantrell — Anger Rising | 2026-11-30 23:06:52 -03
+Previous track #30        : Rage Against The Machine — Born of a Broken Man | 2026-11-30 22:57:58 -03
+Previous track #31        : Helmet — Wilma's Rainbow | 2026-11-30 22:53:21 -03
+Previous track #32        : Soundgarden — Bones Of Birds | 2026-11-30 22:49:10 -03
+Previous track #33        : Rage Against The Machine — Freedom | 2026-11-30 22:40:55 -03
+Previous track #34        : Rage Against The Machine — Freedom | 2026-11-30 22:33:56 -03
+Previous track #35        : Helmet — He Feels Bad | 2026-11-30 20:32:51 -03
+Previous track #36        : Incubus — 11 am | 2026-11-30 20:14:58 -03
+Previous track #37        : Tad — Just Bought the Farm | 2026-11-30 20:05:37 -03
+Previous track #38        : Rage Against The Machine — Bombtrack | 2026-11-30 19:49:01 -03
+Previous track #39        : John Coltrane — Blue World | 2026-11-30 19:44:41 -03
+Previous track #40        : Tomasz Stanko Quartet — Trista | 2026-11-30 00:21:47 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
 Last playlist             : Homeland (TV Series) Jazz Collection
-Context observed (local)  : 2026-11-22 04:09:49 -03
-Track observed in context : Tomasz Stanko Quintet — Terminal 7
+Context observed (local)  : 2026-12-01 21:23:40 -03
+Track observed in context : Kamasi Washington — Truth
 Spotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi
 Spotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi
 ------------------------------------------------------------
-Previous playlist #1      : N/A | 2026-11-20 16:18:30 -03
-Previous playlist #2      : Calming Sleep Music  | 2026-11-20 13:17:41 -03
-Previous playlist #3      : N/A | 2026-11-20 13:17:11 -03
-Previous playlist #4      : Calming Sleep Music  | 2026-11-19 03:25:31 -03
-Previous playlist #5      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03
-Previous playlist #6      : N/A | 2026-10-22 06:23:12 -03
-Previous playlist #7      : Homeland (TV Series) Jazz Collection | 2026-10-21 13:07:48 -03
-Previous playlist #8      : N/A | 2026-09-26 21:36:29 -03
-Previous playlist #9      : Homeland (TV Series) Jazz Collection | 2026-09-26 11:18:05 -03
+Previous playlist #1      : Ibiza Sonica | 2026-11-28 09:57:52 -03
+Previous playlist #2      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03
+Previous playlist #3      : N/A | 2026-11-20 16:18:30 -03
+Previous playlist #4      : Calming Sleep Music  | 2026-11-20 13:17:41 -03
+Previous playlist #5      : N/A | 2026-11-20 13:17:11 -03
+Previous playlist #6      : Calming Sleep Music  | 2026-11-19 03:25:31 -03
+Previous playlist #7      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03
+Previous playlist #8      : N/A | 2026-10-22 06:23:12 -03
+Previous playlist #9      : Homeland (TV Series) Jazz Collection | 2026-10-21 13:07:48 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYBACK CONTEXT
 ------------------------------------------------------------
-Last known device type    : Computer
-Last known device name    : Felipe’s MacBook Air Silicon
-Last known volume         : 90%
-Volume telemetry          : OK
-Volume bar                : ▁▁▂▃▃▄▅▅▆▇▇
-Context observed (UTC)    : 2026-11-14 20:47:09Z
+Last known device type    : Smartphone
+Last known device name    : iPhone
+Last known volume         : 100%
+Volume telemetry          : IDLE (session present, no playback)
+Volume bar                : ▁▁▂▃▃▄▅▅▆▇▇█
+Context observed (UTC)    : 2026-12-01 02:35:40Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 39
-Unique tracks             : 39
-Unique artists            : 24
-Replay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%
-Artist diversity          : ███████████░░░░░░░  61.5%
-Dominant artist           : Mother Love Bone
-Dominant artist share     : ██░░░░░░░░░░░░░░░░  12.8%
-Artist switch ratio       : █████████████████░  94.7%
-Longest artist streak     : Rage Against The Machine × 3
+Observed events           : 47
+Unique tracks             : 41
+Unique artists            : 19
+Replay ratio              : ██░░░░░░░░░░░░░░░░  12.8%
+Artist diversity          : ███████░░░░░░░░░░░  40.4%
+Dominant artist           : Morphine
+Dominant artist share     : ███░░░░░░░░░░░░░░░  19.1%
+Artist switch ratio       : ████████████░░░░░░  67.4%
+Longest artist streak     : Morphine × 8
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : ███░░░░░░░░░░░░░░░   15.4%
-Morning    06–12           : ░░░░░░░░░░░░░░░░░░    0.0%
-Afternoon  12–18           : ██████████████░░░░   76.9%
-Evening    18–24           : █░░░░░░░░░░░░░░░░░    7.7%
-Dominant period           : AFTERNOON
+Night      00–06           : ██░░░░░░░░░░░░░░░░   12.8%
+Morning    06–12           : ███░░░░░░░░░░░░░░░   17.0%
+Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    0.0%
+Evening    18–24           : █████████████░░░░░   70.2%
+Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-11-19 06:15:50Z
-History last play (7d)    : 2026-11-22 08:41:10Z
-Observed time span        : 74:25:20
-Mean inter-play gap       : 01:57:31
-Median inter-play gap     : 00:05:00
-Longest inactivity gap    : 33:23:30
-Listening intensity       : 0.52 tracks/hour
+History first play (7d)   : 2026-11-28 23:27:31Z
+History last play (7d)    : 2026-12-05 12:51:35Z
+Observed time span        : 157:24:04
+Mean inter-play gap       : 03:25:18
+Median inter-play gap     : 00:05:20
+Longest inactivity gap    : 54:38:38
+Listening intensity       : 0.30 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : N/A
-Peak hour (7d)            : 13:00
-Heatmap (24h)             : N/A
-Heatmap (7d)              :    ▂▁▁      ▂█▄▃▁▁  ▁▁  
+Peak hour (24h)           : 09:00
+Peak hour (7d)            : 20:00
+Heatmap (24h)             :          █              
+Heatmap (7d)              : ▁ ▁▁▁    ▆         ▁█▇▄▄
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        :    ▁█  
+Activity (Mon→Sun)        : █▅▂  ▆ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :   ▄█▅ ▁ ▁  ▁ ▃▁▂ ▁▃   ▄ ▄     
+Activity trend (30d)      :  ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▂
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
-Mon                       :                         
-Tue                       :                         
-Wed                       :                         
-Thu                       :    █                    
-Fri                       :             ▂█▄▃▁▁  ▁▁  
-Sat                       :                         
-Sun                       :     ██                  
+Mon                       : ▃                  ▃▅ ██
+Tue                       :    ▃                █▆  
+Wed                       :                      █  
+Thu                       :   █                     
+Fri                       :                         
+Sat                       :          █          ▃ ▁ 
+Sun                       :     █                   
 Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 0
-Dominant artist           : N/A
-Listening pattern         : No activity
-Daily activity status     : NONE
+Tracks played (last 24h)  : 8
+Dominant artist           : Morphine
+Listening pattern         : Light activity
+Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-19 00:31:05Z → 2026-11-26 00:31:05Z
-Tracks played (7d)        : 39
-Dominant artist           : Mother Love Bone
-Cadence classification    : MEDIUM
+Week window (UTC)         : 2026-11-28 13:29:23Z → 2026-12-05 13:29:23Z
+Tracks played (7d)        : 47
+Dominant artist           : Morphine
+Cadence classification    : HIGH
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : N/A
-Sessions (7d)             : 8
-Avg inter-play gap        : 01:57:31
+Sessions (24h)            : 1
+Sessions (7d)             : 11
+Avg inter-play gap        : 03:25:18
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
 Top genres (24h)          : N/A
-Top genres (7d)           : grunge(27) | post-grunge(21) | alternative metal(9) | funk rock(7) | noise rock(5) | nu metal(5)
+Top genres (7d)           : alternative metal(14) | jazz(14) | grunge(13) | hard rock(13) | nu metal(11) | post-grunge(10)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : NO CHANGE
-Playback timestamp Δ      : NO CHANGE
+Track transition          : Godsmack — Dead And Broken → Morphine — Pretty Face
+Playback timestamp Δ      : 2026-12-03 00:48:16Z → 2026-12-05 12:51:35Z
 State transition          : NO CHANGE
-Telemetry interval        : 09:55:15
+Telemetry interval        : 09:48:16
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 861
+Events retained           : 921
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-11-22 05:41:10 -03
-Events (24h)              : 0
-Events (7d)               : 39
-Events (30d)              : 338
-Playlist contexts retained: 182
+Newest retained event     : 2026-12-05 09:51:35 -03
+Events (24h)              : 8
+Events (7d)               : 47
+Events (30d)              : 221
+Playlist contexts retained: 196
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
 ------------------------------------------------------------
@@ -1718,7 +1718,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-11-26 00:31:05Z
+Report generated (UTC)    : 2026-12-05 13:29:23Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -2076,38 +2076,38 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 25 November 2026
+From: 04 December 2023 - To: 04 December 2026
 
-Total Time       : 1,076 hrs 12 mins
+Total Time       : 1,078 hrs 18 mins
 Mostly coding in : Other
-Daily average    : 59 mins
-Best day         : 2026-10-30 — 20 hrs 25 mins
+Daily average    : 58 mins
+Best day         : 2026-11-26 — 21 hrs 27 mins
 Time zone        : America/Santiago
 Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,044 hrs 59 mins ●●●●●●●●●●●●●●●●●●●●●●●●●○  97.10 %
-Bash           177 hrs 35 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.50 %
-Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.21 %
-HTML           141 hrs 2 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.11 %
-PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.15 %
-Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.51 %
-C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.10 %
-Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.76 %
-C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.72 %
+Other          1,083 hrs 53 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Bash           177 hrs 35 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.47 %
+Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.19 %
+HTML           141 hrs 2 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.08 %
+PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.13 %
+Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.50 %
+C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.09 %
+Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.75 %
+C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.71 %
 YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.54 %
-INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.38 %
-JavaScript     35 hrs 50 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.33 %
+INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.37 %
+JavaScript     35 hrs 50 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.32 %
+Common Lisp    24 hrs 9 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.24 %
 CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.05 %
-Common Lisp    22 hrs 3 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.05 %
 TeX            13 hrs 34 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.26 %
-Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.13 %
-Vim Script     12 hrs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
+Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
+Vim Script     12 hrs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.11 %
 XML            8 hrs 42 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.81 %
 JSON           7 hrs 8 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.66 %
 Crontab        7 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.65 %
-samba          6 hrs 24 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.60 %
+samba          6 hrs 24 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.59 %
 conf           5 hrs 44 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.53 %
 Prolog         5 hrs 35 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.52 %
 Groff          5 hrs 2 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.47 %
@@ -2115,32 +2115,32 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 
 OPERATING SYSTEMS
 -----------------
-Mac            1,402 hrs 43 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          715 hrs 2 mins ●●●●●●●●●●●●●●●●●○○○○○○○○○  66.44 %
+Mac            1,443 hrs 43 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Linux          715 hrs 2 mins ●●●●●●●●●●●●●●●●●○○○○○○○○○  66.31 %
 
 EDITORS - APPS
 --------------
-Firefox        715 hrs 48 mins ●●●●●●●●●●●●●●●●●○○○○○○○○○  66.51 %
-VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  61.29 %
-Vim            338 hrs 28 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.45 %
-Spotify        73 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.82 %
-Terminal       64 hrs 40 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.01 %
-‎WhatsApp      46 hrs 32 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.32 %
-Acrobat        30 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.83 %
-Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.66 %
-Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.27 %
-Dia            22 hrs 27 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.09 %
-FileZilla      20 hrs 5 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.87 %
-TeXstudio      14 hrs 55 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.39 %
-Chrome         13 hrs 10 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.22 %
+Firefox        738 hrs 16 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  68.47 %
+VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  61.17 %
+Vim            338 hrs 28 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.39 %
+Spotify        78 hrs 7 mins  ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.24 %
+Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.08 %
+‎WhatsApp      51 hrs 8 mins  ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.74 %
+Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.17 %
+Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.65 %
+Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.26 %
+Dia            22 hrs 27 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.08 %
+FileZilla      21 hrs 36 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.00 %
+TeXstudio      14 hrs 55 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.38 %
+Chrome         14 hrs 1 min   ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.30 %
 Notes          12 hrs 30 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.16 %
-Codex Vscode   12 hrs 10 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.13 %
-TextMate       10 hrs 18 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.96 %
+Codex Vscode   12 hrs 26 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.15 %
+TextMate       11 hrs 35 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.07 %
+Preview        6 hrs 26 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.60 %
 Antigravity    6 hrs 16 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.58 %
-Preview        6 hrs 9 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.57 %
 Zoom           5 hrs 30 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
 Skim           4 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.37 %
-TorBrowser     2 hrs 54 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.27 %
+TorBrowser     3 hrs 23 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.31 %
 Cyberduck      1 hr 19 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.12 %
 TeXShop        51 mins        ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.08 %
 Textmate       44 mins        ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.07 %
@@ -2148,16 +2148,16 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 
 CATEGORIES
 ----------
-Coding         1,301 hrs 41 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       716 hrs        ●●●●●●●●●●●●●●●●●○○○○○○○○○  66.53 %
-Meeting        57 hrs 27 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.34 %
-AI Coding      28 hrs 46 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.67 %
+Coding         1,314 hrs 28 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Browsing       739 hrs 19 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  68.56 %
+Meeting        62 hrs 3 mins  ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.75 %
+AI Coding      29 hrs 3 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.70 %
 Writing Docs   17 hrs 14 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.60 %
 Building       0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 26/11/2026 01:27:58 UTC
+Last updated     : 05/12/2026 15:05:23 UTC
 
 ```
 <!--END_SECTION:wakastats-->
@@ -2178,13 +2178,19 @@ Last updated     : 26/11/2026 01:27:58 UTC
 
 [![committers.top badge](https://user-badge.committers.top/chile_private/felipealfonsog)](https://user-badge.committers.top/chile_private/felipealfonsog)
 
+[![committers.top badge](https://user-badge.committers.top/chile_public/felipealfonsog.svg)](https://user-badge.committers.top/chile_public/felipealfonsog)
+
 [![committers.top badge](https://user-badge.committers.top/chile_private/felipealfonsog.svg)](https://user-badge.committers.top/chile_private/felipealfonsog)
 
 -->
 
+[![committers.top badge](https://user-badge.committers.top/chile/felipealfonsog.svg)](https://user-badge.committers.top/chile/felipealfonsog)
+
+[![committers.top badge](https://user-badge.committers.top/chile_public/felipealfonsog.svg)](https://user-badge.committers.top/chile_public/felipealfonsog)
+
 [![committers.top badge](https://user-badge.committers.top/chile_private/felipealfonsog.svg)](https://user-badge.committers.top/chile_private/felipealfonsog)
 
-<sub>*More information about the top committers in Chile [here](https://committers.top/chile_private).
+<sub>*More information about the top committers in Chile [here](https://committers.top/chile).
 <br>
 Feel free to explore my CodersRank profile [here](https://profile.codersrank.io/user/felipealfonsog).</sub>
 </details>
