@@ -1,8 +1,80 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-05 21:56:24Z",
+  "updated_utc": "2026-12-06 03:18:55Z",
   "events": [
+    {
+      "track": "Soundgarden — Pretty Noose",
+      "artist": "Soundgarden",
+      "title": "Pretty Noose",
+      "album": "Down On The Upside",
+      "uri": "spotify:track:6ZzeXWwDvMzrgCWt9RwBj1",
+      "url": "https://open.spotify.com/track/6ZzeXWwDvMzrgCWt9RwBj1",
+      "artist_ids": [
+        "5xUf6j4upBrXZPg6AI4MRK"
+      ],
+      "played_at_utc": "2026-12-05 22:57:15Z",
+      "played_at_local": "2026-12-05 19:57:15 -03",
+      "local_hour": 19,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
+      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
+    },
+    {
+      "track": "Silverchair — Israel's Son",
+      "artist": "Silverchair",
+      "title": "Israel's Son",
+      "album": "Israel's Son",
+      "uri": "spotify:track:2fahqVU2lfnlzvgNwCnEwD",
+      "url": "https://open.spotify.com/track/2fahqVU2lfnlzvgNwCnEwD",
+      "artist_ids": [
+        "4iudEcmuPlYNdbP3e1bdn1"
+      ],
+      "played_at_utc": "2026-12-05 22:07:02Z",
+      "played_at_local": "2026-12-05 19:07:02 -03",
+      "local_hour": 19,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:4kp8sfeCDUMm4JKRdrD3aC",
+      "context_url": "https://open.spotify.com/album/4kp8sfeCDUMm4JKRdrD3aC"
+    },
+    {
+      "track": "Silverchair — Faultline",
+      "artist": "Silverchair",
+      "title": "Faultline",
+      "album": "Frogstomp (Deluxe Edition) [Remastered]",
+      "uri": "spotify:track:18ihvfYz6uiieilnfl4XCs",
+      "url": "https://open.spotify.com/track/18ihvfYz6uiieilnfl4XCs",
+      "artist_ids": [
+        "4iudEcmuPlYNdbP3e1bdn1"
+      ],
+      "played_at_utc": "2026-12-05 22:01:21Z",
+      "played_at_local": "2026-12-05 19:01:21 -03",
+      "local_hour": 19,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:4kp8sfeCDUMm4JKRdrD3aC",
+      "context_url": "https://open.spotify.com/album/4kp8sfeCDUMm4JKRdrD3aC"
+    },
+    {
+      "track": "Silverchair — Tomorrow",
+      "artist": "Silverchair",
+      "title": "Tomorrow",
+      "album": "Tomorrow",
+      "uri": "spotify:track:3k5o30qBL9Jv9wjHX1AEVK",
+      "url": "https://open.spotify.com/track/3k5o30qBL9Jv9wjHX1AEVK",
+      "artist_ids": [
+        "4iudEcmuPlYNdbP3e1bdn1"
+      ],
+      "played_at_utc": "2026-12-05 21:57:02Z",
+      "played_at_local": "2026-12-05 18:57:02 -03",
+      "local_hour": 18,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:4kp8sfeCDUMm4JKRdrD3aC",
+      "context_url": "https://open.spotify.com/album/4kp8sfeCDUMm4JKRdrD3aC"
+    },
     {
       "track": "Silverchair — Israel's Son",
       "artist": "Silverchair",
@@ -17524,6 +17596,16 @@
     }
   ],
   "playback_context": [
+    {
+      "captured_utc": "2026-12-06 03:18:55Z",
+      "is_playing": false,
+      "track": null,
+      "playback_state": "OFFLINE (no active session)",
+      "device_type": null,
+      "device_name": null,
+      "volume_percent": null,
+      "volume_telemetry": "NO ACTIVE SESSION"
+    },
     {
       "captured_utc": "2026-12-05 21:56:24Z",
       "is_playing": true,

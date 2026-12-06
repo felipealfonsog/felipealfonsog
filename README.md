@@ -1501,69 +1501,69 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : Silverchair — Israel's Son
-Artist                    : Silverchair
-Title                     : Israel's Son
-Album                     : Israel's Son
-Spotify URI               : spotify:track:2fahqVU2lfnlzvgNwCnEwD
-Spotify URL               : https://open.spotify.com/track/2fahqVU2lfnlzvgNwCnEwD
+Track                     : Soundgarden — Pretty Noose
+Artist                    : Soundgarden
+Title                     : Pretty Noose
+Album                     : Down On The Upside
+Spotify URI               : spotify:track:6ZzeXWwDvMzrgCWt9RwBj1
+Spotify URL               : https://open.spotify.com/track/6ZzeXWwDvMzrgCWt9RwBj1
 ------------------------------------------------------------
-Played at (UTC)           : 2026-12-05 21:52:30Z
-Played at (local)         : 2026-12-05 18:52:30 -03
-Local hour                : 18:00
+Played at (UTC)           : 2026-12-05 22:57:15Z
+Played at (local)         : 2026-12-05 19:57:15 -03
+Local hour                : 19:00
 Daypart                   : EVENING
-Time since play           : 00:03:55
-Gap from previous play    : 00:05:31
+Time since play           : 04:21:41
+Gap from previous play    : 00:50:13
 ------------------------------------------------------------
-Previous song             : Helmet — Unsung
+Previous song             : Silverchair — Israel's Son
 Same artist as previous   : NO
 Same track as previous    : NO
-Track plays (retained)    : 1
-Artist plays (retained)   : 68
+Track plays (retained)    : 6
+Artist plays (retained)   : 66
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : Helmet — Unsung | 2026-12-05 18:46:59 -03
-Previous track #2         : Origin — The Aftermath | 2026-12-05 18:45:25 -03
-Previous track #3         : Helmet — Give It | 2026-12-05 18:43:02 -03
-Previous track #4         : Helmet — Iron Head | 2026-12-05 18:38:45 -03
-Previous track #5         : Helmet — In The Meantime | 2026-12-05 18:35:23 -03
-Previous track #6         : Soundgarden — Power Trip | 2026-12-05 18:29:59 -03
-Previous track #7         : Soundgarden — Gun | 2026-12-05 18:25:50 -03
-Previous track #8         : Soundgarden — Hands All Over | 2026-12-05 18:21:08 -03
-Previous track #9         : Soundgarden — Ugly Truth | 2026-12-05 18:15:07 -03
-Previous track #10        : Morphine — Cocoon | 2026-12-05 14:42:24 -03
-Previous track #11        : Morphine — Pretty Face | 2026-12-05 09:51:35 -03
-Previous track #12        : Morphine — Cocoon | 2026-12-05 09:45:59 -03
-Previous track #13        : Morphine — Cocoon | 2026-12-05 09:42:16 -03
-Previous track #14        : Morphine — Justine | 2026-12-05 09:41:05 -03
-Previous track #15        : Morphine — Spaceman Charm | 2026-12-05 09:36:39 -03
-Previous track #16        : Morphine — Patience | 2026-12-05 09:33:37 -03
-Previous track #17        : Morphine — Wig | 2026-12-05 09:29:51 -03
-Previous track #18        : Morphine — Tomorrow | 2026-12-05 09:26:27 -03
-Previous track #19        : Godsmack — I Am | 2026-12-03 02:47:49 -03
-Previous track #20        : Godsmack — Dead And Broken | 2026-12-02 21:48:16 -03
-Previous track #21        : Godsmack — I Fucking Hate You | 2026-12-02 21:42:42 -03
-Previous track #22        : Godsmack — Re-Align | 2026-12-02 21:38:35 -03
-Previous track #23        : Godsmack — I Stand Alone | 2026-12-02 21:34:14 -03
-Previous track #24        : Godsmack — Make Me Believe | 2026-12-02 21:29:52 -03
-Previous track #25        : Kamasi Washington — Truth | 2026-12-01 21:23:40 -03
-Previous track #26        : Miles Davis Quintet — My Funny Valentine | 2026-12-01 21:11:54 -03
-Previous track #27        : Thelonious Monk — Straight No Chaser | 2026-12-01 21:05:52 -03
-Previous track #28        : Forward Jazz Series — Homeland | 2026-12-01 21:02:54 -03
-Previous track #29        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-01 20:58:30 -03
-Previous track #30        : John Coltrane — Blue World | 2026-12-01 20:53:29 -03
-Previous track #31        : Tomasz Stanko Quartet — Trista | 2026-12-01 20:47:21 -03
-Previous track #32        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-01 20:42:40 -03
-Previous track #33        : Forward Jazz Series — Homeland (Series) | 2026-12-01 20:37:09 -03
-Previous track #34        : Roberto Carlos — Caminhoneiro - Versão Remasterizada | 2026-12-01 03:20:32 -03
-Previous track #35        : Soundgarden — Holy Water - Remastered 2016 | 2026-12-01 03:16:30 -03
-Previous track #36        : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster | 2026-11-30 23:28:30 -03
-Previous track #37        : Helmet — Tic | 2026-11-30 23:24:07 -03
-Previous track #38        : Soundgarden — Room A Thousand Years Wide - Remastered 2016 | 2026-11-30 23:16:02 -03
-Previous track #39        : Kyuss — Demon Cleaner | 2026-11-30 23:12:00 -03
-Previous track #40        : Jerry Cantrell — Anger Rising | 2026-11-30 23:06:52 -03
+Previous track #1         : Silverchair — Israel's Son | 2026-12-05 19:07:02 -03
+Previous track #2         : Silverchair — Faultline | 2026-12-05 19:01:21 -03
+Previous track #3         : Silverchair — Tomorrow | 2026-12-05 18:57:02 -03
+Previous track #4         : Silverchair — Israel's Son | 2026-12-05 18:52:30 -03
+Previous track #5         : Helmet — Unsung | 2026-12-05 18:46:59 -03
+Previous track #6         : Origin — The Aftermath | 2026-12-05 18:45:25 -03
+Previous track #7         : Helmet — Give It | 2026-12-05 18:43:02 -03
+Previous track #8         : Helmet — Iron Head | 2026-12-05 18:38:45 -03
+Previous track #9         : Helmet — In The Meantime | 2026-12-05 18:35:23 -03
+Previous track #10        : Soundgarden — Power Trip | 2026-12-05 18:29:59 -03
+Previous track #11        : Soundgarden — Gun | 2026-12-05 18:25:50 -03
+Previous track #12        : Soundgarden — Hands All Over | 2026-12-05 18:21:08 -03
+Previous track #13        : Soundgarden — Ugly Truth | 2026-12-05 18:15:07 -03
+Previous track #14        : Morphine — Cocoon | 2026-12-05 14:42:24 -03
+Previous track #15        : Morphine — Pretty Face | 2026-12-05 09:51:35 -03
+Previous track #16        : Morphine — Cocoon | 2026-12-05 09:45:59 -03
+Previous track #17        : Morphine — Cocoon | 2026-12-05 09:42:16 -03
+Previous track #18        : Morphine — Justine | 2026-12-05 09:41:05 -03
+Previous track #19        : Morphine — Spaceman Charm | 2026-12-05 09:36:39 -03
+Previous track #20        : Morphine — Patience | 2026-12-05 09:33:37 -03
+Previous track #21        : Morphine — Wig | 2026-12-05 09:29:51 -03
+Previous track #22        : Morphine — Tomorrow | 2026-12-05 09:26:27 -03
+Previous track #23        : Godsmack — I Am | 2026-12-03 02:47:49 -03
+Previous track #24        : Godsmack — Dead And Broken | 2026-12-02 21:48:16 -03
+Previous track #25        : Godsmack — I Fucking Hate You | 2026-12-02 21:42:42 -03
+Previous track #26        : Godsmack — Re-Align | 2026-12-02 21:38:35 -03
+Previous track #27        : Godsmack — I Stand Alone | 2026-12-02 21:34:14 -03
+Previous track #28        : Godsmack — Make Me Believe | 2026-12-02 21:29:52 -03
+Previous track #29        : Kamasi Washington — Truth | 2026-12-01 21:23:40 -03
+Previous track #30        : Miles Davis Quintet — My Funny Valentine | 2026-12-01 21:11:54 -03
+Previous track #31        : Thelonious Monk — Straight No Chaser | 2026-12-01 21:05:52 -03
+Previous track #32        : Forward Jazz Series — Homeland | 2026-12-01 21:02:54 -03
+Previous track #33        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-01 20:58:30 -03
+Previous track #34        : John Coltrane — Blue World | 2026-12-01 20:53:29 -03
+Previous track #35        : Tomasz Stanko Quartet — Trista | 2026-12-01 20:47:21 -03
+Previous track #36        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-01 20:42:40 -03
+Previous track #37        : Forward Jazz Series — Homeland (Series) | 2026-12-01 20:37:09 -03
+Previous track #38        : Roberto Carlos — Caminhoneiro - Versão Remasterizada | 2026-12-01 03:20:32 -03
+Previous track #39        : Soundgarden — Holy Water - Remastered 2016 | 2026-12-01 03:16:30 -03
+Previous track #40        : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster | 2026-11-30 23:28:30 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
@@ -1600,8 +1600,8 @@ Unique artists            : 21
 Replay ratio              : ██░░░░░░░░░░░░░░░░  12.1%
 Artist diversity          : ███████░░░░░░░░░░░  36.2%
 Dominant artist           : Soundgarden
-Dominant artist share     : ███░░░░░░░░░░░░░░░  19.0%
-Artist switch ratio       : ███████████░░░░░░░  63.2%
+Dominant artist share     : ███░░░░░░░░░░░░░░░  15.5%
+Artist switch ratio       : ███████████░░░░░░░  61.4%
 Longest artist streak     : Morphine × 9
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
@@ -1614,27 +1614,27 @@ Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-11-28 23:27:31Z
-History last play (7d)    : 2026-12-05 21:52:30Z
-Observed time span        : 166:24:59
-Mean inter-play gap       : 02:55:11
+History first play (7d)   : 2026-11-29 07:25:02Z
+History last play (7d)    : 2026-12-05 22:57:15Z
+Observed time span        : 159:32:13
+Mean inter-play gap       : 02:47:56
 Median inter-play gap     : 00:05:08
 Longest inactivity gap    : 54:38:38
-Listening intensity       : 0.35 tracks/hour
+Listening intensity       : 0.36 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
 Peak hour (24h)           : 18:00
-Peak hour (7d)            : 20:00
-Heatmap (24h)             :          ▆    ▁   █     
-Heatmap (7d)              : ▁ ▁▁▁    ▆    ▁   ▇▁█▇▄▄
+Peak hour (7d)            : 18:00
+Heatmap (24h)             :          ▆    ▁   █▂    
+Heatmap (7d)              : ▁ ▁▁▁    ▆    ▁   █▄▆▇▄▄
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : ▆▄▂  █ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :  ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▅
+Activity trend (30d)      : ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▆ 
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1644,20 +1644,20 @@ Tue                       :    ▃                █▆
 Wed                       :                      █  
 Thu                       :   █                     
 Fri                       :                         
-Sat                       :          ▆    ▁   █ ▂ ▁ 
+Sat                       :          ▆    ▁   █▂    
 Sun                       :     █                   
 Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 19
+Tracks played (last 24h)  : 23
 Dominant artist           : Morphine
 Listening pattern         : Regular cadence
 Daily activity status     : MEDIUM
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-28 21:56:24Z → 2026-12-05 21:56:24Z
+Week window (UTC)         : 2026-11-29 03:18:55Z → 2026-12-06 03:18:55Z
 Tracks played (7d)        : 58
 Dominant artist           : Soundgarden
 Cadence classification    : HIGH
@@ -1665,41 +1665,41 @@ Cadence classification    : HIGH
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 3
-Sessions (7d)             : 13
-Avg inter-play gap        : 02:55:11
+Sessions (24h)            : 4
+Sessions (7d)             : 12
+Avg inter-play gap        : 02:47:56
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : grunge(9) | post-grunge(5) | alternative metal(4) | groove metal(4) | hard rock(4) | noise rock(4)
-Top genres (7d)           : grunge(22) | alternative metal(18) | hard rock(17) | post-grunge(15) | jazz(14) | nu metal(11)
-Artist lookups (this run) : 1 (cached)
+Top genres (24h)          : grunge(13) | post-grunge(9) | hard rock(5) | alternative metal(4) | groove metal(4) | noise rock(4)
+Top genres (7d)           : grunge(23) | alternative metal(18) | post-grunge(16) | hard rock(15) | jazz(14) | nu metal(11)
+Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Morphine — Pretty Face → Silverchair — Israel's Son
-Playback timestamp Δ      : 2026-12-05 12:51:35Z → 2026-12-05 21:52:30Z
-State transition          : IDLE → PLAYING
-Telemetry interval        : 08:27:02
+Track transition          : Silverchair — Israel's Son → Soundgarden — Pretty Noose
+Playback timestamp Δ      : 2026-12-05 21:52:30Z → 2026-12-05 22:57:15Z
+State transition          : PLAYING → IDLE
+Telemetry interval        : 05:22:32
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 932
+Events retained           : 936
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-12-05 18:52:30 -03
-Events (24h)              : 19
+Newest retained event     : 2026-12-05 19:57:15 -03
+Events (24h)              : 23
 Events (7d)               : 58
-Events (30d)              : 232
+Events (30d)              : 236
 Playlist contexts retained: 196
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
 ------------------------------------------------------------
 API / AUTHORIZATION TELEMETRY
 ------------------------------------------------------------
-API response class        : 200 OK
+API response class        : 204 NO CONTENT
 API condition             : NORMAL
 Authorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY
-Player endpoint           : 200 OK
+Player endpoint           : 204 NO CONTENT
 ------------------------------------------------------------
 DATA INTEGRITY
 ------------------------------------------------------------
@@ -1718,7 +1718,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-05 21:56:24Z
+Report generated (UTC)    : 2026-12-06 03:18:55Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
