@@ -1512,7 +1512,7 @@ Played at (UTC)           : 2026-12-05 22:57:15Z
 Played at (local)         : 2026-12-05 19:57:15 -03
 Local hour                : 19:00
 Daypart                   : EVENING
-Time since play           : 14:44:14
+Time since play           : 23:00:05
 Gap from previous play    : 00:50:13
 ------------------------------------------------------------
 Previous song             : Silverchair — Israel's Son
@@ -1625,9 +1625,9 @@ Listening intensity       : 0.41 tracks/hour
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 18:00
+Peak hour (24h)           : 19:00
 Peak hour (7d)            : 18:00
-Heatmap (24h)             :               ▁   █▂    
+Heatmap (24h)             :                    █    
 Heatmap (7d)              : ▁ ▁▁     ▆    ▁   █▄▆▇▄▄
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
@@ -1650,14 +1650,14 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 15
-Dominant artist           : Soundgarden
-Listening pattern         : Regular cadence
-Daily activity status     : MEDIUM
+Tracks played (last 24h)  : 3
+Dominant artist           : Silverchair
+Listening pattern         : Light activity
+Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-29 13:41:28Z → 2026-12-06 13:41:28Z
+Week window (UTC)         : 2026-11-29 21:57:20Z → 2026-12-06 21:57:20Z
 Tracks played (7d)        : 57
 Dominant artist           : Morphine
 Cadence classification    : HIGH
@@ -1665,13 +1665,13 @@ Cadence classification    : HIGH
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 3
+Sessions (24h)            : 2
 Sessions (7d)             : 11
 Avg inter-play gap        : 02:29:39
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : grunge(13) | post-grunge(9) | hard rock(5) | alternative metal(4) | groove metal(4) | noise rock(4)
+Top genres (24h)          : grunge(3) | post-grunge(3) | hard rock(1)
 Top genres (7d)           : grunge(22) | alternative metal(18) | post-grunge(15) | hard rock(14) | jazz(14) | nu metal(11)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
@@ -1680,14 +1680,14 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 10:22:34
+Telemetry interval        : 08:15:52
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 936
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-05 19:57:15 -03
-Events (24h)              : 15
+Events (24h)              : 3
 Events (7d)               : 57
 Events (30d)              : 236
 Playlist contexts retained: 196
@@ -1718,7 +1718,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-06 13:41:28Z
+Report generated (UTC)    : 2026-12-06 21:57:20Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
