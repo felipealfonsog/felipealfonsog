@@ -778,7 +778,7 @@ PROBE_CONFIDENCE.... HIGH
 <summary><strong>🛰️ TELEMETRY PRESENCE</strong> — updated automatically at regular intervals • city-local profile active.*</summary>
 
   
-<!-- telemetry-presence:start -->
+<-- telemetry-presence:start -->
 ```text
 Presence Vector Telemetry — Remote Node
 ────────────────────────────────────────────
@@ -798,7 +798,7 @@ timezone       : America/Santiago
 signal         : strong
 updated_utc    : 2026-12-07 17:53:01 UTC
 ```
-<!-- telemetry-presence:end -->
+<-- telemetry-presence:end -->
 
 </details>
 
