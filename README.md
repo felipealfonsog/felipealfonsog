@@ -1512,7 +1512,7 @@ Played at (UTC)           : 2026-12-05 22:57:15Z
 Played at (local)         : 2026-12-05 19:57:15 -03
 Local hour                : 19:00
 Daypart                   : EVENING
-Time since play           : 28:38:56
+Time since play           : 40:45:29
 Gap from previous play    : 00:50:13
 ------------------------------------------------------------
 Previous song             : Silverchair — Israel's Son
@@ -1657,7 +1657,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-30 03:36:11Z → 2026-12-07 03:36:11Z
+Week window (UTC)         : 2026-11-30 15:42:44Z → 2026-12-07 15:42:44Z
 Tracks played (7d)        : 55
 Dominant artist           : Morphine
 Cadence classification    : HIGH
@@ -1680,7 +1680,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 05:38:51
+Telemetry interval        : 12:06:33
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1689,7 +1689,7 @@ Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-05 19:57:15 -03
 Events (24h)              : 0
 Events (7d)               : 55
-Events (30d)              : 236
+Events (30d)              : 226
 Playlist contexts retained: 196
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1718,7 +1718,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-07 03:36:11Z
+Report generated (UTC)    : 2026-12-07 15:42:44Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
