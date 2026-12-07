@@ -1,9 +1,9 @@
 {
-  "report_generated_utc": "2026-12-07 15:42:44Z",
-  "status": "IDLE",
-  "last_track": "Soundgarden — Pretty Noose",
-  "last_played_utc": "2026-12-05 22:57:15Z",
-  "sitrep": "AMBER",
+  "report_generated_utc": "2026-12-07 23:05:13Z",
+  "status": "PLAYING",
+  "last_track": "Morphine — Buena - 2022 Remaster",
+  "last_played_utc": "2026-12-07 22:52:52Z",
+  "sitrep": "GREEN",
   "artist_genre_cache": {
     "2MvVPVskst6WSd1JWA5311": [
       "jazz"
@@ -2028,9 +2028,487 @@
       "grindcore"
     ]
   },
-  "last_successful_report": "SPOTIFY TELEMETRY — CLI FEED (Spotify ©)\n------------------------------------------------------------\nTelemetry source          : Spotify Developer Platform — Playback Telemetry ©\nAcquisition mode          : OAuth2 / automated workflow\nSnapshot type             : Historical playback telemetry + live signal\nObservation window        : 00:30:00\n------------------------------------------------------------\nLAST PLAYED SONG\n------------------------------------------------------------\nTrack                     : Soundgarden — Pretty Noose\nArtist                    : Soundgarden\nTitle                     : Pretty Noose\nAlbum                     : Down On The Upside\nSpotify URI               : spotify:track:6ZzeXWwDvMzrgCWt9RwBj1\nSpotify URL               : https://open.spotify.com/track/6ZzeXWwDvMzrgCWt9RwBj1\n------------------------------------------------------------\nPlayed at (UTC)           : 2026-12-05 22:57:15Z\nPlayed at (local)         : 2026-12-05 19:57:15 -03\nLocal hour                : 19:00\nDaypart                   : EVENING\nTime since play           : 40:45:29\nGap from previous play    : 00:50:13\n------------------------------------------------------------\nPrevious song             : Silverchair — Israel's Son\nSame artist as previous   : NO\nSame track as previous    : NO\nTrack plays (retained)    : 6\nArtist plays (retained)   : 66\nHistorical source         : Spotify recently-played + persistent journal\n------------------------------------------------------------\nRECENT PLAYBACK HISTORY\n------------------------------------------------------------\nPrevious track #1         : Silverchair — Israel's Son | 2026-12-05 19:07:02 -03\nPrevious track #2         : Silverchair — Faultline | 2026-12-05 19:01:21 -03\nPrevious track #3         : Silverchair — Tomorrow | 2026-12-05 18:57:02 -03\nPrevious track #4         : Silverchair — Israel's Son | 2026-12-05 18:52:30 -03\nPrevious track #5         : Helmet — Unsung | 2026-12-05 18:46:59 -03\nPrevious track #6         : Origin — The Aftermath | 2026-12-05 18:45:25 -03\nPrevious track #7         : Helmet — Give It | 2026-12-05 18:43:02 -03\nPrevious track #8         : Helmet — Iron Head | 2026-12-05 18:38:45 -03\nPrevious track #9         : Helmet — In The Meantime | 2026-12-05 18:35:23 -03\nPrevious track #10        : Soundgarden — Power Trip | 2026-12-05 18:29:59 -03\nPrevious track #11        : Soundgarden — Gun | 2026-12-05 18:25:50 -03\nPrevious track #12        : Soundgarden — Hands All Over | 2026-12-05 18:21:08 -03\nPrevious track #13        : Soundgarden — Ugly Truth | 2026-12-05 18:15:07 -03\nPrevious track #14        : Morphine — Cocoon | 2026-12-05 14:42:24 -03\nPrevious track #15        : Morphine — Pretty Face | 2026-12-05 09:51:35 -03\nPrevious track #16        : Morphine — Cocoon | 2026-12-05 09:45:59 -03\nPrevious track #17        : Morphine — Cocoon | 2026-12-05 09:42:16 -03\nPrevious track #18        : Morphine — Justine | 2026-12-05 09:41:05 -03\nPrevious track #19        : Morphine — Spaceman Charm | 2026-12-05 09:36:39 -03\nPrevious track #20        : Morphine — Patience | 2026-12-05 09:33:37 -03\nPrevious track #21        : Morphine — Wig | 2026-12-05 09:29:51 -03\nPrevious track #22        : Morphine — Tomorrow | 2026-12-05 09:26:27 -03\nPrevious track #23        : Godsmack — I Am | 2026-12-03 02:47:49 -03\nPrevious track #24        : Godsmack — Dead And Broken | 2026-12-02 21:48:16 -03\nPrevious track #25        : Godsmack — I Fucking Hate You | 2026-12-02 21:42:42 -03\nPrevious track #26        : Godsmack — Re-Align | 2026-12-02 21:38:35 -03\nPrevious track #27        : Godsmack — I Stand Alone | 2026-12-02 21:34:14 -03\nPrevious track #28        : Godsmack — Make Me Believe | 2026-12-02 21:29:52 -03\nPrevious track #29        : Kamasi Washington — Truth | 2026-12-01 21:23:40 -03\nPrevious track #30        : Miles Davis Quintet — My Funny Valentine | 2026-12-01 21:11:54 -03\nPrevious track #31        : Thelonious Monk — Straight No Chaser | 2026-12-01 21:05:52 -03\nPrevious track #32        : Forward Jazz Series — Homeland | 2026-12-01 21:02:54 -03\nPrevious track #33        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-01 20:58:30 -03\nPrevious track #34        : John Coltrane — Blue World | 2026-12-01 20:53:29 -03\nPrevious track #35        : Tomasz Stanko Quartet — Trista | 2026-12-01 20:47:21 -03\nPrevious track #36        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-01 20:42:40 -03\nPrevious track #37        : Forward Jazz Series — Homeland (Series) | 2026-12-01 20:37:09 -03\nPrevious track #38        : Roberto Carlos — Caminhoneiro - Versão Remasterizada | 2026-12-01 03:20:32 -03\nPrevious track #39        : Soundgarden — Holy Water - Remastered 2016 | 2026-12-01 03:16:30 -03\nPrevious track #40        : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster | 2026-11-30 23:28:30 -03\n------------------------------------------------------------\nLAST KNOWN PLAYLISTS\n------------------------------------------------------------\nLast playlist             : Homeland (TV Series) Jazz Collection\nContext observed (local)  : 2026-12-01 21:23:40 -03\nTrack observed in context : Kamasi Washington — Truth\nSpotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi\nSpotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi\n------------------------------------------------------------\nPrevious playlist #1      : Ibiza Sonica | 2026-11-28 09:57:52 -03\nPrevious playlist #2      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03\nPrevious playlist #3      : N/A | 2026-11-20 16:18:30 -03\nPrevious playlist #4      : Calming Sleep Music  | 2026-11-20 13:17:41 -03\nPrevious playlist #5      : N/A | 2026-11-20 13:17:11 -03\nPrevious playlist #6      : Calming Sleep Music  | 2026-11-19 03:25:31 -03\nPrevious playlist #7      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03\nPrevious playlist #8      : N/A | 2026-10-22 06:23:12 -03\nPrevious playlist #9      : Homeland (TV Series) Jazz Collection | 2026-10-21 13:07:48 -03\n------------------------------------------------------------\nLAST KNOWN PLAYBACK CONTEXT\n------------------------------------------------------------\nLast known device type    : Computer\nLast known device name    : Felipe’s MacBook Air Silicon\nLast known volume         : 90%\nVolume telemetry          : OK\nVolume bar                : ▁▁▂▃▃▄▅▅▆▇▇\nContext observed (UTC)    : 2026-12-05 21:56:24Z\n------------------------------------------------------------\nPLAYBACK BEHAVIOUR ANALYTICS (7d history)\n------------------------------------------------------------\nObserved events           : 55\nUnique tracks             : 50\nUnique artists            : 21\nReplay ratio              : ██░░░░░░░░░░░░░░░░  9.1%\nArtist diversity          : ███████░░░░░░░░░░░  38.2%\nDominant artist           : Morphine\nDominant artist share     : ███░░░░░░░░░░░░░░░  16.4%\nArtist switch ratio       : ███████████░░░░░░░  59.3%\nLongest artist streak     : Morphine × 9\n------------------------------------------------------------\nDAYPART DISTRIBUTION (7d history)\n------------------------------------------------------------\nNight      00–06           : █░░░░░░░░░░░░░░░░░    5.5%\nMorning    06–12           : ███░░░░░░░░░░░░░░░   14.5%\nAfternoon  12–18           : ░░░░░░░░░░░░░░░░░░    1.8%\nEvening    18–24           : ██████████████░░░░   78.2%\nDominant period           : EVENING\n------------------------------------------------------------\nTEMPORAL PLAYBACK ANALYSIS (7d history)\n------------------------------------------------------------\nHistory first play (7d)   : 2026-11-30 22:44:41Z\nHistory last play (7d)    : 2026-12-05 22:57:15Z\nObserved time span        : 120:12:34\nMean inter-play gap       : 02:13:34\nMedian inter-play gap     : 00:05:04\nLongest inactivity gap    : 54:38:38\nListening intensity       : 0.46 tracks/hour\n------------------------------------------------------------\nLISTENING HOURS (local time)\n------------------------------------------------------------\nLocal timezone            : America/Santiago\nPeak hour (24h)           : N/A\nPeak hour (7d)            : 18:00\nHeatmap (24h)             : N/A\nHeatmap (7d)              :   ▁▁     ▆    ▁   █▄▆▇▄▄\n------------------------------------------------------------\nWEEK ACTIVITY (7d history)\n------------------------------------------------------------\nActivity (Mon→Sun)        : ▅▄▂  █ \nDay order                 : Mon Tue Wed Thu Fri Sat Sun\nActivity trend (30d)      :  ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▆  \nTrend order               : oldest → newest\n------------------------------------------------------------\nWEEKLY HOUR MATRIX (7d history)\n------------------------------------------------------------\nMon                       :                    ▃▅ ██\nTue                       :    ▃                █▆  \nWed                       :                      █  \nThu                       :   █                     \nFri                       :                         \nSat                       :          ▆    ▁   █▂    \nSun                       :                         \nHour axis                 : 00      06      12      18     23\n------------------------------------------------------------\nDAILY SPOTIFY SITREP\n------------------------------------------------------------\nTracks played (last 24h)  : 0\nDominant artist           : N/A\nListening pattern         : No activity\nDaily activity status     : NONE\n------------------------------------------------------------\nWEEKLY CADENCE SUMMARY\n------------------------------------------------------------\nWeek window (UTC)         : 2026-11-30 15:42:44Z → 2026-12-07 15:42:44Z\nTracks played (7d)        : 55\nDominant artist           : Morphine\nCadence classification    : HIGH\n------------------------------------------------------------\nSESSION ESTIMATES (inferred)\n------------------------------------------------------------\nSession gap threshold     : 25 minutes\nSessions (24h)            : N/A\nSessions (7d)             : 10\nAvg inter-play gap        : 02:13:34\n------------------------------------------------------------\nGENRE INTEL (inferred)\n------------------------------------------------------------\nTop genres (24h)          : N/A\nTop genres (7d)           : grunge(22) | alternative metal(18) | post-grunge(15) | hard rock(14) | jazz(12) | nu metal(11)\nArtist lookups (this run) : 0 (cached)\n------------------------------------------------------------\nCHANGE TELEMETRY\n------------------------------------------------------------\nTrack transition          : NO CHANGE\nPlayback timestamp Δ      : NO CHANGE\nState transition          : NO CHANGE\nTelemetry interval        : 12:06:33\n------------------------------------------------------------\nHISTORICAL DATA COVERAGE\n------------------------------------------------------------\nEvents retained           : 936\nOldest retained event     : 2026-08-13 11:54:14 -04\nNewest retained event     : 2026-12-05 19:57:15 -03\nEvents (24h)              : 0\nEvents (7d)               : 55\nEvents (30d)              : 226\nPlaylist contexts retained: 196\nStorage mode              : PERSISTENT LOCAL JOURNAL\nDeduplication             : played_at + track URI\n------------------------------------------------------------\nAPI / AUTHORIZATION TELEMETRY\n------------------------------------------------------------\nAPI response class        : 204 NO CONTENT\nAPI condition             : NORMAL\nAuthorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY\nPlayer endpoint           : 204 NO CONTENT\n------------------------------------------------------------\nDATA INTEGRITY\n------------------------------------------------------------\nData integrity            : OK\nConfidence level          : HIGH\n------------------------------------------------------------\nAUTHORIZATION WATCH\n------------------------------------------------------------\nClient ID state           : CONFIGURED\nClient secret state       : CONFIGURED\nRefresh token state       : PASSING\nUser action required      : NO\nSecret to update          : NONE\nRecovery repository       : felipealfonsog/felipealfonsog.github.io\nRecovery workflow         : update-spotify-callback.yml\nCallback page             : https://felipealfonsog.github.io/spotify-callback.html\nRecovery procedure        : NOT REQUIRED\n------------------------------------------------------------\nReport generated (UTC)    : 2026-12-07 15:42:44Z",
-  "last_successful_report_utc": "2026-12-07 15:42:44Z",
+  "last_successful_report": "SPOTIFY TELEMETRY — CLI FEED (Spotify ©)\n------------------------------------------------------------\nTelemetry source          : Spotify Developer Platform — Playback Telemetry ©\nAcquisition mode          : OAuth2 / automated workflow\nSnapshot type             : Historical playback telemetry + live signal\nObservation window        : 00:30:00\n------------------------------------------------------------\nLAST PLAYED SONG\n------------------------------------------------------------\nTrack                     : Morphine — Buena - 2022 Remaster\nArtist                    : Morphine\nTitle                     : Buena - 2022 Remaster\nAlbum                     : Cure for Pain (Deluxe Edition)\nSpotify URI               : spotify:track:7lQWpAFPEeiseTDNPlBV9n\nSpotify URL               : https://open.spotify.com/track/7lQWpAFPEeiseTDNPlBV9n\n------------------------------------------------------------\nPlayed at (UTC)           : 2026-12-07 22:52:52Z\nPlayed at (local)         : 2026-12-07 19:52:52 -03\nLocal hour                : 19:00\nDaypart                   : EVENING\nTime since play           : 00:12:21\nGap from previous play    : 00:05:09\n------------------------------------------------------------\nPrevious song             : Morphine — Early To Bed\nSame artist as previous   : YES\nSame track as previous    : NO\nTrack plays (retained)    : 1\nArtist plays (retained)   : 47\nHistorical source         : Spotify recently-played + persistent journal\n------------------------------------------------------------\nRECENT PLAYBACK HISTORY\n------------------------------------------------------------\nPrevious track #1         : Morphine — Early To Bed | 2026-12-07 19:47:43 -03\nPrevious track #2         : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03\nPrevious track #3         : Morphine — Super Sex | 2026-12-07 19:39:29 -03\nPrevious track #4         : Morphine — All Your Way | 2026-12-07 19:35:35 -03\nPrevious track #5         : Morphine — Yes | 2026-12-07 19:32:31 -03\nPrevious track #6         : Morphine — Whisper | 2026-12-07 19:30:30 -03\nPrevious track #7         : Morphine — Radar | 2026-12-07 19:27:01 -03\nPrevious track #8         : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03\nPrevious track #9         : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03\nPrevious track #10        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03\nPrevious track #11        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03\nPrevious track #12        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03\nPrevious track #13        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03\nPrevious track #14        : Morphine — Cocoon | 2026-12-07 18:40:53 -03\nPrevious track #15        : Morphine — Cocoon | 2026-12-07 18:40:25 -03\nPrevious track #16        : Morphine — Cocoon | 2026-12-07 18:37:34 -03\nPrevious track #17        : Morphine — Cocoon | 2026-12-07 18:37:29 -03\nPrevious track #18        : Morphine — Cocoon | 2026-12-07 15:01:33 -03\nPrevious track #19        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03\nPrevious track #20        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03\nPrevious track #21        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03\nPrevious track #22        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03\nPrevious track #23        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03\nPrevious track #24        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:29:53 -03\nPrevious track #25        : Soundgarden — Pretty Noose | 2026-12-05 19:57:15 -03\nPrevious track #26        : Silverchair — Israel's Son | 2026-12-05 19:07:02 -03\nPrevious track #27        : Silverchair — Pure Massacre | 2026-12-05 19:03:13 -03\nPrevious track #28        : Silverchair — Faultline | 2026-12-05 19:01:21 -03\nPrevious track #29        : Silverchair — Tomorrow | 2026-12-05 18:57:02 -03\nPrevious track #30        : Silverchair — Israel's Son | 2026-12-05 18:52:30 -03\nPrevious track #31        : Helmet — Unsung | 2026-12-05 18:46:59 -03\nPrevious track #32        : Origin — The Aftermath | 2026-12-05 18:45:25 -03\nPrevious track #33        : Helmet — Give It | 2026-12-05 18:43:02 -03\nPrevious track #34        : Helmet — Iron Head | 2026-12-05 18:38:45 -03\nPrevious track #35        : Helmet — In The Meantime | 2026-12-05 18:35:23 -03\nPrevious track #36        : Soundgarden — Power Trip | 2026-12-05 18:29:59 -03\nPrevious track #37        : Soundgarden — Gun | 2026-12-05 18:25:50 -03\nPrevious track #38        : Soundgarden — Hands All Over | 2026-12-05 18:21:08 -03\nPrevious track #39        : Soundgarden — Ugly Truth | 2026-12-05 18:15:07 -03\nPrevious track #40        : Morphine — Cocoon | 2026-12-05 14:42:24 -03\n------------------------------------------------------------\nLAST KNOWN PLAYLISTS\n------------------------------------------------------------\nLast playlist             : Homeland (TV Series) Jazz Collection\nContext observed (local)  : 2026-12-07 14:56:50 -03\nTrack observed in context : Forward Jazz Series — Homeland\nSpotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi\nSpotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi\n------------------------------------------------------------\nPrevious playlist #1      : Ibiza Sonica | 2026-11-28 09:57:52 -03\nPrevious playlist #2      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03\nPrevious playlist #3      : N/A | 2026-11-20 16:18:30 -03\nPrevious playlist #4      : Calming Sleep Music  | 2026-11-20 13:17:41 -03\nPrevious playlist #5      : N/A | 2026-11-20 13:17:11 -03\nPrevious playlist #6      : Calming Sleep Music  | 2026-11-19 03:25:31 -03\nPrevious playlist #7      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03\nPrevious playlist #8      : N/A | 2026-10-22 06:23:12 -03\nPrevious playlist #9      : Homeland (TV Series) Jazz Collection | 2026-10-21 13:07:48 -03\n------------------------------------------------------------\nLAST KNOWN PLAYBACK CONTEXT\n------------------------------------------------------------\nLast known device type    : Computer\nLast known device name    : Felipe’s MacBook Air Silicon\nLast known volume         : 100%\nVolume telemetry          : OK\nVolume bar                : ▁▁▂▃▃▄▅▅▆▇▇█\nContext observed (UTC)    : 2026-12-07 23:05:13Z\n------------------------------------------------------------\nPLAYBACK BEHAVIOUR ANALYTICS (7d history)\n------------------------------------------------------------\nObserved events           : 79\nUnique tracks             : 63\nUnique artists            : 21\nReplay ratio              : ████░░░░░░░░░░░░░░  20.3%\nArtist diversity          : █████░░░░░░░░░░░░░  26.6%\nDominant artist           : Morphine\nDominant artist share     : ██████░░░░░░░░░░░░  35.4%\nArtist switch ratio       : ████████░░░░░░░░░░  46.2%\nLongest artist streak     : Morphine × 19\n------------------------------------------------------------\nDAYPART DISTRIBUTION (7d history)\n------------------------------------------------------------\nNight      00–06           : █░░░░░░░░░░░░░░░░░    3.8%\nMorning    06–12           : ██░░░░░░░░░░░░░░░░   10.1%\nAfternoon  12–18           : ██░░░░░░░░░░░░░░░░   10.1%\nEvening    18–24           : ██████████████░░░░   75.9%\nDominant period           : EVENING\n------------------------------------------------------------\nTEMPORAL PLAYBACK ANALYSIS (7d history)\n------------------------------------------------------------\nHistory first play (7d)   : 2026-11-30 23:05:37Z\nHistory last play (7d)    : 2026-12-07 22:52:52Z\nObserved time span        : 167:47:15\nMean inter-play gap       : 02:09:04\nMedian inter-play gap     : 00:04:42\nLongest inactivity gap    : 54:38:38\nListening intensity       : 0.47 tracks/hour\n------------------------------------------------------------\nLISTENING HOURS (local time)\n------------------------------------------------------------\nLocal timezone            : America/Santiago\nPeak hour (24h)           : 19:00\nPeak hour (7d)            : 19:00\nHeatmap (24h)             :               ▃▁  ▂█    \nHeatmap (7d)              :    ▁     ▄    ▃   ▇█▄▄▂▂\n------------------------------------------------------------\nWEEK ACTIVITY (7d history)\n------------------------------------------------------------\nActivity (Mon→Sun)        : █▂▁  ▅ \nDay order                 : Mon Tue Wed Thu Fri Sat Sun\nActivity trend (30d)      :  ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▆ ▆\nTrend order               : oldest → newest\n------------------------------------------------------------\nWEEKLY HOUR MATRIX (7d history)\n------------------------------------------------------------\nMon                       :               ▃▁  ▂█▂ ▃▃\nTue                       :    ▃                █▆  \nWed                       :                      █  \nThu                       :   █                     \nFri                       :                         \nSat                       :          ▆    ▁   █▃    \nSun                       :                         \nHour axis                 : 00      06      12      18     23\n------------------------------------------------------------\nDAILY SPOTIFY SITREP\n------------------------------------------------------------\nTracks played (last 24h)  : 25\nDominant artist           : Morphine\nListening pattern         : Sustained operational tempo\nDaily activity status     : HIGH\n------------------------------------------------------------\nWEEKLY CADENCE SUMMARY\n------------------------------------------------------------\nWeek window (UTC)         : 2026-11-30 23:05:13Z → 2026-12-07 23:05:13Z\nTracks played (7d)        : 79\nDominant artist           : Morphine\nCadence classification    : HIGH\n------------------------------------------------------------\nSESSION ESTIMATES (inferred)\n------------------------------------------------------------\nSession gap threshold     : 25 minutes\nSessions (24h)            : 2\nSessions (7d)             : 12\nAvg inter-play gap        : 02:09:04\n------------------------------------------------------------\nGENRE INTEL (inferred)\n------------------------------------------------------------\nTop genres (24h)          : jazz(9) | bebop(6) | cool jazz(6) | hard bop(6) | free jazz(5) | jazz ballads(5)\nTop genres (7d)           : grunge(23) | jazz(20) | alternative metal(17) | post-grunge(16) | bebop(14) | cool jazz(14)\nArtist lookups (this run) : 0 (cached)\n------------------------------------------------------------\nCHANGE TELEMETRY\n------------------------------------------------------------\nTrack transition          : Soundgarden — Pretty Noose → Morphine — Buena - 2022 Remaster\nPlayback timestamp Δ      : 2026-12-05 22:57:15Z → 2026-12-07 22:52:52Z\nState transition          : IDLE → PLAYING\nTelemetry interval        : 07:22:29\n------------------------------------------------------------\nHISTORICAL DATA COVERAGE\n------------------------------------------------------------\nEvents retained           : 962\nOldest retained event     : 2026-08-13 11:54:14 -04\nNewest retained event     : 2026-12-07 19:52:52 -03\nEvents (24h)              : 25\nEvents (7d)               : 79\nEvents (30d)              : 252\nPlaylist contexts retained: 202\nStorage mode              : PERSISTENT LOCAL JOURNAL\nDeduplication             : played_at + track URI\n------------------------------------------------------------\nAPI / AUTHORIZATION TELEMETRY\n------------------------------------------------------------\nAPI response class        : 200 OK\nAPI condition             : NORMAL\nAuthorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY\nPlayer endpoint           : 200 OK\n------------------------------------------------------------\nDATA INTEGRITY\n------------------------------------------------------------\nData integrity            : OK\nConfidence level          : HIGH\n------------------------------------------------------------\nAUTHORIZATION WATCH\n------------------------------------------------------------\nClient ID state           : CONFIGURED\nClient secret state       : CONFIGURED\nRefresh token state       : PASSING\nUser action required      : NO\nSecret to update          : NONE\nRecovery repository       : felipealfonsog/felipealfonsog.github.io\nRecovery workflow         : update-spotify-callback.yml\nCallback page             : https://felipealfonsog.github.io/spotify-callback.html\nRecovery procedure        : NOT REQUIRED\n------------------------------------------------------------\nReport generated (UTC)    : 2026-12-07 23:05:13Z",
+  "last_successful_report_utc": "2026-12-07 23:05:13Z",
   "recent_playback_history": [
+    {
+      "track": "Morphine — Buena - 2022 Remaster",
+      "artist": "Morphine",
+      "title": "Buena - 2022 Remaster",
+      "album": "Cure for Pain (Deluxe Edition)",
+      "uri": "spotify:track:7lQWpAFPEeiseTDNPlBV9n",
+      "url": "https://open.spotify.com/track/7lQWpAFPEeiseTDNPlBV9n",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:52:52Z",
+      "played_at_local": "2026-12-07 19:52:52 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:3DMua3lRRay4EBPQSt500k",
+      "context_url": "https://open.spotify.com/album/3DMua3lRRay4EBPQSt500k"
+    },
+    {
+      "track": "Morphine — Early To Bed",
+      "artist": "Morphine",
+      "title": "Early To Bed",
+      "album": "Like Swimming",
+      "uri": "spotify:track:5owUXEMRZ07nSGtWWQvD3z",
+      "url": "https://open.spotify.com/track/5owUXEMRZ07nSGtWWQvD3z",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:47:43Z",
+      "played_at_local": "2026-12-07 19:47:43 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:0ZJyOePPMtaA6C1PXpNx3N",
+      "context_url": "https://open.spotify.com/album/0ZJyOePPMtaA6C1PXpNx3N"
+    },
+    {
+      "track": "Morphine — I Know You (Pt. III)",
+      "artist": "Morphine",
+      "title": "I Know You (Pt. III)",
+      "album": "Like Swimming",
+      "uri": "spotify:track:0IbP6shZbKURnd7qI8RfgD",
+      "url": "https://open.spotify.com/track/0IbP6shZbKURnd7qI8RfgD",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:44:46Z",
+      "played_at_local": "2026-12-07 19:44:46 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:0ZJyOePPMtaA6C1PXpNx3N",
+      "context_url": "https://open.spotify.com/album/0ZJyOePPMtaA6C1PXpNx3N"
+    },
+    {
+      "track": "Morphine — Super Sex",
+      "artist": "Morphine",
+      "title": "Super Sex",
+      "album": "Yes",
+      "uri": "spotify:track:6xqtFBoLdK2r3bBixZgega",
+      "url": "https://open.spotify.com/track/6xqtFBoLdK2r3bBixZgega",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:39:29Z",
+      "played_at_local": "2026-12-07 19:39:29 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:4hjF5ylcCM1AeJ2F4SaQKL",
+      "context_url": "https://open.spotify.com/album/4hjF5ylcCM1AeJ2F4SaQKL"
+    },
+    {
+      "track": "Morphine — All Your Way",
+      "artist": "Morphine",
+      "title": "All Your Way",
+      "album": "Yes",
+      "uri": "spotify:track:0IAWsdtA1sdFuDKTtqYUiu",
+      "url": "https://open.spotify.com/track/0IAWsdtA1sdFuDKTtqYUiu",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:35:35Z",
+      "played_at_local": "2026-12-07 19:35:35 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:4hjF5ylcCM1AeJ2F4SaQKL",
+      "context_url": "https://open.spotify.com/album/4hjF5ylcCM1AeJ2F4SaQKL"
+    },
+    {
+      "track": "Morphine — Yes",
+      "artist": "Morphine",
+      "title": "Yes",
+      "album": "Yes",
+      "uri": "spotify:track:6de5OXZwRUdWEl54Nf1wU3",
+      "url": "https://open.spotify.com/track/6de5OXZwRUdWEl54Nf1wU3",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:32:31Z",
+      "played_at_local": "2026-12-07 19:32:31 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:4hjF5ylcCM1AeJ2F4SaQKL",
+      "context_url": "https://open.spotify.com/album/4hjF5ylcCM1AeJ2F4SaQKL"
+    },
+    {
+      "track": "Morphine — Whisper",
+      "artist": "Morphine",
+      "title": "Whisper",
+      "album": "Yes",
+      "uri": "spotify:track:3sVFoJDU2ubr3bDRXfbglE",
+      "url": "https://open.spotify.com/track/3sVFoJDU2ubr3bDRXfbglE",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:30:30Z",
+      "played_at_local": "2026-12-07 19:30:30 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:4hjF5ylcCM1AeJ2F4SaQKL",
+      "context_url": "https://open.spotify.com/album/4hjF5ylcCM1AeJ2F4SaQKL"
+    },
+    {
+      "track": "Morphine — Radar",
+      "artist": "Morphine",
+      "title": "Radar",
+      "album": "Yes",
+      "uri": "spotify:track:5mpGhnhI18k7ls12GUbZj8",
+      "url": "https://open.spotify.com/track/5mpGhnhI18k7ls12GUbZj8",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:27:01Z",
+      "played_at_local": "2026-12-07 19:27:01 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:4hjF5ylcCM1AeJ2F4SaQKL",
+      "context_url": "https://open.spotify.com/album/4hjF5ylcCM1AeJ2F4SaQKL"
+    },
+    {
+      "track": "Morphine — Like A Mirror",
+      "artist": "Morphine",
+      "title": "Like A Mirror",
+      "album": "The Night",
+      "uri": "spotify:track:5WxbMKBHkKajw336WyQhXS",
+      "url": "https://open.spotify.com/track/5WxbMKBHkKajw336WyQhXS",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:21:14Z",
+      "played_at_local": "2026-12-07 19:21:14 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:241JX9iRn1PrCTaNXO2Hjg",
+      "context_url": "https://open.spotify.com/album/241JX9iRn1PrCTaNXO2Hjg"
+    },
+    {
+      "track": "Morphine — Top Floor, Bottom Buzzer",
+      "artist": "Morphine",
+      "title": "Top Floor, Bottom Buzzer",
+      "album": "The Night",
+      "uri": "spotify:track:4Fcr1raCUP6NyG0lw3UDmg",
+      "url": "https://open.spotify.com/track/4Fcr1raCUP6NyG0lw3UDmg",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:15:48Z",
+      "played_at_local": "2026-12-07 19:15:48 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:241JX9iRn1PrCTaNXO2Hjg",
+      "context_url": "https://open.spotify.com/album/241JX9iRn1PrCTaNXO2Hjg"
+    },
+    {
+      "track": "Morphine — Have a Lucky Day",
+      "artist": "Morphine",
+      "title": "Have a Lucky Day",
+      "album": "Good",
+      "uri": "spotify:track:0cED5VYLtLZ0NVzmAfSmFl",
+      "url": "https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:09:49Z",
+      "played_at_local": "2026-12-07 19:09:49 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
+    {
+      "track": "Morphine — I Know You (Pt. II)",
+      "artist": "Morphine",
+      "title": "I Know You (Pt. II)",
+      "album": "Good",
+      "uri": "spotify:track:2coA0lnS9Uvly5QWuyKi0S",
+      "url": "https://open.spotify.com/track/2coA0lnS9Uvly5QWuyKi0S",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:05:48Z",
+      "played_at_local": "2026-12-07 19:05:48 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
+    {
+      "track": "Morphine — I Know You (Pt. I)",
+      "artist": "Morphine",
+      "title": "I Know You (Pt. I)",
+      "album": "Good",
+      "uri": "spotify:track:3a1kZemySRYH29BpzO7Sco",
+      "url": "https://open.spotify.com/track/3a1kZemySRYH29BpzO7Sco",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:03:01Z",
+      "played_at_local": "2026-12-07 19:03:01 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
+    {
+      "track": "Morphine — Have a Lucky Day",
+      "artist": "Morphine",
+      "title": "Have a Lucky Day",
+      "album": "Good",
+      "uri": "spotify:track:0cED5VYLtLZ0NVzmAfSmFl",
+      "url": "https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 22:00:12Z",
+      "played_at_local": "2026-12-07 19:00:12 -03",
+      "local_hour": 19,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
+    {
+      "track": "Morphine — Cocoon",
+      "artist": "Morphine",
+      "title": "Cocoon",
+      "album": "Cocoon",
+      "uri": "spotify:track:1pf9jX7Gp4917jQ1FA04by",
+      "url": "https://open.spotify.com/track/1pf9jX7Gp4917jQ1FA04by",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 21:40:53Z",
+      "played_at_local": "2026-12-07 18:40:53 -03",
+      "local_hour": 18,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Cocoon",
+      "artist": "Morphine",
+      "title": "Cocoon",
+      "album": "Cocoon",
+      "uri": "spotify:track:4r4IzMPDhN0CK5IoZXDW9n",
+      "url": "https://open.spotify.com/track/4r4IzMPDhN0CK5IoZXDW9n",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 21:40:25Z",
+      "played_at_local": "2026-12-07 18:40:25 -03",
+      "local_hour": 18,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Cocoon",
+      "artist": "Morphine",
+      "title": "Cocoon",
+      "album": "Cocoon",
+      "uri": "spotify:track:1pf9jX7Gp4917jQ1FA04by",
+      "url": "https://open.spotify.com/track/1pf9jX7Gp4917jQ1FA04by",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 21:37:34Z",
+      "played_at_local": "2026-12-07 18:37:34 -03",
+      "local_hour": 18,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Cocoon",
+      "artist": "Morphine",
+      "title": "Cocoon",
+      "album": "Cocoon",
+      "uri": "spotify:track:4r4IzMPDhN0CK5IoZXDW9n",
+      "url": "https://open.spotify.com/track/4r4IzMPDhN0CK5IoZXDW9n",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 21:37:29Z",
+      "played_at_local": "2026-12-07 18:37:29 -03",
+      "local_hour": 18,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Cocoon",
+      "artist": "Morphine",
+      "title": "Cocoon",
+      "album": "Cocoon",
+      "uri": "spotify:track:1pf9jX7Gp4917jQ1FA04by",
+      "url": "https://open.spotify.com/track/1pf9jX7Gp4917jQ1FA04by",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 18:01:33Z",
+      "played_at_local": "2026-12-07 15:01:33 -03",
+      "local_hour": 15,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Forward Jazz Series — Homeland",
+      "artist": "Forward Jazz Series",
+      "title": "Homeland",
+      "album": "House of Cards / Homeland",
+      "uri": "spotify:track:24QymaqOFWCnhctkCrNCta",
+      "url": "https://open.spotify.com/track/24QymaqOFWCnhctkCrNCta",
+      "artist_ids": [
+        "6g5FKA0bGBfPxzuz6OvGEA"
+      ],
+      "played_at_utc": "2026-12-07 17:56:50Z",
+      "played_at_local": "2026-12-07 14:56:50 -03",
+      "local_hour": 14,
+      "weekday": 0,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
+    {
+      "track": "Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008",
+      "artist": "Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath",
+      "title": "Airegin - RVG Remastered 2008",
+      "album": "Bags' Groove (Rudy Van Gelder 2008 Remaster)",
+      "uri": "spotify:track:6KvK5mvFIx4JjfVU0gjl7j",
+      "url": "https://open.spotify.com/track/6KvK5mvFIx4JjfVU0gjl7j",
+      "artist_ids": [
+        "0kbYTNQb4Pb1rPbbaF0pT4",
+        "1VEzN9lxvG6KPR3QQGsebR",
+        "5ZATfKurLqflrBhv2FLht5",
+        "7xwlN7fhoOwNgDmRTwYZOa",
+        "0vKbTTNdtagd8xiERj6Szb"
+      ],
+      "played_at_utc": "2026-12-07 17:52:17Z",
+      "played_at_local": "2026-12-07 14:52:17 -03",
+      "local_hour": 14,
+      "weekday": 0,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
+    {
+      "track": "John Coltrane — Blue World",
+      "artist": "John Coltrane",
+      "title": "Blue World",
+      "album": "Blue World",
+      "uri": "spotify:track:0RHEzMQT9Vw9GvSdVA5TLC",
+      "url": "https://open.spotify.com/track/0RHEzMQT9Vw9GvSdVA5TLC",
+      "artist_ids": [
+        "2hGh5VOeeqimQFxqXvfCUf"
+      ],
+      "played_at_utc": "2026-12-07 17:47:02Z",
+      "played_at_local": "2026-12-07 14:47:02 -03",
+      "local_hour": 14,
+      "weekday": 0,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
+    {
+      "track": "Tomasz Stanko Quartet — Trista",
+      "artist": "Tomasz Stanko Quartet",
+      "title": "Trista",
+      "album": "Lontano",
+      "uri": "spotify:track:4371532zjTS1Llm2ZBxyEn",
+      "url": "https://open.spotify.com/track/4371532zjTS1Llm2ZBxyEn",
+      "artist_ids": [
+        "1sP0KjKWioXmkh9vUKb1fP"
+      ],
+      "played_at_utc": "2026-12-07 17:40:58Z",
+      "played_at_local": "2026-12-07 14:40:58 -03",
+      "local_hour": 14,
+      "weekday": 0,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
+    {
+      "track": "Tomasz Stanko Quintet — Terminal 7",
+      "artist": "Tomasz Stanko Quintet",
+      "title": "Terminal 7",
+      "album": "Dark Eyes",
+      "uri": "spotify:track:2qPNrEIImCaJ47KCKXBFAh",
+      "url": "https://open.spotify.com/track/2qPNrEIImCaJ47KCKXBFAh",
+      "artist_ids": [
+        "58Ieh2itn2s2DnnTA3mwTE"
+      ],
+      "played_at_utc": "2026-12-07 17:36:22Z",
+      "played_at_local": "2026-12-07 14:36:22 -03",
+      "local_hour": 14,
+      "weekday": 0,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
+    {
+      "track": "Tomasz Stanko Quintet — Terminal 7",
+      "artist": "Tomasz Stanko Quintet",
+      "title": "Terminal 7",
+      "album": "Dark Eyes",
+      "uri": "spotify:track:2qPNrEIImCaJ47KCKXBFAh",
+      "url": "https://open.spotify.com/track/2qPNrEIImCaJ47KCKXBFAh",
+      "artist_ids": [
+        "58Ieh2itn2s2DnnTA3mwTE"
+      ],
+      "played_at_utc": "2026-12-07 17:29:53Z",
+      "played_at_local": "2026-12-07 14:29:53 -03",
+      "local_hour": 14,
+      "weekday": 0,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
     {
       "track": "Soundgarden — Pretty Noose",
       "artist": "Soundgarden",
@@ -2061,6 +2539,24 @@
       ],
       "played_at_utc": "2026-12-05 22:07:02Z",
       "played_at_local": "2026-12-05 19:07:02 -03",
+      "local_hour": 19,
+      "weekday": 5,
+      "context_type": "album",
+      "context_uri": "spotify:album:4kp8sfeCDUMm4JKRdrD3aC",
+      "context_url": "https://open.spotify.com/album/4kp8sfeCDUMm4JKRdrD3aC"
+    },
+    {
+      "track": "Silverchair — Pure Massacre",
+      "artist": "Silverchair",
+      "title": "Pure Massacre",
+      "album": "Pure Massacre",
+      "uri": "spotify:track:0dpHReqbhndVu35Vsy1cNl",
+      "url": "https://open.spotify.com/track/0dpHReqbhndVu35Vsy1cNl",
+      "artist_ids": [
+        "4iudEcmuPlYNdbP3e1bdn1"
+      ],
+      "played_at_utc": "2026-12-05 22:03:13Z",
+      "played_at_local": "2026-12-05 19:03:13 -03",
       "local_hour": 19,
       "weekday": 5,
       "context_type": "album",
@@ -2300,537 +2796,32 @@
       "context_type": "album",
       "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
       "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Pretty Face",
-      "artist": "Morphine",
-      "title": "Pretty Face",
-      "album": "Cocoon",
-      "uri": "spotify:track:2pajMqsbRkwdUppNmjxdC7",
-      "url": "https://open.spotify.com/track/2pajMqsbRkwdUppNmjxdC7",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-05 12:51:35Z",
-      "played_at_local": "2026-12-05 09:51:35 -03",
-      "local_hour": 9,
-      "weekday": 5,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Cocoon",
-      "artist": "Morphine",
-      "title": "Cocoon",
-      "album": "Cocoon",
-      "uri": "spotify:track:4r4IzMPDhN0CK5IoZXDW9n",
-      "url": "https://open.spotify.com/track/4r4IzMPDhN0CK5IoZXDW9n",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-05 12:45:59Z",
-      "played_at_local": "2026-12-05 09:45:59 -03",
-      "local_hour": 9,
-      "weekday": 5,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Cocoon",
-      "artist": "Morphine",
-      "title": "Cocoon",
-      "album": "Cocoon",
-      "uri": "spotify:track:1pf9jX7Gp4917jQ1FA04by",
-      "url": "https://open.spotify.com/track/1pf9jX7Gp4917jQ1FA04by",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-05 12:42:16Z",
-      "played_at_local": "2026-12-05 09:42:16 -03",
-      "local_hour": 9,
-      "weekday": 5,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Justine",
-      "artist": "Morphine",
-      "title": "Justine",
-      "album": "Cocoon",
-      "uri": "spotify:track:6yiK95ZTP3q5iSVvKEEhvZ",
-      "url": "https://open.spotify.com/track/6yiK95ZTP3q5iSVvKEEhvZ",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-05 12:41:05Z",
-      "played_at_local": "2026-12-05 09:41:05 -03",
-      "local_hour": 9,
-      "weekday": 5,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Spaceman Charm",
-      "artist": "Morphine",
-      "title": "Spaceman Charm",
-      "album": "Cocoon",
-      "uri": "spotify:track:6xPb6xsbkQ5520W8GCjccg",
-      "url": "https://open.spotify.com/track/6xPb6xsbkQ5520W8GCjccg",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-05 12:36:39Z",
-      "played_at_local": "2026-12-05 09:36:39 -03",
-      "local_hour": 9,
-      "weekday": 5,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Patience",
-      "artist": "Morphine",
-      "title": "Patience",
-      "album": "Cocoon",
-      "uri": "spotify:track:1INpNUFFFAjmfvB632en8u",
-      "url": "https://open.spotify.com/track/1INpNUFFFAjmfvB632en8u",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-05 12:33:37Z",
-      "played_at_local": "2026-12-05 09:33:37 -03",
-      "local_hour": 9,
-      "weekday": 5,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Wig",
-      "artist": "Morphine",
-      "title": "Wig",
-      "album": "Cocoon",
-      "uri": "spotify:track:4yoj675QBKSlOA1OqfzDIC",
-      "url": "https://open.spotify.com/track/4yoj675QBKSlOA1OqfzDIC",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-05 12:29:51Z",
-      "played_at_local": "2026-12-05 09:29:51 -03",
-      "local_hour": 9,
-      "weekday": 5,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Tomorrow",
-      "artist": "Morphine",
-      "title": "Tomorrow",
-      "album": "Cocoon",
-      "uri": "spotify:track:7K8DhTEv1kLqWDHhra6R4V",
-      "url": "https://open.spotify.com/track/7K8DhTEv1kLqWDHhra6R4V",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-05 12:26:27Z",
-      "played_at_local": "2026-12-05 09:26:27 -03",
-      "local_hour": 9,
-      "weekday": 5,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Godsmack — I Am",
-      "artist": "Godsmack",
-      "title": "I Am",
-      "album": "Faceless",
-      "uri": "spotify:track:72m1yQR3vB5If20JrsOHic",
-      "url": "https://open.spotify.com/track/72m1yQR3vB5If20JrsOHic",
-      "artist_ids": [
-        "6gZq1Q6bdOxsUPUG1TaFbF"
-      ],
-      "played_at_utc": "2026-12-03 05:47:49Z",
-      "played_at_local": "2026-12-03 02:47:49 -03",
-      "local_hour": 2,
-      "weekday": 3,
-      "context_type": "album",
-      "context_uri": "spotify:album:1iNAtkD0iP1wEE8ItzfjZk",
-      "context_url": "https://open.spotify.com/album/1iNAtkD0iP1wEE8ItzfjZk"
-    },
-    {
-      "track": "Godsmack — Dead And Broken",
-      "artist": "Godsmack",
-      "title": "Dead And Broken",
-      "album": "Faceless",
-      "uri": "spotify:track:5pMGIkjvSAH4Y6riePiBZz",
-      "url": "https://open.spotify.com/track/5pMGIkjvSAH4Y6riePiBZz",
-      "artist_ids": [
-        "6gZq1Q6bdOxsUPUG1TaFbF"
-      ],
-      "played_at_utc": "2026-12-03 00:48:16Z",
-      "played_at_local": "2026-12-02 21:48:16 -03",
-      "local_hour": 21,
-      "weekday": 2,
-      "context_type": "album",
-      "context_uri": "spotify:album:1iNAtkD0iP1wEE8ItzfjZk",
-      "context_url": "https://open.spotify.com/album/1iNAtkD0iP1wEE8ItzfjZk"
-    },
-    {
-      "track": "Godsmack — I Fucking Hate You",
-      "artist": "Godsmack",
-      "title": "I Fucking Hate You",
-      "album": "Faceless",
-      "uri": "spotify:track:2Uilp8alSjAxV0IXorUk9l",
-      "url": "https://open.spotify.com/track/2Uilp8alSjAxV0IXorUk9l",
-      "artist_ids": [
-        "6gZq1Q6bdOxsUPUG1TaFbF"
-      ],
-      "played_at_utc": "2026-12-03 00:42:42Z",
-      "played_at_local": "2026-12-02 21:42:42 -03",
-      "local_hour": 21,
-      "weekday": 2,
-      "context_type": "album",
-      "context_uri": "spotify:album:1iNAtkD0iP1wEE8ItzfjZk",
-      "context_url": "https://open.spotify.com/album/1iNAtkD0iP1wEE8ItzfjZk"
-    },
-    {
-      "track": "Godsmack — Re-Align",
-      "artist": "Godsmack",
-      "title": "Re-Align",
-      "album": "Faceless",
-      "uri": "spotify:track:5QxSNwBnEmCOUyos3iMjmd",
-      "url": "https://open.spotify.com/track/5QxSNwBnEmCOUyos3iMjmd",
-      "artist_ids": [
-        "6gZq1Q6bdOxsUPUG1TaFbF"
-      ],
-      "played_at_utc": "2026-12-03 00:38:35Z",
-      "played_at_local": "2026-12-02 21:38:35 -03",
-      "local_hour": 21,
-      "weekday": 2,
-      "context_type": "album",
-      "context_uri": "spotify:album:1iNAtkD0iP1wEE8ItzfjZk",
-      "context_url": "https://open.spotify.com/album/1iNAtkD0iP1wEE8ItzfjZk"
-    },
-    {
-      "track": "Godsmack — I Stand Alone",
-      "artist": "Godsmack",
-      "title": "I Stand Alone",
-      "album": "Faceless",
-      "uri": "spotify:track:6eYUbXmncekAKMYZcsSkyD",
-      "url": "https://open.spotify.com/track/6eYUbXmncekAKMYZcsSkyD",
-      "artist_ids": [
-        "6gZq1Q6bdOxsUPUG1TaFbF"
-      ],
-      "played_at_utc": "2026-12-03 00:34:14Z",
-      "played_at_local": "2026-12-02 21:34:14 -03",
-      "local_hour": 21,
-      "weekday": 2,
-      "context_type": "album",
-      "context_uri": "spotify:album:1iNAtkD0iP1wEE8ItzfjZk",
-      "context_url": "https://open.spotify.com/album/1iNAtkD0iP1wEE8ItzfjZk"
-    },
-    {
-      "track": "Godsmack — Make Me Believe",
-      "artist": "Godsmack",
-      "title": "Make Me Believe",
-      "album": "Faceless",
-      "uri": "spotify:track:5boASBhBqRFYdD7V4VqfpQ",
-      "url": "https://open.spotify.com/track/5boASBhBqRFYdD7V4VqfpQ",
-      "artist_ids": [
-        "6gZq1Q6bdOxsUPUG1TaFbF"
-      ],
-      "played_at_utc": "2026-12-03 00:29:52Z",
-      "played_at_local": "2026-12-02 21:29:52 -03",
-      "local_hour": 21,
-      "weekday": 2,
-      "context_type": "album",
-      "context_uri": "spotify:album:1iNAtkD0iP1wEE8ItzfjZk",
-      "context_url": "https://open.spotify.com/album/1iNAtkD0iP1wEE8ItzfjZk"
-    },
-    {
-      "track": "Kamasi Washington — Truth",
-      "artist": "Kamasi Washington",
-      "title": "Truth",
-      "album": "Truth",
-      "uri": "spotify:track:5XV8y16vXJENfxa5bQH0LG",
-      "url": "https://open.spotify.com/track/5XV8y16vXJENfxa5bQH0LG",
-      "artist_ids": [
-        "6HQYnRM4OzToCYPpVBInuU"
-      ],
-      "played_at_utc": "2026-12-02 00:23:40Z",
-      "played_at_local": "2026-12-01 21:23:40 -03",
-      "local_hour": 21,
-      "weekday": 1,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_name": "Homeland (TV Series) Jazz Collection",
-      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
-    },
-    {
-      "track": "Miles Davis Quintet — My Funny Valentine",
-      "artist": "Miles Davis Quintet",
-      "title": "My Funny Valentine",
-      "album": "Cookin' With The Miles Davis Quintet",
-      "uri": "spotify:track:25JCqE3PEjMW112MzoQdJZ",
-      "url": "https://open.spotify.com/track/25JCqE3PEjMW112MzoQdJZ",
-      "artist_ids": [
-        "71Ur25Abq58vksqJINpGdx"
-      ],
-      "played_at_utc": "2026-12-02 00:11:54Z",
-      "played_at_local": "2026-12-01 21:11:54 -03",
-      "local_hour": 21,
-      "weekday": 1,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_name": "Homeland (TV Series) Jazz Collection",
-      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
-    },
-    {
-      "track": "Thelonious Monk — Straight No Chaser",
-      "artist": "Thelonious Monk",
-      "title": "Straight No Chaser",
-      "album": "The Best Of Thelonious Monk",
-      "uri": "spotify:track:1DPdydeMu3z2VpOb0kPqO7",
-      "url": "https://open.spotify.com/track/1DPdydeMu3z2VpOb0kPqO7",
-      "artist_ids": [
-        "4PDpGtF16XpqvXxsrFwQnN"
-      ],
-      "played_at_utc": "2026-12-02 00:05:52Z",
-      "played_at_local": "2026-12-01 21:05:52 -03",
-      "local_hour": 21,
-      "weekday": 1,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_name": "Homeland (TV Series) Jazz Collection",
-      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
-    },
-    {
-      "track": "Forward Jazz Series — Homeland",
-      "artist": "Forward Jazz Series",
-      "title": "Homeland",
-      "album": "House of Cards / Homeland",
-      "uri": "spotify:track:24QymaqOFWCnhctkCrNCta",
-      "url": "https://open.spotify.com/track/24QymaqOFWCnhctkCrNCta",
-      "artist_ids": [
-        "6g5FKA0bGBfPxzuz6OvGEA"
-      ],
-      "played_at_utc": "2026-12-02 00:02:54Z",
-      "played_at_local": "2026-12-01 21:02:54 -03",
-      "local_hour": 21,
-      "weekday": 1,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_name": "Homeland (TV Series) Jazz Collection",
-      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
-    },
-    {
-      "track": "Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008",
-      "artist": "Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath",
-      "title": "Airegin - RVG Remastered 2008",
-      "album": "Bags' Groove (Rudy Van Gelder 2008 Remaster)",
-      "uri": "spotify:track:6KvK5mvFIx4JjfVU0gjl7j",
-      "url": "https://open.spotify.com/track/6KvK5mvFIx4JjfVU0gjl7j",
-      "artist_ids": [
-        "0kbYTNQb4Pb1rPbbaF0pT4",
-        "1VEzN9lxvG6KPR3QQGsebR",
-        "5ZATfKurLqflrBhv2FLht5",
-        "7xwlN7fhoOwNgDmRTwYZOa",
-        "0vKbTTNdtagd8xiERj6Szb"
-      ],
-      "played_at_utc": "2026-12-01 23:58:30Z",
-      "played_at_local": "2026-12-01 20:58:30 -03",
-      "local_hour": 20,
-      "weekday": 1,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_name": "Homeland (TV Series) Jazz Collection",
-      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
-    },
-    {
-      "track": "John Coltrane — Blue World",
-      "artist": "John Coltrane",
-      "title": "Blue World",
-      "album": "Blue World",
-      "uri": "spotify:track:0RHEzMQT9Vw9GvSdVA5TLC",
-      "url": "https://open.spotify.com/track/0RHEzMQT9Vw9GvSdVA5TLC",
-      "artist_ids": [
-        "2hGh5VOeeqimQFxqXvfCUf"
-      ],
-      "played_at_utc": "2026-12-01 23:53:29Z",
-      "played_at_local": "2026-12-01 20:53:29 -03",
-      "local_hour": 20,
-      "weekday": 1,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_name": "Homeland (TV Series) Jazz Collection",
-      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
-    },
-    {
-      "track": "Tomasz Stanko Quartet — Trista",
-      "artist": "Tomasz Stanko Quartet",
-      "title": "Trista",
-      "album": "Lontano",
-      "uri": "spotify:track:4371532zjTS1Llm2ZBxyEn",
-      "url": "https://open.spotify.com/track/4371532zjTS1Llm2ZBxyEn",
-      "artist_ids": [
-        "1sP0KjKWioXmkh9vUKb1fP"
-      ],
-      "played_at_utc": "2026-12-01 23:47:21Z",
-      "played_at_local": "2026-12-01 20:47:21 -03",
-      "local_hour": 20,
-      "weekday": 1,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_name": "Homeland (TV Series) Jazz Collection",
-      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
-    },
-    {
-      "track": "Tomasz Stanko Quintet — Terminal 7",
-      "artist": "Tomasz Stanko Quintet",
-      "title": "Terminal 7",
-      "album": "Dark Eyes",
-      "uri": "spotify:track:2qPNrEIImCaJ47KCKXBFAh",
-      "url": "https://open.spotify.com/track/2qPNrEIImCaJ47KCKXBFAh",
-      "artist_ids": [
-        "58Ieh2itn2s2DnnTA3mwTE"
-      ],
-      "played_at_utc": "2026-12-01 23:42:40Z",
-      "played_at_local": "2026-12-01 20:42:40 -03",
-      "local_hour": 20,
-      "weekday": 1,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_name": "Homeland (TV Series) Jazz Collection",
-      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
-    },
-    {
-      "track": "Forward Jazz Series — Homeland (Series)",
-      "artist": "Forward Jazz Series",
-      "title": "Homeland (Series)",
-      "album": "House of Cards / Homeland",
-      "uri": "spotify:track:6ym5D2NmHq0BL6D8GSbNTF",
-      "url": "https://open.spotify.com/track/6ym5D2NmHq0BL6D8GSbNTF",
-      "artist_ids": [
-        "6g5FKA0bGBfPxzuz6OvGEA"
-      ],
-      "played_at_utc": "2026-12-01 23:37:09Z",
-      "played_at_local": "2026-12-01 20:37:09 -03",
-      "local_hour": 20,
-      "weekday": 1,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_name": "Homeland (TV Series) Jazz Collection",
-      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
-    },
-    {
-      "track": "Roberto Carlos — Caminhoneiro - Versão Remasterizada",
-      "artist": "Roberto Carlos",
-      "title": "Caminhoneiro - Versão Remasterizada",
-      "album": "Roberto Carlos (1984 Remasterizado)",
-      "uri": "spotify:track:0pN5Im6f4xvUHXcqVGKVi3",
-      "url": "https://open.spotify.com/track/0pN5Im6f4xvUHXcqVGKVi3",
-      "artist_ids": [
-        "7fAKtXSdNInWAIf0jVUz65"
-      ],
-      "played_at_utc": "2026-12-01 06:20:32Z",
-      "played_at_local": "2026-12-01 03:20:32 -03",
-      "local_hour": 3,
-      "weekday": 1
-    },
-    {
-      "track": "Soundgarden — Holy Water - Remastered 2016",
-      "artist": "Soundgarden",
-      "title": "Holy Water - Remastered 2016",
-      "album": "Badmotorfinger (25th Anniversary Remaster)",
-      "uri": "spotify:track:79gz4gtaK0iewV0EWxtGyB",
-      "url": "https://open.spotify.com/track/79gz4gtaK0iewV0EWxtGyB",
-      "artist_ids": [
-        "5xUf6j4upBrXZPg6AI4MRK"
-      ],
-      "played_at_utc": "2026-12-01 06:16:30Z",
-      "played_at_local": "2026-12-01 03:16:30 -03",
-      "local_hour": 3,
-      "weekday": 1,
-      "context_type": "album",
-      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
-      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
-    },
-    {
-      "track": "Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster",
-      "artist": "Stone Temple Pilots",
-      "title": "Trippin' on a Hole in a Paper Heart - 2021 Remaster",
-      "album": "Tiny Music... Songs From The Vatican Gift Shop (Super Deluxe Edition) [2021 Remaster]",
-      "uri": "spotify:track:58D5bEOZ2LTnrrZZG3QeDS",
-      "url": "https://open.spotify.com/track/58D5bEOZ2LTnrrZZG3QeDS",
-      "artist_ids": [
-        "2UazAtjfzqBF0Nho2awK4z"
-      ],
-      "played_at_utc": "2026-12-01 02:28:30Z",
-      "played_at_local": "2026-11-30 23:28:30 -03",
-      "local_hour": 23,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:1IVa98im1RfxYp6qeOIg2B",
-      "context_url": "https://open.spotify.com/album/1IVa98im1RfxYp6qeOIg2B"
     }
   ],
   "last_known_device_type": "Computer",
   "last_known_device_name": "Felipe’s MacBook Air Silicon",
-  "last_known_volume_percent": 90,
+  "last_known_volume_percent": 100,
   "last_known_volume_telemetry": "OK",
   "historical_listening_snapshot": {
-    "captured_utc": "2026-12-07 15:42:44Z",
-    "week_window_utc": "2026-11-30 15:42:44Z → 2026-12-07 15:42:44Z",
-    "tracks_24h": 0,
-    "tracks_7d": 55,
-    "dominant_artist_24h": "N/A",
+    "captured_utc": "2026-12-07 23:05:13Z",
+    "week_window_utc": "2026-11-30 23:05:13Z → 2026-12-07 23:05:13Z",
+    "tracks_24h": 25,
+    "tracks_7d": 79,
+    "dominant_artist_24h": "Morphine",
     "dominant_artist_7d": "Morphine",
-    "listening_pattern_24h": "No activity",
-    "activity_status_24h": "NONE",
+    "listening_pattern_24h": "Sustained operational tempo",
+    "activity_status_24h": "HIGH",
     "cadence_7d": "HIGH",
     "local_timezone": "America/Santiago",
-    "peak_hour_24h": "N/A",
-    "peak_hour_7d": "18:00",
-    "heatmap_24h": "N/A",
-    "heatmap_7d": "  ▁▁     ▆    ▁   █▄▆▇▄▄",
-    "sessions_24h": "N/A",
-    "sessions_7d": 10,
-    "avg_inter_play_gap_7d": "02:13:34",
-    "top_genres_24h": "N/A",
-    "top_genres_7d": "grunge(22) | alternative metal(18) | post-grunge(15) | hard rock(14) | jazz(12) | nu metal(11)"
+    "peak_hour_24h": "19:00",
+    "peak_hour_7d": "19:00",
+    "heatmap_24h": "              ▃▁  ▂█    ",
+    "heatmap_7d": "   ▁     ▄    ▃   ▇█▄▄▂▂",
+    "sessions_24h": 2,
+    "sessions_7d": 12,
+    "avg_inter_play_gap_7d": "02:09:04",
+    "top_genres_24h": "jazz(9) | bebop(6) | cool jazz(6) | hard bop(6) | free jazz(5) | jazz ballads(5)",
+    "top_genres_7d": "grunge(23) | jazz(20) | alternative metal(17) | post-grunge(16) | bebop(14) | cool jazz(14)"
   },
-  "last_known_device_captured_utc": "2026-12-05 21:56:24Z"
+  "last_known_device_captured_utc": "2026-12-07 23:05:13Z"
 }
