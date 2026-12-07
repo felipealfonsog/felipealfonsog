@@ -782,10 +782,7 @@ PROBE_CONFIDENCE.... HIGH
 
 
 <!--
-<-- telemetry-presence:start -->
-<-- telemetry-presence:end -->
-
-```text
+<-telemetry-presence:start -->```text
 Presence Vector Telemetry — Remote Node
 ────────────────────────────────────────────
 region         : Santiago, Chile
@@ -804,6 +801,9 @@ timezone       : America/Santiago
 signal         : strong
 updated_utc    : 2026-12-07 17:53:01 UTC
 ```
+
+<- telemetry-presence:end -->
+
 
 -->
 
