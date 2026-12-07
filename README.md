@@ -870,7 +870,7 @@ LOCAL:       2026-01-25 21:32:03 -0300 (America/Santiago)
 RUNNER vs NIST (ref-midpoint): +0.003177 s
 NETWORK RTT:                0.076460 s
 
-- Watch: Festina
+- Watch: TISSOT
 - Drift (estimated): +14.5637 s/day
 - Offset vs UTC(NIST) (estimated now): +2.60 s
 - Calibration age: -0.00 days | Samples (model): 2 | Samples (total): 2
