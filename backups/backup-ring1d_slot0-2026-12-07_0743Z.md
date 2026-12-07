@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-06_0707Z
+ snapshot_utc : 2026-12-07_0743Z
  ring_days    : 1
  slot         : 0/2
  period_hours : 12
@@ -546,7 +546,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-05T20:19:05+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-06T20:20:46+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -716,13 +716,13 @@ TARGET.............. gnlz.cl
 PROFILE............. FULL-SPECTRUM
 STATUS.............. ONLINE
 HTTP................ 200 OK
-LATENCY............. 205 ms
-TTFB................ 204 ms
+LATENCY............. 150 ms
+TTFB................ 149 ms
 UPTIME_24H.......... 100.000%
 UPTIME_7D........... 99.987%
 UPTIME_30D.......... 99.982%
 TLS_POSTURE......... ACCEPTABLE
-TLS_EXPIRY.......... 84d
+TLS_EXPIRY.......... 83d
 EDGE_SIGNAL......... PRESENT
 ORIGIN_EXPOSURE..... EDGE MASKED
 DNS_FOOTPRINT....... CLEAN
@@ -735,9 +735,9 @@ REFPOL.............. MISS
 PERMPOL............. MISS
 ROBOTS.............. PRESENT
 SECURITYTXT......... ABSENT
-TOR_BROWSER_COMPAT.. FAIL
+TOR_BROWSER_COMPAT.. PASS
 TOR_FETCH_MODE...... SOCKS5
-TOR_EXIT_RESULT..... TIMEOUT_OR_DENY
+TOR_EXIT_RESULT..... SUCCESS
 ONION_STATUS........ NOT_PRESENT
 ONION_LOCATION...... ABSENT
 SERVER_HINT......... Application-fronted
@@ -751,7 +751,7 @@ BOT_RATIO........... 11.8%
 CACHE_SIGNAL........ ACTIVE
 CONTENT_LENGTH...... 10 KB
 ANOMALY_SIGNAL...... NONE
-LAST_PROBE_UTC...... 2026-12-05T11:42:09Z
+LAST_PROBE_UTC...... 2026-12-06T11:38:53Z
 DATA_STATE.......... LIVE
 PROBE_CONFIDENCE.... HIGH
 ```
@@ -792,18 +792,18 @@ Presence Vector Telemetry — Remote Node
 region         : Santiago, Chile
 zone           : Santiago Centro
 location       : urban_sector
-latitude       : -33.443767
-longitude      : -70.650546
-altitude       : 58 m
-gps_accuracy   : ±8.1 m
-heading        : 297°
-speed          : 0.6 km/h
-status         : stationary
+latitude       : -33.443857
+longitude      : -70.651031
+altitude       : 28 m
+gps_accuracy   : ±5.6 m
+heading        : 111°
+speed          : 0.2 km/h
+status         : resting
 phase          : overnight
-local_time     : 01:51
+local_time     : 02:12
 timezone       : America/Santiago
 signal         : stable
-updated_utc    : 2026-12-06 04:51:25 UTC
+updated_utc    : 2026-12-07 05:12:07 UTC
 ```
 <!-- telemetry-presence:end -->
 
@@ -922,7 +922,7 @@ A reminder that we are star-stuff — and that the universe can be understood, m
 VOYAGER TELEMETRY — CLI FEED (NASA/JPL)
 ------------------------------------------------------------
 DSN endpoint (source)    : https://eyes.jpl.nasa.gov/dsn/data/dsn.xml
-DSN snapshot (UTC)       : 2026-12-05 20:39:27Z
+DSN snapshot (UTC)       : 2026-12-06 20:40:52Z
 ------------------------------------------------------------
 Target                   : VOYAGER 1
 SITREP                   : AMBER
@@ -933,15 +933,15 @@ Downlink                 : INACTIVE
 Uplink                   : INACTIVE
 Signal (power/freq)      : N/A
 ------------------------------------------------------------
-Earth distance           : 25.93e9 km | 173.364 AU
-Heliocentric distance    : 172.559 AU
-Relative speed           : 36.188 km/s
+Earth distance           : 25.94e9 km | 173.375 AU
+Heliocentric distance    : 172.569 AU
+Relative speed           : 35.992 km/s
 ------------------------------------------------------------
-One-way light time       : 24:01:50
-Round-trip latency       : 48:03:39
+One-way light time       : 24:01:55
+Round-trip latency       : 48:03:50
 ------------------------------------------------------------
-Δ distance (since last)  : +834,412 km
-Mission age              : 49 years, 103 days
+Δ distance (since last)  : +829,848 km
+Mission age              : 49 years, 104 days
 ------------------------------------------------------------
 Target                   : VOYAGER 2
 SITREP                   : AMBER
@@ -952,19 +952,19 @@ Downlink                 : INACTIVE
 Uplink                   : INACTIVE
 Signal (power/freq)      : N/A
 ------------------------------------------------------------
-Earth distance           : 21.73e9 km | 145.272 AU
-Heliocentric distance    : 144.658 AU
-Relative speed           : 39.350 km/s
+Earth distance           : 21.73e9 km | 145.289 AU
+Heliocentric distance    : 144.667 AU
+Relative speed           : 39.249 km/s
 ------------------------------------------------------------
-One-way light time       : 20:08:12
-Round-trip latency       : 40:16:23
+One-way light time       : 20:08:20
+Round-trip latency       : 40:16:40
 ------------------------------------------------------------
-Δ distance (since last)  : +1.336e6 km
-Mission age              : 49 years, 119 days
+Δ distance (since last)  : +1.346e6 km
+Mission age              : 49 years, 120 days
 ------------------------------------------------------------
 Interstellar data (ref)  : >65,000,000,000 bits returned (historical NASA milestone)
 ------------------------------------------------------------
-Report generated (UTC)   : 2026-12-05 20:39:31Z
+Report generated (UTC)   : 2026-12-06 20:40:54Z
 ```
 
 <!-- VOYAGER:END -->
@@ -1519,7 +1519,7 @@ Played at (UTC)           : 2026-12-05 22:57:15Z
 Played at (local)         : 2026-12-05 19:57:15 -03
 Local hour                : 19:00
 Daypart                   : EVENING
-Time since play           : 04:21:41
+Time since play           : 28:38:56
 Gap from previous play    : 00:50:13
 ------------------------------------------------------------
 Previous song             : Silverchair — Israel's Son
@@ -1601,101 +1601,101 @@ Context observed (UTC)    : 2026-12-05 21:56:24Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 58
-Unique tracks             : 51
+Observed events           : 55
+Unique tracks             : 50
 Unique artists            : 21
-Replay ratio              : ██░░░░░░░░░░░░░░░░  12.1%
-Artist diversity          : ███████░░░░░░░░░░░  36.2%
-Dominant artist           : Soundgarden
-Dominant artist share     : ███░░░░░░░░░░░░░░░  15.5%
-Artist switch ratio       : ███████████░░░░░░░  61.4%
+Replay ratio              : ██░░░░░░░░░░░░░░░░  9.1%
+Artist diversity          : ███████░░░░░░░░░░░  38.2%
+Dominant artist           : Morphine
+Dominant artist share     : ███░░░░░░░░░░░░░░░  16.4%
+Artist switch ratio       : ███████████░░░░░░░  59.3%
 Longest artist streak     : Morphine × 9
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : ██░░░░░░░░░░░░░░░░   10.3%
-Morning    06–12           : ██░░░░░░░░░░░░░░░░   13.8%
-Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    1.7%
-Evening    18–24           : █████████████░░░░░   74.1%
+Night      00–06           : █░░░░░░░░░░░░░░░░░    5.5%
+Morning    06–12           : ███░░░░░░░░░░░░░░░   14.5%
+Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    1.8%
+Evening    18–24           : ██████████████░░░░   78.2%
 Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-11-29 07:25:02Z
+History first play (7d)   : 2026-11-30 22:44:41Z
 History last play (7d)    : 2026-12-05 22:57:15Z
-Observed time span        : 159:32:13
-Mean inter-play gap       : 02:47:56
-Median inter-play gap     : 00:05:08
+Observed time span        : 120:12:34
+Mean inter-play gap       : 02:13:34
+Median inter-play gap     : 00:05:04
 Longest inactivity gap    : 54:38:38
-Listening intensity       : 0.36 tracks/hour
+Listening intensity       : 0.46 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 18:00
+Peak hour (24h)           : N/A
 Peak hour (7d)            : 18:00
-Heatmap (24h)             :          ▆    ▁   █▂    
-Heatmap (7d)              : ▁ ▁▁▁    ▆    ▁   █▄▆▇▄▄
+Heatmap (24h)             : N/A
+Heatmap (7d)              :   ▁▁     ▆    ▁   █▄▆▇▄▄
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : ▆▄▂  █ 
+Activity (Mon→Sun)        : ▅▄▂  █ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▆ 
+Activity trend (30d)      :  ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▆  
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
-Mon                       : ▃                  ▃▅ ██
+Mon                       :                    ▃▅ ██
 Tue                       :    ▃                █▆  
 Wed                       :                      █  
 Thu                       :   █                     
 Fri                       :                         
 Sat                       :          ▆    ▁   █▂    
-Sun                       :     █                   
+Sun                       :                         
 Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 23
-Dominant artist           : Morphine
-Listening pattern         : Regular cadence
-Daily activity status     : MEDIUM
+Tracks played (last 24h)  : 0
+Dominant artist           : N/A
+Listening pattern         : No activity
+Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-29 03:18:55Z → 2026-12-06 03:18:55Z
-Tracks played (7d)        : 58
-Dominant artist           : Soundgarden
+Week window (UTC)         : 2026-11-30 03:36:11Z → 2026-12-07 03:36:11Z
+Tracks played (7d)        : 55
+Dominant artist           : Morphine
 Cadence classification    : HIGH
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 4
-Sessions (7d)             : 12
-Avg inter-play gap        : 02:47:56
+Sessions (24h)            : N/A
+Sessions (7d)             : 10
+Avg inter-play gap        : 02:13:34
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : grunge(13) | post-grunge(9) | hard rock(5) | alternative metal(4) | groove metal(4) | noise rock(4)
-Top genres (7d)           : grunge(23) | alternative metal(18) | post-grunge(16) | hard rock(15) | jazz(14) | nu metal(11)
+Top genres (24h)          : N/A
+Top genres (7d)           : grunge(22) | alternative metal(18) | post-grunge(15) | hard rock(14) | jazz(12) | nu metal(11)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Silverchair — Israel's Son → Soundgarden — Pretty Noose
-Playback timestamp Δ      : 2026-12-05 21:52:30Z → 2026-12-05 22:57:15Z
-State transition          : PLAYING → IDLE
-Telemetry interval        : 05:22:32
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
+State transition          : NO CHANGE
+Telemetry interval        : 05:38:51
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 936
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-05 19:57:15 -03
-Events (24h)              : 23
-Events (7d)               : 58
+Events (24h)              : 0
+Events (7d)               : 55
 Events (30d)              : 236
 Playlist contexts retained: 196
 Storage mode              : PERSISTENT LOCAL JOURNAL
@@ -1725,7 +1725,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-06 03:18:55Z
+Report generated (UTC)    : 2026-12-07 03:36:11Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -2083,9 +2083,9 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 05 December 2026
+From: 04 December 2023 - To: 06 December 2026
 
-Total Time       : 1,078 hrs 18 mins
+Total Time       : 1,078 hrs 24 mins
 Mostly coding in : Other
 Daily average    : 58 mins
 Best day         : 2026-11-26 — 21 hrs 27 mins
@@ -2094,7 +2094,7 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,085 hrs 14 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Other          1,097 hrs 4 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
 Bash           177 hrs 35 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.47 %
 Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.19 %
 HTML           141 hrs 2 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.08 %
@@ -2106,7 +2106,7 @@ C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○�
 YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.54 %
 INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.37 %
 JavaScript     35 hrs 50 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.32 %
-Common Lisp    24 hrs 9 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.24 %
+Common Lisp    24 hrs 15 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.25 %
 CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.05 %
 TeX            13 hrs 34 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.26 %
 Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
@@ -2122,17 +2122,17 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 
 OPERATING SYSTEMS
 -----------------
-Mac            1,445 hrs 5 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          715 hrs 2 mins ●●●●●●●●●●●●●●●●●○○○○○○○○○  66.31 %
+Mac            1,456 hrs 55 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Linux          715 hrs 8 mins ●●●●●●●●●●●●●●●●●○○○○○○○○○  66.31 %
 
 EDITORS - APPS
 --------------
-Firefox        739 hrs 37 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  68.59 %
+Firefox        746 hrs 24 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  69.21 %
 VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  61.17 %
 Vim            338 hrs 28 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.39 %
-Spotify        78 hrs 7 mins  ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.24 %
+Spotify        82 hrs 2 mins  ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.61 %
 Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.08 %
-‎WhatsApp      51 hrs 8 mins  ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.74 %
+‎WhatsApp      51 hrs 17 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.76 %
 Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.17 %
 Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.65 %
 Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.26 %
@@ -2140,14 +2140,14 @@ Dia            22 hrs 27 mins ◔○○○○○○○○○○○○○○○�
 FileZilla      21 hrs 36 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.00 %
 TeXstudio      14 hrs 55 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.38 %
 Chrome         14 hrs 1 min   ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.30 %
-Notes          12 hrs 30 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.16 %
+Notes          12 hrs 59 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.20 %
 Codex Vscode   12 hrs 26 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.15 %
-TextMate       11 hrs 35 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.07 %
+TextMate       12 hrs 10 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.13 %
 Preview        6 hrs 26 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.60 %
 Antigravity    6 hrs 16 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.58 %
 Zoom           5 hrs 30 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
 Skim           4 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.37 %
-TorBrowser     3 hrs 23 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.31 %
+TorBrowser     3 hrs 23 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.32 %
 Cyberduck      1 hr 19 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.12 %
 TeXShop        51 mins        ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.08 %
 Textmate       44 mins        ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.07 %
@@ -2155,16 +2155,16 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 
 CATEGORIES
 ----------
-Coding         1,314 hrs 29 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       740 hrs 41 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  68.69 %
-Meeting        62 hrs 3 mins  ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.75 %
+Coding         1,319 hrs      ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Browsing       747 hrs 28 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  69.31 %
+Meeting        62 hrs 12 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.77 %
 AI Coding      29 hrs 3 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.70 %
-Writing Docs   17 hrs 15 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.60 %
+Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.64 %
 Building       0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 06/12/2026 05:29:39 UTC
+Last updated     : 07/12/2026 05:52:44 UTC
 
 ```
 <!--END_SECTION:wakastats-->
