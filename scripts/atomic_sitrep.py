@@ -25,7 +25,7 @@ LOCAL_TZ = ZoneInfo("America/Santiago")
 
 MEASUREMENTS = Path(os.getenv("WATCHOPS_MEASUREMENTS", "watchops/measurements.csv"))
 
-WATCH_NAME = os.getenv("WATCHOPS_WATCH", "Festina").strip()
+WATCH_NAME = os.getenv("WATCHOPS_WATCH", "TISSOT").strip()
 TOL_S = float(os.getenv("WATCHOPS_TOL_S", "5"))               # GREEN <= ±TOL_S
 STALE_DAYS = float(os.getenv("WATCHOPS_STALE_DAYS", "7"))     # older than this -> AMBER
 NTP_TIMEOUT = float(os.getenv("WATCHOPS_NTP_TIMEOUT", "2.5"))
