@@ -777,12 +777,15 @@ PROBE_CONFIDENCE.... HIGH
 <details open>
 <summary><strong>🛰️ TELEMETRY PRESENCE</strong> — updated automatically at regular intervals • city-local profile active.*</summary>
 
+  telemetry-presence:start 
+  telemetry-presence:end 
+
   
 -->
 
 
 <!--
-<-telemetry-presence:start -->```text
+```text
 Presence Vector Telemetry — Remote Node
 ────────────────────────────────────────────
 region         : Santiago, Chile
@@ -802,7 +805,7 @@ signal         : strong
 updated_utc    : 2026-12-07 17:53:01 UTC
 ```
 
-<- telemetry-presence:end -->
+
 
 
 -->
