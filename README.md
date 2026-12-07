@@ -779,9 +779,12 @@ PROBE_CONFIDENCE.... HIGH
 
   
 -->
-<-- telemetry-presence:start -->
+
 
 <!--
+<-- telemetry-presence:start -->
+<-- telemetry-presence:end -->
+
 ```text
 Presence Vector Telemetry — Remote Node
 ────────────────────────────────────────────
@@ -804,7 +807,7 @@ updated_utc    : 2026-12-07 17:53:01 UTC
 
 -->
 
-<-- telemetry-presence:end -->
+
 <!-- 
 </details>
 
