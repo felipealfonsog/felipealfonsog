@@ -1,8 +1,170 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-07 23:05:13Z",
+  "updated_utc": "2026-12-08 05:10:43Z",
   "events": [
+    {
+      "track": "Morphine — Have a Lucky Day",
+      "artist": "Morphine",
+      "title": "Have a Lucky Day",
+      "album": "Good",
+      "uri": "spotify:track:0cED5VYLtLZ0NVzmAfSmFl",
+      "url": "https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-08 00:15:10Z",
+      "played_at_local": "2026-12-07 21:15:10 -03",
+      "local_hour": 21,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
+    {
+      "track": "Morphine — The Only One",
+      "artist": "Morphine",
+      "title": "The Only One",
+      "album": "Good",
+      "uri": "spotify:track:1kGTAY0wE25Emfq6hjRXwt",
+      "url": "https://open.spotify.com/track/1kGTAY0wE25Emfq6hjRXwt",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-08 00:10:29Z",
+      "played_at_local": "2026-12-07 21:10:29 -03",
+      "local_hour": 21,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
+    {
+      "track": "Morphine — You Speak My Language",
+      "artist": "Morphine",
+      "title": "You Speak My Language",
+      "album": "Good",
+      "uri": "spotify:track:3BDhuwBk8aFlXMfaqjFuyM",
+      "url": "https://open.spotify.com/track/3BDhuwBk8aFlXMfaqjFuyM",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-08 00:07:11Z",
+      "played_at_local": "2026-12-07 21:07:11 -03",
+      "local_hour": 21,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
+    {
+      "track": "Morphine — Have a Lucky Day",
+      "artist": "Morphine",
+      "title": "Have a Lucky Day",
+      "album": "Good",
+      "uri": "spotify:track:0cED5VYLtLZ0NVzmAfSmFl",
+      "url": "https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-08 00:03:45Z",
+      "played_at_local": "2026-12-07 21:03:45 -03",
+      "local_hour": 21,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
+    {
+      "track": "Morphine — Have a Lucky Day",
+      "artist": "Morphine",
+      "title": "Have a Lucky Day",
+      "album": "Good",
+      "uri": "spotify:track:0cED5VYLtLZ0NVzmAfSmFl",
+      "url": "https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 23:55:57Z",
+      "played_at_local": "2026-12-07 20:55:57 -03",
+      "local_hour": 20,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
+    {
+      "track": "Morphine — Have a Lucky Day",
+      "artist": "Morphine",
+      "title": "Have a Lucky Day",
+      "album": "Good",
+      "uri": "spotify:track:0cED5VYLtLZ0NVzmAfSmFl",
+      "url": "https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 23:36:56Z",
+      "played_at_local": "2026-12-07 20:36:56 -03",
+      "local_hour": 20,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
+    {
+      "track": "Morphine — Have a Lucky Day",
+      "artist": "Morphine",
+      "title": "Have a Lucky Day",
+      "album": "Good",
+      "uri": "spotify:track:0cED5VYLtLZ0NVzmAfSmFl",
+      "url": "https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 23:31:33Z",
+      "played_at_local": "2026-12-07 20:31:33 -03",
+      "local_hour": 20,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
+    {
+      "track": "Morphine — Have a Lucky Day",
+      "artist": "Morphine",
+      "title": "Have a Lucky Day",
+      "album": "Good",
+      "uri": "spotify:track:0cED5VYLtLZ0NVzmAfSmFl",
+      "url": "https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 23:14:17Z",
+      "played_at_local": "2026-12-07 20:14:17 -03",
+      "local_hour": 20,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
+    {
+      "track": "Morphine — Have a Lucky Day",
+      "artist": "Morphine",
+      "title": "Have a Lucky Day",
+      "album": "Good",
+      "uri": "spotify:track:0cED5VYLtLZ0NVzmAfSmFl",
+      "url": "https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 23:09:54Z",
+      "played_at_local": "2026-12-07 20:09:54 -03",
+      "local_hour": 20,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
     {
       "track": "Morphine — Buena - 2022 Remaster",
       "artist": "Morphine",
@@ -322,6 +484,24 @@
       "played_at_utc": "2026-12-07 21:37:29Z",
       "played_at_local": "2026-12-07 18:37:29 -03",
       "local_hour": 18,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
+    {
+      "track": "Morphine — Pretty Face",
+      "artist": "Morphine",
+      "title": "Pretty Face",
+      "album": "Cocoon",
+      "uri": "spotify:track:2pajMqsbRkwdUppNmjxdC7",
+      "url": "https://open.spotify.com/track/2pajMqsbRkwdUppNmjxdC7",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-07 18:07:53Z",
+      "played_at_local": "2026-12-07 15:07:53 -03",
+      "local_hour": 15,
       "weekday": 0,
       "context_type": "album",
       "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
@@ -18092,6 +18272,16 @@
     }
   ],
   "playback_context": [
+    {
+      "captured_utc": "2026-12-08 05:10:43Z",
+      "is_playing": false,
+      "track": null,
+      "playback_state": "OFFLINE (no active session)",
+      "device_type": null,
+      "device_name": null,
+      "volume_percent": null,
+      "volume_telemetry": "NO ACTIVE SESSION"
+    },
     {
       "captured_utc": "2026-12-07 23:05:13Z",
       "is_playing": true,
