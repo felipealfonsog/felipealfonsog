@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-06_2017Z
+ snapshot_utc : 2026-12-08_2326Z
  ring_days    : 1
  slot         : 1/2
  period_hours : 12
@@ -35,7 +35,9 @@ If you harbor aspirations in business, entrepreneurship, consultancy, research, 
 I'm [**Felipe**](https://github.com/felipealfonsog/felipealfonsog/wiki/Felipe-Alfonso-Gonz%C3%A1lez-L.), a [**Computer Science**](https://en.wikipedia.org/wiki/Computer_science) [**Engineer**](https://en.wikipedia.org/wiki/Engineer) ([**Ingº**](https://es.wikipedia.org/wiki/Ingeniero) en [**Informática**](https://es.wikipedia.org/wiki/Ingenier%C3%ADa_inform%C3%A1tica)) from [**Santiago**](https://en.wikipedia.org/wiki/Santiago), [**Chile**](https://en.wikipedia.org/wiki/Chile), working across [**OSS Engineering**](https://en.wikipedia.org/wiki/Open-source_software_development), [**Systems Architecture**](https://en.wikipedia.org/wiki/Systems_architecture), [**Software Engineering**](https://en.wikipedia.org/wiki/Software_engineering), [**Cybersecurity**](https://en.wikipedia.org/wiki/Cybersecurity), [**Cyber Intelligence**](https://en.wikipedia.org/wiki/Cyber_threat_intelligence), [**OSINT**](https://en.wikipedia.org/wiki/Open-source_intelligence), [**Cyber Counter-Terrorism**](https://en.wikipedia.org/wiki/Cyberterrorism), and [**R&D**](https://en.wikipedia.org/wiki/Research_and_development). I design and maintain secure, resilient, high-impact systems—driven by continuous learning, independent research, professional certifications, and long-term exploration across systems, cybersecurity, and emerging technologies. I also contribute as a maintainer in the [GitHub community](https://github.com/community), constantly exploring new ideas and advancing my knowledge across disciplines.
 -->
 
-I'm [**Felipe**](https://github.com/felipealfonsog/felipealfonsog/wiki/Felipe-Alfonso-Gonz%C3%A1lez-L.)<!-- .·. -->, a [**Computer Science**](https://en.wikipedia.org/wiki/Computer_science) [**Engineer**](https://en.wikipedia.org/wiki/Engineer) ([**Ingº**](https://es.wikipedia.org/wiki/Ingeniero) en [**Informática**](https://es.wikipedia.org/wiki/Ingenier%C3%ADa_inform%C3%A1tica)) from [**Santiago**](https://en.wikipedia.org/wiki/Santiago), [**Chile**](https://en.wikipedia.org/wiki/Chile), with extensive experience in [**Systems Architecture**](https://en.wikipedia.org/wiki/Systems_architecture), [**Distributed Systems**](https://en.wikipedia.org/wiki/Distributed_computing), [**Site Reliability Engineering (SRE)**](https://en.wikipedia.org/wiki/Site_reliability_engineering), [**Complex Systems Engineering**](https://en.wikipedia.org/wiki/Systems_engineering), [**Software Engineering**](https://en.wikipedia.org/wiki/Software_engineering), [**Cybersecurity**](https://en.wikipedia.org/wiki/Cybersecurity), [**Strategic Cyber Intelligence**](https://en.wikipedia.org/wiki/Cyber_threat_intelligence), [**OSINT**](https://en.wikipedia.org/wiki/Open-source_intelligence), [**Cyber Counterterrorism**](https://en.wikipedia.org/wiki/Cyberterrorism), [**Open Source Software (OSS) Engineering**](https://en.wikipedia.org/wiki/Open-source_software_development), and [**Research & Development (R&D)**](https://en.wikipedia.org/wiki/Research_and_development). My work focuses on designing secure, resilient, scalable, and high-performance systems by combining systems architecture, distributed systems engineering, site reliability engineering, complex systems engineering, and strategic cybersecurity. I continuously expand my expertise through independent research, postgraduate education, professional certifications, and long-term exploration across computer science, cyber intelligence, and emerging technologies. I actively contribute to the [**GitHub Community**](https://github.com/community) by maintaining open-source projects and promoting open collaboration, software quality, and continuous technical improvement.
+
+
+I'm [**Felipe**](https://github.com/felipealfonsog/felipealfonsog/wiki/Felipe-Alfonso-Gonz%C3%A1lez-L.)<!-- .·. -->, a [**Computer Science**](https://en.wikipedia.org/wiki/Computer_science) [**Engineer**](https://en.wikipedia.org/wiki/Engineer) ([**Ingº**](https://es.wikipedia.org/wiki/Ingeniero) en [**Informática**](https://es.wikipedia.org/wiki/Ingenier%C3%ADa_inform%C3%A1tica)) from [**Santiago**](https://en.wikipedia.org/wiki/Santiago), [**Chile**](https://en.wikipedia.org/wiki/Chile), with extensive experience in [**Systems Architecture**](https://en.wikipedia.org/wiki/Systems_architecture), [**Distributed Systems**](https://en.wikipedia.org/wiki/Distributed_computing), [**Site Reliability Engineering (SRE)**](https://en.wikipedia.org/wiki/Site_reliability_engineering), [**Complex Systems Engineering**](https://en.wikipedia.org/wiki/Systems_engineering), [**Software Engineering**](https://en.wikipedia.org/wiki/Software_engineering), [**Intent-Driven Computing**](https://intentdrivencomputing.org/), [**Vibe Coding**](https://en.wikipedia.org/wiki/Vibe_coding), [**Cybersecurity**](https://en.wikipedia.org/wiki/Cybersecurity), [**Strategic Cyber Intelligence**](https://en.wikipedia.org/wiki/Cyber_threat_intelligence), [**OSINT**](https://en.wikipedia.org/wiki/Open-source_intelligence), [**Cyber Counterterrorism**](https://en.wikipedia.org/wiki/Cyberterrorism), [**Open Source Software (OSS) Engineering**](https://en.wikipedia.org/wiki/Open-source_software_development), and [**Research & Development (R&D)**](https://en.wikipedia.org/wiki/Research_and_development). My work focuses on designing secure, resilient, scalable, and high-performance systems by combining systems architecture, distributed systems engineering, site reliability engineering, complex systems engineering, and strategic cybersecurity. I continuously expand my expertise through independent research, postgraduate education, professional certifications, and long-term exploration across computer science, cyber intelligence, and emerging technologies. I actively contribute to the [**GitHub Community**](https://github.com/community) by maintaining open-source projects and promoting open collaboration, software quality, and continuous technical improvement.
 
 <!--
 UNIX-born engineering ethos.  
@@ -546,7 +548,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-06T07:14:46+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-08T18:05:21+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -716,13 +718,13 @@ TARGET.............. gnlz.cl
 PROFILE............. FULL-SPECTRUM
 STATUS.............. ONLINE
 HTTP................ 200 OK
-LATENCY............. 150 ms
-TTFB................ 149 ms
+LATENCY............. 219 ms
+TTFB................ 218 ms
 UPTIME_24H.......... 100.000%
 UPTIME_7D........... 99.987%
 UPTIME_30D.......... 99.982%
 TLS_POSTURE......... ACCEPTABLE
-TLS_EXPIRY.......... 83d
+TLS_EXPIRY.......... 81d
 EDGE_SIGNAL......... PRESENT
 ORIGIN_EXPOSURE..... EDGE MASKED
 DNS_FOOTPRINT....... CLEAN
@@ -751,7 +753,7 @@ BOT_RATIO........... 11.8%
 CACHE_SIGNAL........ ACTIVE
 CONTENT_LENGTH...... 10 KB
 ANOMALY_SIGNAL...... NONE
-LAST_PROBE_UTC...... 2026-12-06T11:38:53Z
+LAST_PROBE_UTC...... 2026-12-08T14:07:09Z
 DATA_STATE.......... LIVE
 PROBE_CONFIDENCE.... HIGH
 ```
@@ -779,43 +781,60 @@ PROBE_CONFIDENCE.... HIGH
                                                                                                           
 -->
 
-
+<!-- 
 
 <details open>
 <summary><strong>🛰️ TELEMETRY PRESENCE</strong> — updated automatically at regular intervals • city-local profile active.*</summary>
 
+  telemetry-presence:start 
+  telemetry-presence:end 
+
   
-<!-- telemetry-presence:start -->
+-->
+
+
+<!--
 ```text
 Presence Vector Telemetry — Remote Node
 ────────────────────────────────────────────
 region         : Santiago, Chile
 zone           : Santiago Centro
 location       : transit_corridor
-latitude       : -33.446081
-longitude      : -70.661246
-altitude       : 98 m
-gps_accuracy   : ±6.2 m
-heading        : 13°
-speed          : 0.4 km/h
-status         : stationary
-phase          : morning
-local_time     : 11:52
+latitude       : -33.445982
+longitude      : -70.661900
+altitude       : 86 m
+gps_accuracy   : ±8.2 m
+heading        : 133°
+speed          : 10.5 km/h
+status         : walking
+phase          : workday
+local_time     : 14:53
 timezone       : America/Santiago
-signal         : nominal
-updated_utc    : 2026-12-06 14:52:46 UTC
+signal         : strong
+updated_utc    : 2026-12-07 17:53:01 UTC
 ```
-<!-- telemetry-presence:end -->
 
+
+
+
+-->
+
+
+<!-- 
 </details>
 
+-->
+
+<!-- 
 > [!NOTE]
 > <sub>*GNLZ.CL Site Operations Intelligence — operational-style telemetry layer generated from live web probes, defensive surface inspection, TLS and header analysis, traffic aggregates, and Tor Browser compatibility checks.</sub><br>
 > <sub>Telemetry fields, probe states, fingerprint hints, and cached continuity markers are updated automatically every 3 hours through GitHub Actions, retaining the last valid snapshot if a live probe fails.</sub>
 
 [![telemetry-presence](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/telemetry-presence.yml/badge.svg)](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/telemetry-presence.yml)
 
+
 #
+-->
 
 <details open>
 <summary><strong>🛰️ TIME DISCIPLINE / SITREP</strong> — updated automatically at regular intervals • Chile: America/Santiago UTC−3/UTC−4.*</summary>
@@ -860,7 +879,7 @@ LOCAL:       2026-01-25 21:32:03 -0300 (America/Santiago)
 RUNNER vs NIST (ref-midpoint): +0.003177 s
 NETWORK RTT:                0.076460 s
 
-- Watch: Festina
+- Watch: TISSOT
 - Drift (estimated): +14.5637 s/day
 - Offset vs UTC(NIST) (estimated now): +2.60 s
 - Calibration age: -0.00 days | Samples (model): 2 | Samples (total): 2
@@ -922,7 +941,7 @@ A reminder that we are star-stuff — and that the universe can be understood, m
 VOYAGER TELEMETRY — CLI FEED (NASA/JPL)
 ------------------------------------------------------------
 DSN endpoint (source)    : https://eyes.jpl.nasa.gov/dsn/data/dsn.xml
-DSN snapshot (UTC)       : 2026-12-06 07:45:36Z
+DSN snapshot (UTC)       : 2026-12-08 18:42:52Z
 ------------------------------------------------------------
 Target                   : VOYAGER 1
 SITREP                   : AMBER
@@ -933,15 +952,15 @@ Downlink                 : INACTIVE
 Uplink                   : INACTIVE
 Signal (power/freq)      : N/A
 ------------------------------------------------------------
-Earth distance           : 25.94e9 km | 173.369 AU
-Heliocentric distance    : 172.564 AU
-Relative speed           : 36.097 km/s
+Earth distance           : 25.94e9 km | 173.394 AU
+Heliocentric distance    : 172.588 AU
+Relative speed           : 35.610 km/s
 ------------------------------------------------------------
-One-way light time       : 24:01:52
-Round-trip latency       : 48:03:44
+One-way light time       : 24:02:04
+Round-trip latency       : 48:04:09
 ------------------------------------------------------------
-Δ distance (since last)  : +721,736 km
-Mission age              : 49 years, 104 days
+Δ distance (since last)  : +1.010e6 km
+Mission age              : 49 years, 106 days
 ------------------------------------------------------------
 Target                   : VOYAGER 2
 SITREP                   : AMBER
@@ -952,19 +971,19 @@ Downlink                 : INACTIVE
 Uplink                   : INACTIVE
 Signal (power/freq)      : N/A
 ------------------------------------------------------------
-Earth distance           : 21.73e9 km | 145.280 AU
-Heliocentric distance    : 144.662 AU
-Relative speed           : 39.304 km/s
+Earth distance           : 21.74e9 km | 145.321 AU
+Heliocentric distance    : 144.683 AU
+Relative speed           : 39.049 km/s
 ------------------------------------------------------------
-One-way light time       : 20:08:15
-Round-trip latency       : 40:16:31
+One-way light time       : 20:08:36
+Round-trip latency       : 40:17:11
 ------------------------------------------------------------
-Δ distance (since last)  : +1.163e6 km
-Mission age              : 49 years, 120 days
+Δ distance (since last)  : +1.677e6 km
+Mission age              : 49 years, 122 days
 ------------------------------------------------------------
 Interstellar data (ref)  : >65,000,000,000 bits returned (historical NASA milestone)
 ------------------------------------------------------------
-Report generated (UTC)   : 2026-12-06 07:45:40Z
+Report generated (UTC)   : 2026-12-08 18:42:58Z
 ```
 
 <!-- VOYAGER:END -->
@@ -1508,75 +1527,75 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : Soundgarden — Pretty Noose
-Artist                    : Soundgarden
-Title                     : Pretty Noose
-Album                     : Down On The Upside
-Spotify URI               : spotify:track:6ZzeXWwDvMzrgCWt9RwBj1
-Spotify URL               : https://open.spotify.com/track/6ZzeXWwDvMzrgCWt9RwBj1
+Track                     : Morphine — Have a Lucky Day
+Artist                    : Morphine
+Title                     : Have a Lucky Day
+Album                     : Good
+Spotify URI               : spotify:track:0cED5VYLtLZ0NVzmAfSmFl
+Spotify URL               : https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl
 ------------------------------------------------------------
-Played at (UTC)           : 2026-12-05 22:57:15Z
-Played at (local)         : 2026-12-05 19:57:15 -03
-Local hour                : 19:00
+Played at (UTC)           : 2026-12-08 00:15:10Z
+Played at (local)         : 2026-12-07 21:15:10 -03
+Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 14:44:14
-Gap from previous play    : 00:50:13
+Time since play           : 18:31:32
+Gap from previous play    : 00:04:41
 ------------------------------------------------------------
-Previous song             : Silverchair — Israel's Son
-Same artist as previous   : NO
+Previous song             : Morphine — The Only One
+Same artist as previous   : YES
 Same track as previous    : NO
-Track plays (retained)    : 6
-Artist plays (retained)   : 66
+Track plays (retained)    : 9
+Artist plays (retained)   : 57
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : Silverchair — Israel's Son | 2026-12-05 19:07:02 -03
-Previous track #2         : Silverchair — Faultline | 2026-12-05 19:01:21 -03
-Previous track #3         : Silverchair — Tomorrow | 2026-12-05 18:57:02 -03
-Previous track #4         : Silverchair — Israel's Son | 2026-12-05 18:52:30 -03
-Previous track #5         : Helmet — Unsung | 2026-12-05 18:46:59 -03
-Previous track #6         : Origin — The Aftermath | 2026-12-05 18:45:25 -03
-Previous track #7         : Helmet — Give It | 2026-12-05 18:43:02 -03
-Previous track #8         : Helmet — Iron Head | 2026-12-05 18:38:45 -03
-Previous track #9         : Helmet — In The Meantime | 2026-12-05 18:35:23 -03
-Previous track #10        : Soundgarden — Power Trip | 2026-12-05 18:29:59 -03
-Previous track #11        : Soundgarden — Gun | 2026-12-05 18:25:50 -03
-Previous track #12        : Soundgarden — Hands All Over | 2026-12-05 18:21:08 -03
-Previous track #13        : Soundgarden — Ugly Truth | 2026-12-05 18:15:07 -03
-Previous track #14        : Morphine — Cocoon | 2026-12-05 14:42:24 -03
-Previous track #15        : Morphine — Pretty Face | 2026-12-05 09:51:35 -03
-Previous track #16        : Morphine — Cocoon | 2026-12-05 09:45:59 -03
-Previous track #17        : Morphine — Cocoon | 2026-12-05 09:42:16 -03
-Previous track #18        : Morphine — Justine | 2026-12-05 09:41:05 -03
-Previous track #19        : Morphine — Spaceman Charm | 2026-12-05 09:36:39 -03
-Previous track #20        : Morphine — Patience | 2026-12-05 09:33:37 -03
-Previous track #21        : Morphine — Wig | 2026-12-05 09:29:51 -03
-Previous track #22        : Morphine — Tomorrow | 2026-12-05 09:26:27 -03
-Previous track #23        : Godsmack — I Am | 2026-12-03 02:47:49 -03
-Previous track #24        : Godsmack — Dead And Broken | 2026-12-02 21:48:16 -03
-Previous track #25        : Godsmack — I Fucking Hate You | 2026-12-02 21:42:42 -03
-Previous track #26        : Godsmack — Re-Align | 2026-12-02 21:38:35 -03
-Previous track #27        : Godsmack — I Stand Alone | 2026-12-02 21:34:14 -03
-Previous track #28        : Godsmack — Make Me Believe | 2026-12-02 21:29:52 -03
-Previous track #29        : Kamasi Washington — Truth | 2026-12-01 21:23:40 -03
-Previous track #30        : Miles Davis Quintet — My Funny Valentine | 2026-12-01 21:11:54 -03
-Previous track #31        : Thelonious Monk — Straight No Chaser | 2026-12-01 21:05:52 -03
-Previous track #32        : Forward Jazz Series — Homeland | 2026-12-01 21:02:54 -03
-Previous track #33        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-01 20:58:30 -03
-Previous track #34        : John Coltrane — Blue World | 2026-12-01 20:53:29 -03
-Previous track #35        : Tomasz Stanko Quartet — Trista | 2026-12-01 20:47:21 -03
-Previous track #36        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-01 20:42:40 -03
-Previous track #37        : Forward Jazz Series — Homeland (Series) | 2026-12-01 20:37:09 -03
-Previous track #38        : Roberto Carlos — Caminhoneiro - Versão Remasterizada | 2026-12-01 03:20:32 -03
-Previous track #39        : Soundgarden — Holy Water - Remastered 2016 | 2026-12-01 03:16:30 -03
-Previous track #40        : Stone Temple Pilots — Trippin' on a Hole in a Paper Heart - 2021 Remaster | 2026-11-30 23:28:30 -03
+Previous track #1         : Morphine — The Only One | 2026-12-07 21:10:29 -03
+Previous track #2         : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
+Previous track #3         : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
+Previous track #4         : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
+Previous track #5         : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
+Previous track #6         : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
+Previous track #7         : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
+Previous track #8         : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
+Previous track #9         : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
+Previous track #10        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
+Previous track #11        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
+Previous track #12        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
+Previous track #13        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
+Previous track #14        : Morphine — Yes | 2026-12-07 19:32:31 -03
+Previous track #15        : Morphine — Whisper | 2026-12-07 19:30:30 -03
+Previous track #16        : Morphine — Radar | 2026-12-07 19:27:01 -03
+Previous track #17        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
+Previous track #18        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
+Previous track #19        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
+Previous track #20        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
+Previous track #21        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
+Previous track #22        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
+Previous track #23        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
+Previous track #24        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
+Previous track #25        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
+Previous track #26        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
+Previous track #27        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
+Previous track #28        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
+Previous track #29        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
+Previous track #30        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
+Previous track #31        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03
+Previous track #32        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03
+Previous track #33        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03
+Previous track #34        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:29:53 -03
+Previous track #35        : Soundgarden — Pretty Noose | 2026-12-05 19:57:15 -03
+Previous track #36        : Silverchair — Israel's Son | 2026-12-05 19:07:02 -03
+Previous track #37        : Silverchair — Pure Massacre | 2026-12-05 19:03:13 -03
+Previous track #38        : Silverchair — Faultline | 2026-12-05 19:01:21 -03
+Previous track #39        : Silverchair — Tomorrow | 2026-12-05 18:57:02 -03
+Previous track #40        : Silverchair — Israel's Son | 2026-12-05 18:52:30 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
 Last playlist             : Homeland (TV Series) Jazz Collection
-Context observed (local)  : 2026-12-01 21:23:40 -03
-Track observed in context : Kamasi Washington — Truth
+Context observed (local)  : 2026-12-07 14:56:50 -03
+Track observed in context : Forward Jazz Series — Homeland
 Spotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi
 Spotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi
 ------------------------------------------------------------
@@ -1594,92 +1613,92 @@ LAST KNOWN PLAYBACK CONTEXT
 ------------------------------------------------------------
 Last known device type    : Computer
 Last known device name    : Felipe’s MacBook Air Silicon
-Last known volume         : 90%
+Last known volume         : 100%
 Volume telemetry          : OK
-Volume bar                : ▁▁▂▃▃▄▅▅▆▇▇
-Context observed (UTC)    : 2026-12-05 21:56:24Z
+Volume bar                : ▁▁▂▃▃▄▅▅▆▇▇█
+Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 57
-Unique tracks             : 50
-Unique artists            : 21
-Replay ratio              : ██░░░░░░░░░░░░░░░░  12.3%
-Artist diversity          : ███████░░░░░░░░░░░  36.8%
+Observed events           : 74
+Unique tracks             : 51
+Unique artists            : 14
+Replay ratio              : ██████░░░░░░░░░░░░  31.1%
+Artist diversity          : ███░░░░░░░░░░░░░░░  18.9%
 Dominant artist           : Morphine
-Dominant artist share     : ███░░░░░░░░░░░░░░░  15.8%
-Artist switch ratio       : ███████████░░░░░░░  60.7%
-Longest artist streak     : Morphine × 9
+Dominant artist share     : █████████░░░░░░░░░  51.4%
+Artist switch ratio       : █████░░░░░░░░░░░░░  30.1%
+Longest artist streak     : Morphine × 29
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : ██░░░░░░░░░░░░░░░░    8.8%
-Morning    06–12           : ███░░░░░░░░░░░░░░░   14.0%
-Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    1.8%
-Evening    18–24           : ██████████████░░░░   75.4%
+Night      00–06           : ░░░░░░░░░░░░░░░░░░    1.4%
+Morning    06–12           : ██░░░░░░░░░░░░░░░░   10.8%
+Afternoon  12–18           : ██░░░░░░░░░░░░░░░░   12.2%
+Evening    18–24           : ██████████████░░░░   75.7%
 Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-11-30 03:17:11Z
-History last play (7d)    : 2026-12-05 22:57:15Z
-Observed time span        : 139:40:04
-Mean inter-play gap       : 02:29:39
-Median inter-play gap     : 00:05:04
+History first play (7d)   : 2026-12-01 23:37:09Z
+History last play (7d)    : 2026-12-08 00:15:10Z
+Observed time span        : 144:38:01
+Mean inter-play gap       : 01:58:53
+Median inter-play gap     : 00:04:41
 Longest inactivity gap    : 54:38:38
-Listening intensity       : 0.41 tracks/hour
+Listening intensity       : 0.51 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 18:00
-Peak hour (7d)            : 18:00
-Heatmap (24h)             :               ▁   █▂    
-Heatmap (7d)              : ▁ ▁▁     ▆    ▁   █▄▆▇▄▄
+Peak hour (24h)           : 19:00
+Peak hour (7d)            : 19:00
+Heatmap (24h)             :                   ▂█▃▂  
+Heatmap (7d)              :          ▄    ▃▁  ▇█▄▆  
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : ▆▄▂  █ 
+Activity (Mon→Sun)        : █▂▁  ▅ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▂ ▆▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▆ 
+Activity trend (30d)      : ▅▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▅ █ 
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
-Mon                       : ▃                  ▃▅ ██
-Tue                       :    ▃                █▆  
+Mon                       :               ▃▁  ▂█▃▂  
+Tue                       :                     █▆  
 Wed                       :                      █  
 Thu                       :   █                     
 Fri                       :                         
-Sat                       :          ▆    ▁   █▂    
+Sat                       :          ▆    ▁   █▃    
 Sun                       :                         
 Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 15
-Dominant artist           : Soundgarden
-Listening pattern         : Regular cadence
-Daily activity status     : MEDIUM
+Tracks played (last 24h)  : 27
+Dominant artist           : Morphine
+Listening pattern         : Sustained operational tempo
+Daily activity status     : HIGH
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-11-29 13:41:28Z → 2026-12-06 13:41:28Z
-Tracks played (7d)        : 57
+Week window (UTC)         : 2026-12-01 18:46:42Z → 2026-12-08 18:46:42Z
+Tracks played (7d)        : 74
 Dominant artist           : Morphine
 Cadence classification    : HIGH
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 3
-Sessions (7d)             : 11
-Avg inter-play gap        : 02:29:39
+Sessions (24h)            : 1
+Sessions (7d)             : 9
+Avg inter-play gap        : 01:58:53
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : grunge(13) | post-grunge(9) | hard rock(5) | alternative metal(4) | groove metal(4) | noise rock(4)
-Top genres (7d)           : grunge(22) | alternative metal(18) | post-grunge(15) | hard rock(14) | jazz(14) | nu metal(11)
+Top genres (24h)          : N/A
+Top genres (7d)           : jazz(20) | bebop(14) | cool jazz(14) | grunge(14) | hard bop(14) | hard rock(11)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
@@ -1687,17 +1706,17 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 10:22:34
+Telemetry interval        : 13:35:59
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 936
+Events retained           : 972
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-12-05 19:57:15 -03
-Events (24h)              : 15
-Events (7d)               : 57
-Events (30d)              : 236
-Playlist contexts retained: 196
+Newest retained event     : 2026-12-07 21:15:10 -03
+Events (24h)              : 27
+Events (7d)               : 74
+Events (30d)              : 261
+Playlist contexts retained: 202
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
 ------------------------------------------------------------
@@ -1725,7 +1744,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-06 13:41:28Z
+Report generated (UTC)    : 2026-12-08 18:46:42Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -2083,9 +2102,9 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 06 December 2026
+From: 04 December 2023 - To: 08 December 2026
 
-Total Time       : 1,078 hrs 24 mins
+Total Time       : 1,079 hrs 7 mins
 Mostly coding in : Other
 Daily average    : 58 mins
 Best day         : 2026-11-26 — 21 hrs 27 mins
@@ -2094,19 +2113,19 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,097 hrs 4 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Bash           177 hrs 35 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.47 %
-Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.19 %
-HTML           141 hrs 2 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.08 %
-PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.13 %
-Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.50 %
-C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.09 %
+Other          1,111 hrs 33 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Bash           177 hrs 35 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.46 %
+Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.18 %
+HTML           141 hrs 2 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.07 %
+PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.12 %
+Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.49 %
+C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.08 %
 Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.75 %
 C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.71 %
-YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.54 %
+YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.53 %
 INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.37 %
 JavaScript     35 hrs 50 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.32 %
-Common Lisp    24 hrs 15 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.25 %
+Common Lisp    24 hrs 58 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.31 %
 CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.05 %
 TeX            13 hrs 34 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.26 %
 Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
@@ -2122,18 +2141,18 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 
 OPERATING SYSTEMS
 -----------------
-Mac            1,456 hrs 55 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          715 hrs 8 mins ●●●●●●●●●●●●●●●●●○○○○○○○○○  66.31 %
+Mac            1,462 hrs 34 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Linux          724 hrs 40 mins ●●●●●●●●●●●●●●●●●○○○○○○○○○  67.15 %
 
 EDITORS - APPS
 --------------
-Firefox        746 hrs 24 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  69.21 %
-VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  61.17 %
-Vim            338 hrs 28 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.39 %
-Spotify        82 hrs 2 mins  ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.61 %
-Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.08 %
-‎WhatsApp      51 hrs 17 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.76 %
-Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.17 %
+Firefox        757 hrs 8 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.16 %
+VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  61.13 %
+Vim            338 hrs 28 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.37 %
+Spotify        86 hrs 11 mins ●●○○○○○○○○○○○○○○○○○○○○○○○○   7.99 %
+Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.07 %
+‎WhatsApp      51 hrs 33 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.78 %
+Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
 Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.65 %
 Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.26 %
 Dia            22 hrs 27 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.08 %
@@ -2143,7 +2162,7 @@ Chrome         14 hrs 1 min   ○○○○○○○○○○○○○○○○�
 Notes          12 hrs 59 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.20 %
 Codex Vscode   12 hrs 26 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.15 %
 TextMate       12 hrs 10 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.13 %
-Preview        6 hrs 26 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.60 %
+Preview        6 hrs 29 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.60 %
 Antigravity    6 hrs 16 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.58 %
 Zoom           5 hrs 30 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
 Skim           4 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.37 %
@@ -2155,16 +2174,16 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 
 CATEGORIES
 ----------
-Coding         1,319 hrs      ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       747 hrs 28 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  69.31 %
-Meeting        62 hrs 12 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.77 %
-AI Coding      29 hrs 3 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.70 %
+Coding         1,323 hrs 11 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Browsing       758 hrs 12 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.26 %
+Meeting        62 hrs 28 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   5.79 %
+AI Coding      29 hrs 3 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.69 %
 Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.64 %
 Building       0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 06/12/2026 15:05:41 UTC
+Last updated     : 08/12/2026 22:58:19 UTC
 
 ```
 <!--END_SECTION:wakastats-->
@@ -2193,9 +2212,13 @@ Last updated     : 06/12/2026 15:05:41 UTC
 
 [![committers.top badge](https://user-badge.committers.top/chile/felipealfonsog.svg)](https://user-badge.committers.top/chile/felipealfonsog)
 
+<!-- 
+
 [![committers.top badge](https://user-badge.committers.top/chile_public/felipealfonsog.svg)](https://user-badge.committers.top/chile_public/felipealfonsog)
 
 [![committers.top badge](https://user-badge.committers.top/chile_private/felipealfonsog.svg)](https://user-badge.committers.top/chile_private/felipealfonsog)
+
+-->
 
 <sub>*More information about the top committers in Chile [here](https://committers.top/chile).
 <br>
