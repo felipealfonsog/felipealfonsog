@@ -681,7 +681,7 @@ ICONOS INICIALES INLINE SVG1
 
 [![Goodreads Widget](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml/badge.svg)](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml) 
 
-#
+
 
 <!--
 
@@ -694,71 +694,6 @@ ICONOS INICIALES INLINE SVG1
                                                                                                           
 -->
 
-<details open>
-<summary><strong>🛰️ GNLZ.CL SITE OPERATIONS INTELLIGENCE</strong> — updated automatically at regular intervals • full-spectrum profile active • last valid snapshot retained on probe failure.*</summary>
-
-<!-- GNLZ:SITE_INTEL:START -->
-```text
-probe@watchops:~$ telemetry-acquire gnlz.cl
-status: ok
-
-felipe@watchops:~$ gnlz-site-intel --target gnlz.cl --mode full
-
-GNLZ.CL :: SITE OPERATIONS INTELLIGENCE
----------------------------------------
-
-TARGET.............. gnlz.cl
-PROFILE............. FULL-SPECTRUM
-STATUS.............. ONLINE
-HTTP................ 200 OK
-LATENCY............. 307 ms
-TTFB................ 306 ms
-UPTIME_24H.......... 100.000%
-UPTIME_7D........... 99.987%
-UPTIME_30D.......... 99.982%
-TLS_POSTURE......... ACCEPTABLE
-TLS_EXPIRY.......... 79d
-EDGE_SIGNAL......... PRESENT
-ORIGIN_EXPOSURE..... EDGE MASKED
-DNS_FOOTPRINT....... CLEAN
-ASN_HINT............ CLOUDFLARE
-HEADER_HYGIENE...... WEAK
-HSTS................ MISS
-CSP................. MISS
-XFO................. MISS
-REFPOL.............. MISS
-PERMPOL............. MISS
-ROBOTS.............. PRESENT
-SECURITYTXT......... ABSENT
-TOR_BROWSER_COMPAT.. PASS
-TOR_FETCH_MODE...... SOCKS5
-TOR_EXIT_RESULT..... SUCCESS
-ONION_STATUS........ NOT_PRESENT
-ONION_LOCATION...... ABSENT
-SERVER_HINT......... Application-fronted
-OS_HINT............. unix-like
-DETECTION_MODEL..... banner+tcl+tls
-CONFIDENCE.......... LOW
-VIEWS_24H........... 1284
-VIEWS_7D............ 6882
-UNIQUES_24H......... 402
-BOT_RATIO........... 11.8%
-CACHE_SIGNAL........ ACTIVE
-CONTENT_LENGTH...... 10 KB
-ANOMALY_SIGNAL...... NONE
-LAST_PROBE_UTC...... 2026-12-09T16:16:11Z
-DATA_STATE.......... LIVE
-PROBE_CONFIDENCE.... HIGH
-```
-<!-- GNLZ:SITE_INTEL:END -->
-
-</details>
-
-> [!NOTE]
-> <sub>*GNLZ.CL Site Operations Intelligence — operational-style telemetry layer generated from live web probes, defensive surface inspection, TLS and header analysis, traffic aggregates, and Tor Browser compatibility checks.</sub><br>
-> <sub>Telemetry fields, probe states, fingerprint hints, and cached continuity markers are updated automatically every 3 hours through GitHub Actions, retaining the last valid snapshot if a live probe fails.</sub>
-
-[![GNLZ Site Intel](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/site-intel.yml/badge.svg)](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/site-intel.yml)
 
 
 
