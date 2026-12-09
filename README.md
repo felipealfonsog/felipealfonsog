@@ -857,41 +857,7 @@ updated_utc    : 2026-12-07 17:53:01 UTC
 -->
 
 
-> <sub>Atomic time telemetry synced to UTC(NIST). Operational SITREP: publishes reference time + network RTT, models Festina drift (s/day), estimates current offset, detects abrupt clock adjustments (DST/manual), and reports discipline status (GREEN/YELLOW/RED).</sub><br>
-> <sub>I measure time like an engineer: precisely, auditable, reproducible. Atomic time references (UTC/NIST) aren’t a detail to me — they’re a standard.</sub>
 
-
-<!--START_SECTION:atomic_time-->
-```text
-TIME DISCIPLINE / SITREP
-────────────────────────────────────────────────────────
-REFERENCE: UTC(NIST) via NTP (time.nist.gov)
-UTC(NIST):   2026-01-26 00:32:03Z
-LOCAL:       2026-01-25 21:32:03 -0300 (America/Santiago)
-
-RUNNER vs NIST (ref-midpoint): +0.003177 s
-NETWORK RTT:                0.076460 s
-
-- Watch: TISSOT
-- Drift (estimated): +14.5637 s/day
-- Offset vs UTC(NIST) (estimated now): +2.60 s
-- Calibration age: -0.00 days | Samples (model): 2 | Samples (total): 2
-EVENT: NONE
-
-STATUS: GREEN - TIME DISCIPLINE: NOMINAL
-NOTE: Within tolerance.
-────────────────────────────────────────────────────────
-Last update: 2026-01-26T00:32:03Z (UTC)
-```
-<!--END_SECTION:atomic_time-->
-
-</details>
-
-> [!NOTE]
-> <sub>*TimeOps / WatchOps — Atomic time drift analytics synchronized against UTC(NIST) (National Institute of Standards and Technology, USA). Reference: <a href="https://www.nist.gov/">nist.gov</a> - <a href="https://time.gov/">time.gov</a>.</sub><br>
-> <sub>Authoritative time reference (UTC): <a href="https://time.is/">time.is</a>.</sub>
-
-[![Time Discipline SITREP (UTC/NIST)](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/atomic-time.yml/badge.svg)](#)
 
 <!-- 
 <sub>UTC(NIST) via NTP (time.nist.gov). Measurements logged manually in <code>watchops/measurements.csv</code>.</sub>
