@@ -1531,7 +1531,7 @@ Played at (UTC)           : 2026-12-08 00:15:10Z
 Played at (local)         : 2026-12-07 21:15:10 -03
 Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 18:31:32
+Time since play           : 28:37:12
 Gap from previous play    : 00:04:41
 ------------------------------------------------------------
 Previous song             : Morphine — The Only One
@@ -1613,53 +1613,53 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 74
-Unique tracks             : 51
-Unique artists            : 14
-Replay ratio              : ██████░░░░░░░░░░░░  31.1%
-Artist diversity          : ███░░░░░░░░░░░░░░░  18.9%
+Observed events           : 65
+Unique tracks             : 47
+Unique artists            : 11
+Replay ratio              : █████░░░░░░░░░░░░░  27.7%
+Artist diversity          : ███░░░░░░░░░░░░░░░  16.9%
 Dominant artist           : Morphine
-Dominant artist share     : █████████░░░░░░░░░  51.4%
-Artist switch ratio       : █████░░░░░░░░░░░░░  30.1%
+Dominant artist share     : ███████████░░░░░░░  58.5%
+Artist switch ratio       : ████░░░░░░░░░░░░░░  20.3%
 Longest artist streak     : Morphine × 29
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : ░░░░░░░░░░░░░░░░░░    1.4%
-Morning    06–12           : ██░░░░░░░░░░░░░░░░   10.8%
-Afternoon  12–18           : ██░░░░░░░░░░░░░░░░   12.2%
-Evening    18–24           : ██████████████░░░░   75.7%
+Night      00–06           : ░░░░░░░░░░░░░░░░░░    1.5%
+Morning    06–12           : ██░░░░░░░░░░░░░░░░   12.3%
+Afternoon  12–18           : ██░░░░░░░░░░░░░░░░   13.8%
+Evening    18–24           : █████████████░░░░░   72.3%
 Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-12-01 23:37:09Z
+History first play (7d)   : 2026-12-03 00:29:52Z
 History last play (7d)    : 2026-12-08 00:15:10Z
-Observed time span        : 144:38:01
-Mean inter-play gap       : 01:58:53
-Median inter-play gap     : 00:04:41
+Observed time span        : 119:45:18
+Mean inter-play gap       : 01:52:16
+Median inter-play gap     : 00:04:32
 Longest inactivity gap    : 54:38:38
-Listening intensity       : 0.51 tracks/hour
+Listening intensity       : 0.54 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 19:00
+Peak hour (24h)           : N/A
 Peak hour (7d)            : 19:00
-Heatmap (24h)             :                   ▂█▃▂  
-Heatmap (7d)              :          ▄    ▃▁  ▇█▄▆  
+Heatmap (24h)             : N/A
+Heatmap (7d)              :          ▄    ▃▁  ▇█▂▄  
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : █▂▁  ▅ 
+Activity (Mon→Sun)        : █ ▁  ▅ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▅▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▅ █ 
+Activity trend (30d)      : ▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▅ █  
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
 Mon                       :               ▃▁  ▂█▃▂  
-Tue                       :                     █▆  
+Tue                       :                         
 Wed                       :                      █  
 Thu                       :   █                     
 Fri                       :                         
@@ -1669,29 +1669,29 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 27
-Dominant artist           : Morphine
-Listening pattern         : Sustained operational tempo
-Daily activity status     : HIGH
+Tracks played (last 24h)  : 0
+Dominant artist           : N/A
+Listening pattern         : No activity
+Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-01 18:46:42Z → 2026-12-08 18:46:42Z
-Tracks played (7d)        : 74
+Week window (UTC)         : 2026-12-02 04:52:21Z → 2026-12-09 04:52:21Z
+Tracks played (7d)        : 65
 Dominant artist           : Morphine
 Cadence classification    : HIGH
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 1
-Sessions (7d)             : 9
-Avg inter-play gap        : 01:58:53
+Sessions (24h)            : N/A
+Sessions (7d)             : 8
+Avg inter-play gap        : 01:52:16
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
 Top genres (24h)          : N/A
-Top genres (7d)           : jazz(20) | bebop(14) | cool jazz(14) | grunge(14) | hard bop(14) | hard rock(11)
+Top genres (7d)           : grunge(14) | hard rock(11) | alternative metal(10) | post-grunge(10) | jazz(9) | bebop(6)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
@@ -1699,15 +1699,15 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 13:35:59
+Telemetry interval        : 10:05:40
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 972
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-07 21:15:10 -03
-Events (24h)              : 27
-Events (7d)               : 74
+Events (24h)              : 0
+Events (7d)               : 65
 Events (30d)              : 261
 Playlist contexts retained: 202
 Storage mode              : PERSISTENT LOCAL JOURNAL
@@ -1737,7 +1737,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-08 18:46:42Z
+Report generated (UTC)    : 2026-12-09 04:52:21Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
