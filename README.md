@@ -1531,7 +1531,7 @@ Played at (UTC)           : 2026-12-08 00:15:10Z
 Played at (local)         : 2026-12-07 21:15:10 -03
 Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 28:37:12
+Time since play           : 45:06:34
 Gap from previous play    : 00:04:41
 ------------------------------------------------------------
 Previous song             : Morphine — The Only One
@@ -1676,7 +1676,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-02 04:52:21Z → 2026-12-09 04:52:21Z
+Week window (UTC)         : 2026-12-02 21:21:43Z → 2026-12-09 21:21:43Z
 Tracks played (7d)        : 65
 Dominant artist           : Morphine
 Cadence classification    : HIGH
@@ -1699,7 +1699,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 10:05:40
+Telemetry interval        : 16:29:23
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1708,7 +1708,7 @@ Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-07 21:15:10 -03
 Events (24h)              : 0
 Events (7d)               : 65
-Events (30d)              : 261
+Events (30d)              : 237
 Playlist contexts retained: 202
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1737,7 +1737,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-09 04:52:21Z
+Report generated (UTC)    : 2026-12-09 21:21:43Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
