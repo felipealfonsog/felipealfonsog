@@ -829,8 +829,6 @@ updated_utc    : 2026-12-07 17:53:01 UTC
 #
 -->
 
-<details open>
-<summary><strong>🛰️ TIME DISCIPLINE / SITREP</strong> — updated automatically at regular intervals • Chile: America/Santiago UTC−3/UTC−4.*</summary>
 
 <!--
 <br>
@@ -878,85 +876,8 @@ updated_utc    : 2026-12-07 17:53:01 UTC
 
 
 -->
-<details open>
-  <summary id="voyager-telemetry"><strong>🛰️ Voyager Telemetry (CLI feed)</strong> — NASA/JPL*</summary>
-<br>
-
-<!--
-> <sub>I built this CLI-style Voyager feed to keep a tiny piece of NASA/JPL Mission Control in my GitHub profile. It pulls live DSN snapshot data (when available) and JPL Horizons navigation vectors (distance, AU, light-time). I love science — especially when it becomes engineering, telemetry, and real-world signals.</sub>
 
 
-> <sub>I built this CLI-style Voyager feed to keep a tiny piece of NASA/JPL Mission Control in my GitHub profile. It pulls live DSN snapshot data (when available) and JPL Horizons navigation vectors (distance, AU, light-time). I love science — especially when it becomes engineering, telemetry, and real-world signals.  
-A reminder that we are star-stuff — and that the universe can be understood, measured, and admired. <em>(Carl Sagan)</em></sub>
--->
-
-> <sub>I built this CLI-style Voyager feed to keep a tiny piece of NASA/JPL Mission Control in my GitHub profile. It pulls live DSN snapshot data (when available) and JPL Horizons navigation vectors (distance, AU, light-time). I love science — especially when it becomes engineering, telemetry, and real-world signals.  
-A reminder that we are star-stuff — and that the universe can be understood, measured, and admired. — *[Carl Sagan](https://en.wikipedia.org/wiki/Carl_Sagan)*</sub>
-
-
-<!-- VOYAGER:START -->
-
-```text
-VOYAGER TELEMETRY — CLI FEED (NASA/JPL)
-------------------------------------------------------------
-DSN endpoint (source)    : https://eyes.jpl.nasa.gov/dsn/data/dsn.xml
-DSN snapshot (UTC)       : 2026-12-09 11:38:19Z
-------------------------------------------------------------
-Target                   : VOYAGER 1
-SITREP                   : AMBER
-DSN lock (now)           : FALSE
-DSN note                 : No active DSN pass at snapshot time
-DSN dish                 : N/A
-Downlink                 : INACTIVE
-Uplink                   : INACTIVE
-Signal (power/freq)      : N/A
-------------------------------------------------------------
-Earth distance           : 25.94e9 km | 173.401 AU
-Heliocentric distance    : 172.595 AU
-Relative speed           : 35.468 km/s
-------------------------------------------------------------
-One-way light time       : 24:02:08
-Round-trip latency       : 48:04:16
-------------------------------------------------------------
-Δ distance (since last)  : +1.021e6 km
-Mission age              : 49 years, 107 days
-------------------------------------------------------------
-Target                   : VOYAGER 2
-SITREP                   : AMBER
-DSN lock (now)           : FALSE
-DSN note                 : No active DSN pass at snapshot time
-DSN dish                 : N/A
-Downlink                 : INACTIVE
-Uplink                   : INACTIVE
-Signal (power/freq)      : N/A
-------------------------------------------------------------
-Earth distance           : 21.74e9 km | 145.332 AU
-Heliocentric distance    : 144.689 AU
-Relative speed           : 38.973 km/s
-------------------------------------------------------------
-One-way light time       : 20:08:41
-Round-trip latency       : 40:17:23
-------------------------------------------------------------
-Δ distance (since last)  : +1.712e6 km
-Mission age              : 49 years, 123 days
-------------------------------------------------------------
-Interstellar data (ref)  : >65,000,000,000 bits returned (historical NASA milestone)
-------------------------------------------------------------
-Report generated (UTC)   : 2026-12-09 11:38:20Z
-```
-
-<!-- VOYAGER:END -->
-
-<sub>*Data sources: <a href="https://eyes.jpl.nasa.gov/dsn/" target="_blank">NASA/JPL DSN Now</a> (Deep Space Network) &amp;
-<a href="https://ssd.jpl.nasa.gov/horizons/" target="_blank">JPL Horizons</a> (navigation vectors). Rendered as a CLI-style report via GitHub Actions.<br>
-Note: Values are derived from public NASA/JPL feeds (DSN + Horizons).<br>
-Note: <code>-</code> indicates <em>N/A</em> (no active DSN pass / no live link telemetry available at snapshot time).</sub>
-
-<sub>
-Personal note: I was born shortly after Voyager 2 began its journey — a reminder that some missions, like some lives, are meant to last.
-</sub>
-
-</details>
 
 <!-- 
 [![Voyager Telemetry (CLI style)](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/voyager-telemetry.yml/badge.svg)](#)
