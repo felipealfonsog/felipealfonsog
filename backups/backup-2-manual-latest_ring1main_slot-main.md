@@ -542,7 +542,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-09T11:02:18+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-10T11:01:05+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-08 00:15:10Z
 Played at (local)         : 2026-12-07 21:15:10 -03
 Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 45:06:34
+Time since play           : 58:14:36
 Gap from previous play    : 00:04:41
 ------------------------------------------------------------
 Previous song             : Morphine — The Only One
@@ -1436,33 +1436,33 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 65
-Unique tracks             : 47
-Unique artists            : 11
-Replay ratio              : █████░░░░░░░░░░░░░  27.7%
+Observed events           : 59
+Unique tracks             : 41
+Unique artists            : 10
+Replay ratio              : █████░░░░░░░░░░░░░  30.5%
 Artist diversity          : ███░░░░░░░░░░░░░░░  16.9%
 Dominant artist           : Morphine
-Dominant artist share     : ███████████░░░░░░░  58.5%
-Artist switch ratio       : ████░░░░░░░░░░░░░░  20.3%
+Dominant artist share     : ████████████░░░░░░  64.4%
+Artist switch ratio       : ████░░░░░░░░░░░░░░  20.7%
 Longest artist streak     : Morphine × 29
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : ░░░░░░░░░░░░░░░░░░    1.5%
-Morning    06–12           : ██░░░░░░░░░░░░░░░░   12.3%
-Afternoon  12–18           : ██░░░░░░░░░░░░░░░░   13.8%
-Evening    18–24           : █████████████░░░░░   72.3%
+Night      00–06           : ░░░░░░░░░░░░░░░░░░    0.0%
+Morning    06–12           : ██░░░░░░░░░░░░░░░░   13.6%
+Afternoon  12–18           : ███░░░░░░░░░░░░░░░   15.3%
+Evening    18–24           : █████████████░░░░░   71.2%
 Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-12-03 00:29:52Z
+History first play (7d)   : 2026-12-05 12:26:27Z
 History last play (7d)    : 2026-12-08 00:15:10Z
-Observed time span        : 119:45:18
-Mean inter-play gap       : 01:52:16
+Observed time span        : 59:48:43
+Mean inter-play gap       : 01:01:52
 Median inter-play gap     : 00:04:32
-Longest inactivity gap    : 54:38:38
-Listening intensity       : 0.54 tracks/hour
+Longest inactivity gap    : 42:32:38
+Listening intensity       : 0.99 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
@@ -1470,21 +1470,21 @@ Local timezone            : America/Santiago
 Peak hour (24h)           : N/A
 Peak hour (7d)            : 19:00
 Heatmap (24h)             : N/A
-Heatmap (7d)              :          ▄    ▃▁  ▇█▂▄  
+Heatmap (7d)              :          ▄    ▃▁  ▇█▂▂  
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : █ ▁  ▅ 
+Activity (Mon→Sun)        : █    ▅ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▅ █  
+Activity trend (30d)      : ▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▅ █   
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
 Mon                       :               ▃▁  ▂█▃▂  
 Tue                       :                         
-Wed                       :                      █  
-Thu                       :   █                     
+Wed                       :                         
+Thu                       :                         
 Fri                       :                         
 Sat                       :          ▆    ▁   █▃    
 Sun                       :                         
@@ -1499,8 +1499,8 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-02 21:21:43Z → 2026-12-09 21:21:43Z
-Tracks played (7d)        : 65
+Week window (UTC)         : 2026-12-03 10:29:46Z → 2026-12-10 10:29:46Z
+Tracks played (7d)        : 59
 Dominant artist           : Morphine
 Cadence classification    : HIGH
 ------------------------------------------------------------
@@ -1508,13 +1508,13 @@ SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
 Sessions (24h)            : N/A
-Sessions (7d)             : 8
-Avg inter-play gap        : 01:52:16
+Sessions (7d)             : 6
+Avg inter-play gap        : 01:01:52
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
 Top genres (24h)          : N/A
-Top genres (7d)           : grunge(14) | hard rock(11) | alternative metal(10) | post-grunge(10) | jazz(9) | bebop(6)
+Top genres (7d)           : grunge(14) | post-grunge(10) | jazz(9) | bebop(6) | cool jazz(6) | hard bop(6)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
@@ -1522,7 +1522,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 16:29:23
+Telemetry interval        : 13:08:03
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1530,8 +1530,8 @@ Events retained           : 972
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-07 21:15:10 -03
 Events (24h)              : 0
-Events (7d)               : 65
-Events (30d)              : 237
+Events (7d)               : 59
+Events (30d)              : 236
 Playlist contexts retained: 202
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-09 21:21:43Z
+Report generated (UTC)    : 2026-12-10 10:29:46Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -1918,9 +1918,9 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 08 December 2026
+From: 04 December 2023 - To: 09 December 2026
 
-Total Time       : 1,079 hrs 7 mins
+Total Time       : 1,080 hrs 40 mins
 Mostly coding in : Other
 Daily average    : 58 mins
 Best day         : 2026-11-26 — 21 hrs 27 mins
@@ -1929,20 +1929,20 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,111 hrs 33 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Bash           177 hrs 35 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.46 %
-Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.18 %
-HTML           141 hrs 2 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.07 %
-PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.12 %
-Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.49 %
-C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.08 %
-Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.75 %
-C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.71 %
+Other          1,115 hrs 1 min ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Bash           177 hrs 35 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.43 %
+Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.16 %
+HTML           141 hrs 2 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.05 %
+PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.11 %
+Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.48 %
+C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.07 %
+Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.74 %
+C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.70 %
 YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.53 %
 INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.37 %
 JavaScript     35 hrs 50 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.32 %
-Common Lisp    24 hrs 58 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.31 %
-CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.05 %
+Common Lisp    26 hrs 31 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.45 %
+CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.04 %
 TeX            13 hrs 34 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.26 %
 Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
 Vim Script     12 hrs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.11 %
@@ -1957,17 +1957,17 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 
 OPERATING SYSTEMS
 -----------------
-Mac            1,462 hrs 34 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          724 hrs 40 mins ●●●●●●●●●●●●●●●●●○○○○○○○○○  67.15 %
+Mac            1,464 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Linux          727 hrs 45 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  67.34 %
 
 EDITORS - APPS
 --------------
-Firefox        757 hrs 8 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.16 %
-VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  61.13 %
-Vim            338 hrs 28 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.37 %
-Spotify        86 hrs 11 mins ●●○○○○○○○○○○○○○○○○○○○○○○○○   7.99 %
-Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.07 %
-‎WhatsApp      51 hrs 33 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.78 %
+Firefox        760 hrs 14 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.35 %
+VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  61.04 %
+Vim            338 hrs 28 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.32 %
+Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.15 %
+Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.06 %
+‎WhatsApp      51 hrs 33 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.77 %
 Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
 Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.65 %
 Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.26 %
@@ -1982,7 +1982,7 @@ Preview        6 hrs 29 mins  ○○○○○○○○○○○○○○○○�
 Antigravity    6 hrs 16 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.58 %
 Zoom           5 hrs 30 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
 Skim           4 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.37 %
-TorBrowser     3 hrs 23 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.32 %
+TorBrowser     3 hrs 23 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.31 %
 Cyberduck      1 hr 19 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.12 %
 TeXShop        51 mins        ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.08 %
 Textmate       44 mins        ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.07 %
@@ -1990,16 +1990,16 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 
 CATEGORIES
 ----------
-Coding         1,323 hrs 11 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       758 hrs 12 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.26 %
-Meeting        62 hrs 28 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   5.79 %
+Coding         1,325 hrs 7 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Browsing       761 hrs 17 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.45 %
+Meeting        62 hrs 28 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   5.78 %
 AI Coding      29 hrs 3 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.69 %
 Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.64 %
 Building       0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 09/12/2026 09:13:38 UTC
+Last updated     : 10/12/2026 02:13:47 UTC
 
 ```
 <!--END_SECTION:wakastats-->
@@ -2041,71 +2041,6 @@ Last updated     : 09/12/2026 09:13:38 UTC
 Feel free to explore my CodersRank profile [here](https://profile.codersrank.io/user/felipealfonsog).</sub>
 </details>
 
-
-<details>
-<summary>📎 My top followers* :rocket::star2:...</summary>
-<br>
-
-[![Get Top Followers](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/topFollowers.yml/badge.svg?branch=master)](#)
-
- <!--START_SECTION:top-followers-->
-<ul>
-    <li>
-      <a href="https://github.com/kroitor">
-        <img src="https://avatars2.githubusercontent.com/u/1294454" style="width:30px; height:30px;" alt="kroitor"/>
-      </a>
-      <br>
-      <sub>
-      <a href="https://github.com/kroitor">Igor Kroitor</a>
-      </sub>
-    </li>
-    <br>
-    <li>
-      <a href="https://github.com/ClaudiaRojasSoto">
-        <img src="https://avatars2.githubusercontent.com/u/97201255" style="width:30px; height:30px;" alt="ClaudiaRojasSoto"/>
-      </a>
-      <br>
-      <sub>
-      <a href="https://github.com/ClaudiaRojasSoto">Claudia  P. R. Soto</a>
-      </sub>
-    </li>
-    <br>
-    <li>
-      <a href="https://github.com/clsource">
-        <img src="https://avatars2.githubusercontent.com/u/292738" style="width:30px; height:30px;" alt="clsource"/>
-      </a>
-      <br>
-      <sub>
-      <a href="https://github.com/clsource">Camilo</a>
-      </sub>
-    </li>
-    <br>
-    <li>
-      <a href="https://github.com/NikolaiProgramist">
-        <img src="https://avatars2.githubusercontent.com/u/58512675" style="width:30px; height:30px;" alt="NikolaiProgramist"/>
-      </a>
-      <br>
-      <sub>
-      <a href="https://github.com/NikolaiProgramist">Nikolai</a>
-      </sub>
-    </li>
-    <br>
-    <li>
-      <a href="https://github.com/nmrshll">
-        <img src="https://avatars2.githubusercontent.com/u/7091508" style="width:30px; height:30px;" alt="nmrshll"/>
-      </a>
-      <br>
-      <sub>
-      <a href="https://github.com/nmrshll">Nicolas Marshall</a>
-      </sub>
-    </li>
-    <br>
-</ul>
-<!--END_SECTION:top-followers-->
-
-<sub>*This section may contain errors resulting from code execution and in the call to action for data presentation.</sub>
-<br>
- </details>
 
  <!-- Before it was the list of projects here -->
 
