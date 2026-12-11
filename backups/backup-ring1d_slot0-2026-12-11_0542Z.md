@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-10_0248Z
+ snapshot_utc : 2026-12-11_0542Z
  ring_days    : 1
  slot         : 0/2
  period_hours : 12
@@ -549,7 +549,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-09T11:02:18+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-10T22:25:02+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -1361,7 +1361,7 @@ Played at (UTC)           : 2026-12-08 00:15:10Z
 Played at (local)         : 2026-12-07 21:15:10 -03
 Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 45:06:34
+Time since play           : 58:14:36
 Gap from previous play    : 00:04:41
 ------------------------------------------------------------
 Previous song             : Morphine — The Only One
@@ -1443,33 +1443,33 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 65
-Unique tracks             : 47
-Unique artists            : 11
-Replay ratio              : █████░░░░░░░░░░░░░  27.7%
+Observed events           : 59
+Unique tracks             : 41
+Unique artists            : 10
+Replay ratio              : █████░░░░░░░░░░░░░  30.5%
 Artist diversity          : ███░░░░░░░░░░░░░░░  16.9%
 Dominant artist           : Morphine
-Dominant artist share     : ███████████░░░░░░░  58.5%
-Artist switch ratio       : ████░░░░░░░░░░░░░░  20.3%
+Dominant artist share     : ████████████░░░░░░  64.4%
+Artist switch ratio       : ████░░░░░░░░░░░░░░  20.7%
 Longest artist streak     : Morphine × 29
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : ░░░░░░░░░░░░░░░░░░    1.5%
-Morning    06–12           : ██░░░░░░░░░░░░░░░░   12.3%
-Afternoon  12–18           : ██░░░░░░░░░░░░░░░░   13.8%
-Evening    18–24           : █████████████░░░░░   72.3%
+Night      00–06           : ░░░░░░░░░░░░░░░░░░    0.0%
+Morning    06–12           : ██░░░░░░░░░░░░░░░░   13.6%
+Afternoon  12–18           : ███░░░░░░░░░░░░░░░   15.3%
+Evening    18–24           : █████████████░░░░░   71.2%
 Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-12-03 00:29:52Z
+History first play (7d)   : 2026-12-05 12:26:27Z
 History last play (7d)    : 2026-12-08 00:15:10Z
-Observed time span        : 119:45:18
-Mean inter-play gap       : 01:52:16
+Observed time span        : 59:48:43
+Mean inter-play gap       : 01:01:52
 Median inter-play gap     : 00:04:32
-Longest inactivity gap    : 54:38:38
-Listening intensity       : 0.54 tracks/hour
+Longest inactivity gap    : 42:32:38
+Listening intensity       : 0.99 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
@@ -1477,21 +1477,21 @@ Local timezone            : America/Santiago
 Peak hour (24h)           : N/A
 Peak hour (7d)            : 19:00
 Heatmap (24h)             : N/A
-Heatmap (7d)              :          ▄    ▃▁  ▇█▂▄  
+Heatmap (7d)              :          ▄    ▃▁  ▇█▂▂  
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : █ ▁  ▅ 
+Activity (Mon→Sun)        : █    ▅ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▁▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▅ █  
+Activity trend (30d)      : ▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▅ █   
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
 Mon                       :               ▃▁  ▂█▃▂  
 Tue                       :                         
-Wed                       :                      █  
-Thu                       :   █                     
+Wed                       :                         
+Thu                       :                         
 Fri                       :                         
 Sat                       :          ▆    ▁   █▃    
 Sun                       :                         
@@ -1506,8 +1506,8 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-02 21:21:43Z → 2026-12-09 21:21:43Z
-Tracks played (7d)        : 65
+Week window (UTC)         : 2026-12-03 10:29:46Z → 2026-12-10 10:29:46Z
+Tracks played (7d)        : 59
 Dominant artist           : Morphine
 Cadence classification    : HIGH
 ------------------------------------------------------------
@@ -1515,13 +1515,13 @@ SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
 Sessions (24h)            : N/A
-Sessions (7d)             : 8
-Avg inter-play gap        : 01:52:16
+Sessions (7d)             : 6
+Avg inter-play gap        : 01:01:52
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
 Top genres (24h)          : N/A
-Top genres (7d)           : grunge(14) | hard rock(11) | alternative metal(10) | post-grunge(10) | jazz(9) | bebop(6)
+Top genres (7d)           : grunge(14) | post-grunge(10) | jazz(9) | bebop(6) | cool jazz(6) | hard bop(6)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
@@ -1529,7 +1529,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 16:29:23
+Telemetry interval        : 13:08:03
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1537,8 +1537,8 @@ Events retained           : 972
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-07 21:15:10 -03
 Events (24h)              : 0
-Events (7d)               : 65
-Events (30d)              : 237
+Events (7d)               : 59
+Events (30d)              : 236
 Playlist contexts retained: 202
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1567,7 +1567,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-09 21:21:43Z
+Report generated (UTC)    : 2026-12-10 10:29:46Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -2006,7 +2006,7 @@ Building       0 secs         ○○○○○○○○○○○○○○○○�
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 10/12/2026 02:13:47 UTC
+Last updated     : 10/12/2026 21:52:23 UTC
 
 ```
 <!--END_SECTION:wakastats-->
@@ -2048,71 +2048,6 @@ Last updated     : 10/12/2026 02:13:47 UTC
 Feel free to explore my CodersRank profile [here](https://profile.codersrank.io/user/felipealfonsog).</sub>
 </details>
 
-
-<details>
-<summary>📎 My top followers* :rocket::star2:...</summary>
-<br>
-
-[![Get Top Followers](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/topFollowers.yml/badge.svg?branch=master)](#)
-
- <!--START_SECTION:top-followers-->
-<ul>
-    <li>
-      <a href="https://github.com/kroitor">
-        <img src="https://avatars2.githubusercontent.com/u/1294454" style="width:30px; height:30px;" alt="kroitor"/>
-      </a>
-      <br>
-      <sub>
-      <a href="https://github.com/kroitor">Igor Kroitor</a>
-      </sub>
-    </li>
-    <br>
-    <li>
-      <a href="https://github.com/ClaudiaRojasSoto">
-        <img src="https://avatars2.githubusercontent.com/u/97201255" style="width:30px; height:30px;" alt="ClaudiaRojasSoto"/>
-      </a>
-      <br>
-      <sub>
-      <a href="https://github.com/ClaudiaRojasSoto">Claudia  P. R. Soto</a>
-      </sub>
-    </li>
-    <br>
-    <li>
-      <a href="https://github.com/clsource">
-        <img src="https://avatars2.githubusercontent.com/u/292738" style="width:30px; height:30px;" alt="clsource"/>
-      </a>
-      <br>
-      <sub>
-      <a href="https://github.com/clsource">Camilo</a>
-      </sub>
-    </li>
-    <br>
-    <li>
-      <a href="https://github.com/NikolaiProgramist">
-        <img src="https://avatars2.githubusercontent.com/u/58512675" style="width:30px; height:30px;" alt="NikolaiProgramist"/>
-      </a>
-      <br>
-      <sub>
-      <a href="https://github.com/NikolaiProgramist">Nikolai</a>
-      </sub>
-    </li>
-    <br>
-    <li>
-      <a href="https://github.com/nmrshll">
-        <img src="https://avatars2.githubusercontent.com/u/7091508" style="width:30px; height:30px;" alt="nmrshll"/>
-      </a>
-      <br>
-      <sub>
-      <a href="https://github.com/nmrshll">Nicolas Marshall</a>
-      </sub>
-    </li>
-    <br>
-</ul>
-<!--END_SECTION:top-followers-->
-
-<sub>*This section may contain errors resulting from code execution and in the call to action for data presentation.</sub>
-<br>
- </details>
 
  <!-- Before it was the list of projects here -->
 
@@ -3051,3 +2986,60 @@ All projects are distributed under their respective licenses as defined per repo
 <sub>[[Top Home]](#hi-there-)</sub>
 
 <a id="pinned-repositories"></a>
+
+## GNLZ.CL Site Operations Intelligence
+
+<!-- GNLZ:SITE_INTEL:START -->
+```text
+probe@watchops:~$ telemetry-acquire gnlz.cl
+status: ok
+
+felipe@watchops:~$ gnlz-site-intel --target gnlz.cl --mode full
+
+GNLZ.CL :: SITE OPERATIONS INTELLIGENCE
+---------------------------------------
+
+TARGET.............. gnlz.cl
+PROFILE............. FULL-SPECTRUM
+STATUS.............. ONLINE
+HTTP................ 200 OK
+LATENCY............. 244 ms
+TTFB................ 243 ms
+UPTIME_24H.......... 100.000%
+UPTIME_7D........... 99.987%
+UPTIME_30D.......... 99.982%
+TLS_POSTURE......... ACCEPTABLE
+TLS_EXPIRY.......... 78d
+EDGE_SIGNAL......... PRESENT
+ORIGIN_EXPOSURE..... EDGE MASKED
+DNS_FOOTPRINT....... CLEAN
+ASN_HINT............ CLOUDFLARE
+HEADER_HYGIENE...... WEAK
+HSTS................ MISS
+CSP................. MISS
+XFO................. MISS
+REFPOL.............. MISS
+PERMPOL............. MISS
+ROBOTS.............. PRESENT
+SECURITYTXT......... ABSENT
+TOR_BROWSER_COMPAT.. PASS
+TOR_FETCH_MODE...... SOCKS5
+TOR_EXIT_RESULT..... SUCCESS
+ONION_STATUS........ NOT_PRESENT
+ONION_LOCATION...... ABSENT
+SERVER_HINT......... Application-fronted
+OS_HINT............. unix-like
+DETECTION_MODEL..... banner+tcl+tls
+CONFIDENCE.......... LOW
+VIEWS_24H........... 1284
+VIEWS_7D............ 6882
+UNIQUES_24H......... 402
+BOT_RATIO........... 11.8%
+CACHE_SIGNAL........ ACTIVE
+CONTENT_LENGTH...... 10 KB
+ANOMALY_SIGNAL...... NONE
+LAST_PROBE_UTC...... 2026-12-10T17:54:49Z
+DATA_STATE.......... LIVE
+PROBE_CONFIDENCE.... HIGH
+```
+<!-- GNLZ:SITE_INTEL:END -->
