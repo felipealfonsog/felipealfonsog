@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-08 00:15:10Z
 Played at (local)         : 2026-12-07 21:15:10 -03
 Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 58:14:36
+Time since play           : 77:43:37
 Gap from previous play    : 00:04:41
 ------------------------------------------------------------
 Previous song             : Morphine — The Only One
@@ -1476,7 +1476,7 @@ WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : █    ▅ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▅ █   
+Activity trend (30d)      :  ▁▆   █▁█     ▁ ▃ ▄▃▁  ▅ █    
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1499,7 +1499,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-03 10:29:46Z → 2026-12-10 10:29:46Z
+Week window (UTC)         : 2026-12-04 05:58:47Z → 2026-12-11 05:58:47Z
 Tracks played (7d)        : 59
 Dominant artist           : Morphine
 Cadence classification    : HIGH
@@ -1522,7 +1522,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 13:08:03
+Telemetry interval        : 19:29:01
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1531,7 +1531,7 @@ Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-07 21:15:10 -03
 Events (24h)              : 0
 Events (7d)               : 59
-Events (30d)              : 236
+Events (30d)              : 232
 Playlist contexts retained: 202
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-10 10:29:46Z
+Report generated (UTC)    : 2026-12-11 05:58:47Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
