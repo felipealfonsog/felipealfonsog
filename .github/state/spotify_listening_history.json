@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-11 05:58:47Z",
+  "updated_utc": "2026-12-11 23:43:58Z",
   "events": [
+    {
+      "track": "Morphine — Have a Lucky Day",
+      "artist": "Morphine",
+      "title": "Have a Lucky Day",
+      "album": "Good",
+      "uri": "spotify:track:0cED5VYLtLZ0NVzmAfSmFl",
+      "url": "https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-11 15:40:40Z",
+      "played_at_local": "2026-12-11 12:40:40 -03",
+      "local_hour": 12,
+      "weekday": 4,
+      "context_type": "album",
+      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
+      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
+    },
     {
       "track": "Morphine — Have a Lucky Day",
       "artist": "Morphine",
