@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-11_0542Z
+ snapshot_utc : 2026-12-12_0542Z
  ring_days    : 1
  slot         : 0/2
  period_hours : 12
@@ -549,7 +549,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-10T22:25:02+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-11T14:52:42+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -1357,62 +1357,62 @@ Album                     : Good
 Spotify URI               : spotify:track:0cED5VYLtLZ0NVzmAfSmFl
 Spotify URL               : https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl
 ------------------------------------------------------------
-Played at (UTC)           : 2026-12-08 00:15:10Z
-Played at (local)         : 2026-12-07 21:15:10 -03
-Local hour                : 21:00
-Daypart                   : EVENING
-Time since play           : 58:14:36
-Gap from previous play    : 00:04:41
+Played at (UTC)           : 2026-12-11 15:40:40Z
+Played at (local)         : 2026-12-11 12:40:40 -03
+Local hour                : 12:00
+Daypart                   : AFTERNOON
+Time since play           : 08:03:18
+Gap from previous play    : 87:25:30
 ------------------------------------------------------------
-Previous song             : Morphine — The Only One
+Previous song             : Morphine — Have a Lucky Day
 Same artist as previous   : YES
-Same track as previous    : NO
-Track plays (retained)    : 9
-Artist plays (retained)   : 57
+Same track as previous    : YES
+Track plays (retained)    : 10
+Artist plays (retained)   : 58
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : Morphine — The Only One | 2026-12-07 21:10:29 -03
-Previous track #2         : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
-Previous track #3         : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
-Previous track #4         : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
-Previous track #5         : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
-Previous track #6         : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
-Previous track #7         : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
-Previous track #8         : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
-Previous track #9         : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
-Previous track #10        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
-Previous track #11        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
-Previous track #12        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
-Previous track #13        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
-Previous track #14        : Morphine — Yes | 2026-12-07 19:32:31 -03
-Previous track #15        : Morphine — Whisper | 2026-12-07 19:30:30 -03
-Previous track #16        : Morphine — Radar | 2026-12-07 19:27:01 -03
-Previous track #17        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
-Previous track #18        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
-Previous track #19        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
-Previous track #20        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
-Previous track #21        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
-Previous track #22        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
-Previous track #23        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
-Previous track #24        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
-Previous track #25        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
-Previous track #26        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
-Previous track #27        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
-Previous track #28        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
-Previous track #29        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
-Previous track #30        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
-Previous track #31        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03
-Previous track #32        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03
-Previous track #33        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03
-Previous track #34        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:29:53 -03
-Previous track #35        : Soundgarden — Pretty Noose | 2026-12-05 19:57:15 -03
-Previous track #36        : Silverchair — Israel's Son | 2026-12-05 19:07:02 -03
-Previous track #37        : Silverchair — Pure Massacre | 2026-12-05 19:03:13 -03
-Previous track #38        : Silverchair — Faultline | 2026-12-05 19:01:21 -03
-Previous track #39        : Silverchair — Tomorrow | 2026-12-05 18:57:02 -03
-Previous track #40        : Silverchair — Israel's Son | 2026-12-05 18:52:30 -03
+Previous track #1         : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
+Previous track #2         : Morphine — The Only One | 2026-12-07 21:10:29 -03
+Previous track #3         : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
+Previous track #4         : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
+Previous track #5         : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
+Previous track #6         : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
+Previous track #7         : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
+Previous track #8         : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
+Previous track #9         : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
+Previous track #10        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
+Previous track #11        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
+Previous track #12        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
+Previous track #13        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
+Previous track #14        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
+Previous track #15        : Morphine — Yes | 2026-12-07 19:32:31 -03
+Previous track #16        : Morphine — Whisper | 2026-12-07 19:30:30 -03
+Previous track #17        : Morphine — Radar | 2026-12-07 19:27:01 -03
+Previous track #18        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
+Previous track #19        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
+Previous track #20        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
+Previous track #21        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
+Previous track #22        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
+Previous track #23        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
+Previous track #24        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
+Previous track #25        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
+Previous track #26        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
+Previous track #27        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
+Previous track #28        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
+Previous track #29        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
+Previous track #30        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
+Previous track #31        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
+Previous track #32        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03
+Previous track #33        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03
+Previous track #34        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03
+Previous track #35        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:29:53 -03
+Previous track #36        : Soundgarden — Pretty Noose | 2026-12-05 19:57:15 -03
+Previous track #37        : Silverchair — Israel's Son | 2026-12-05 19:07:02 -03
+Previous track #38        : Silverchair — Pure Massacre | 2026-12-05 19:03:13 -03
+Previous track #39        : Silverchair — Faultline | 2026-12-05 19:01:21 -03
+Previous track #40        : Silverchair — Tomorrow | 2026-12-05 18:57:02 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
@@ -1443,47 +1443,47 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 59
+Observed events           : 60
 Unique tracks             : 41
 Unique artists            : 10
-Replay ratio              : █████░░░░░░░░░░░░░  30.5%
-Artist diversity          : ███░░░░░░░░░░░░░░░  16.9%
+Replay ratio              : ██████░░░░░░░░░░░░  31.7%
+Artist diversity          : ███░░░░░░░░░░░░░░░  16.7%
 Dominant artist           : Morphine
-Dominant artist share     : ████████████░░░░░░  64.4%
-Artist switch ratio       : ████░░░░░░░░░░░░░░  20.7%
-Longest artist streak     : Morphine × 29
+Dominant artist share     : ████████████░░░░░░  65.0%
+Artist switch ratio       : ████░░░░░░░░░░░░░░  20.3%
+Longest artist streak     : Morphine × 30
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
 Night      00–06           : ░░░░░░░░░░░░░░░░░░    0.0%
-Morning    06–12           : ██░░░░░░░░░░░░░░░░   13.6%
-Afternoon  12–18           : ███░░░░░░░░░░░░░░░   15.3%
-Evening    18–24           : █████████████░░░░░   71.2%
+Morning    06–12           : ██░░░░░░░░░░░░░░░░   13.3%
+Afternoon  12–18           : ███░░░░░░░░░░░░░░░   16.7%
+Evening    18–24           : █████████████░░░░░   70.0%
 Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
 History first play (7d)   : 2026-12-05 12:26:27Z
-History last play (7d)    : 2026-12-08 00:15:10Z
-Observed time span        : 59:48:43
-Mean inter-play gap       : 01:01:52
-Median inter-play gap     : 00:04:32
-Longest inactivity gap    : 42:32:38
-Listening intensity       : 0.99 tracks/hour
+History last play (7d)    : 2026-12-11 15:40:40Z
+Observed time span        : 147:14:13
+Mean inter-play gap       : 02:29:44
+Median inter-play gap     : 00:04:33
+Longest inactivity gap    : 87:25:30
+Listening intensity       : 0.41 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : N/A
+Peak hour (24h)           : 12:00
 Peak hour (7d)            : 19:00
-Heatmap (24h)             : N/A
+Heatmap (24h)             :             █           
 Heatmap (7d)              :          ▄    ▃▁  ▇█▂▂  
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : █    ▅ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▄ ▁▆   █▁█     ▁ ▃ ▄▃▁  ▅ █   
+Activity trend (30d)      :  ▁▆   █▁█     ▁ ▃ ▄▃▁  ▅ █    
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1492,31 +1492,31 @@ Mon                       :               ▃▁  ▂█▃▂
 Tue                       :                         
 Wed                       :                         
 Thu                       :                         
-Fri                       :                         
+Fri                       :             █           
 Sat                       :          ▆    ▁   █▃    
 Sun                       :                         
 Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 0
-Dominant artist           : N/A
-Listening pattern         : No activity
-Daily activity status     : NONE
+Tracks played (last 24h)  : 1
+Dominant artist           : Morphine
+Listening pattern         : Light activity
+Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-03 10:29:46Z → 2026-12-10 10:29:46Z
-Tracks played (7d)        : 59
+Week window (UTC)         : 2026-12-04 23:43:58Z → 2026-12-11 23:43:58Z
+Tracks played (7d)        : 60
 Dominant artist           : Morphine
 Cadence classification    : HIGH
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : N/A
-Sessions (7d)             : 6
-Avg inter-play gap        : 01:01:52
+Sessions (24h)            : 1
+Sessions (7d)             : 7
+Avg inter-play gap        : 02:29:44
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
@@ -1527,18 +1527,18 @@ Artist lookups (this run) : 0 (cached)
 CHANGE TELEMETRY
 ------------------------------------------------------------
 Track transition          : NO CHANGE
-Playback timestamp Δ      : NO CHANGE
+Playback timestamp Δ      : 2026-12-08 00:15:10Z → 2026-12-11 15:40:40Z
 State transition          : NO CHANGE
-Telemetry interval        : 13:08:03
+Telemetry interval        : 17:45:11
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 972
+Events retained           : 973
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-12-07 21:15:10 -03
-Events (24h)              : 0
-Events (7d)               : 59
-Events (30d)              : 236
+Newest retained event     : 2026-12-11 12:40:40 -03
+Events (24h)              : 1
+Events (7d)               : 60
+Events (30d)              : 216
 Playlist contexts retained: 202
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1567,7 +1567,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-10 10:29:46Z
+Report generated (UTC)    : 2026-12-11 23:43:58Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -1925,9 +1925,9 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 09 December 2026
+From: 04 December 2023 - To: 10 December 2026
 
-Total Time       : 1,080 hrs 40 mins
+Total Time       : 1,081 hrs 3 mins
 Mostly coding in : Other
 Daily average    : 58 mins
 Best day         : 2026-11-26 — 21 hrs 27 mins
@@ -1936,11 +1936,11 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,115 hrs 1 min ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Other          1,119 hrs 24 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
 Bash           177 hrs 35 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.43 %
 Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.16 %
-HTML           141 hrs 2 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.05 %
-PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.11 %
+HTML           141 hrs 17 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.07 %
+PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.10 %
 Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.48 %
 C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.07 %
 Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.74 %
@@ -1948,7 +1948,7 @@ C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○�
 YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.53 %
 INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.37 %
 JavaScript     35 hrs 50 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.32 %
-Common Lisp    26 hrs 31 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.45 %
+Common Lisp    26 hrs 39 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.47 %
 CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.04 %
 TeX            13 hrs 34 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.26 %
 Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
@@ -1965,13 +1965,13 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 OPERATING SYSTEMS
 -----------------
 Mac            1,464 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          727 hrs 45 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  67.34 %
+Linux          732 hrs 32 mins ●●●●●●●●●●●●●●●●●◔○○○○○○○○  67.76 %
 
 EDITORS - APPS
 --------------
-Firefox        760 hrs 14 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.35 %
-VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  61.04 %
-Vim            338 hrs 28 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.32 %
+Firefox        764 hrs 55 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.76 %
+VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  61.02 %
+Vim            338 hrs 34 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.32 %
 Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.15 %
 Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.06 %
 ‎WhatsApp      51 hrs 33 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.77 %
@@ -1997,8 +1997,8 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 
 CATEGORIES
 ----------
-Coding         1,325 hrs 7 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       761 hrs 17 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.45 %
+Coding         1,325 hrs 13 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Browsing       765 hrs 59 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.85 %
 Meeting        62 hrs 28 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   5.78 %
 AI Coding      29 hrs 3 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.69 %
 Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.64 %
@@ -2006,7 +2006,7 @@ Building       0 secs         ○○○○○○○○○○○○○○○○�
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 10/12/2026 21:52:23 UTC
+Last updated     : 11/12/2026 13:21:14 UTC
 
 ```
 <!--END_SECTION:wakastats-->
@@ -2984,62 +2984,3 @@ All projects are distributed under their respective licenses as defined per repo
 -->
 
 <sub>[[Top Home]](#hi-there-)</sub>
-
-<a id="pinned-repositories"></a>
-
-## GNLZ.CL Site Operations Intelligence
-
-<!-- GNLZ:SITE_INTEL:START -->
-```text
-probe@watchops:~$ telemetry-acquire gnlz.cl
-status: ok
-
-felipe@watchops:~$ gnlz-site-intel --target gnlz.cl --mode full
-
-GNLZ.CL :: SITE OPERATIONS INTELLIGENCE
----------------------------------------
-
-TARGET.............. gnlz.cl
-PROFILE............. FULL-SPECTRUM
-STATUS.............. ONLINE
-HTTP................ 200 OK
-LATENCY............. 244 ms
-TTFB................ 243 ms
-UPTIME_24H.......... 100.000%
-UPTIME_7D........... 99.987%
-UPTIME_30D.......... 99.982%
-TLS_POSTURE......... ACCEPTABLE
-TLS_EXPIRY.......... 78d
-EDGE_SIGNAL......... PRESENT
-ORIGIN_EXPOSURE..... EDGE MASKED
-DNS_FOOTPRINT....... CLEAN
-ASN_HINT............ CLOUDFLARE
-HEADER_HYGIENE...... WEAK
-HSTS................ MISS
-CSP................. MISS
-XFO................. MISS
-REFPOL.............. MISS
-PERMPOL............. MISS
-ROBOTS.............. PRESENT
-SECURITYTXT......... ABSENT
-TOR_BROWSER_COMPAT.. PASS
-TOR_FETCH_MODE...... SOCKS5
-TOR_EXIT_RESULT..... SUCCESS
-ONION_STATUS........ NOT_PRESENT
-ONION_LOCATION...... ABSENT
-SERVER_HINT......... Application-fronted
-OS_HINT............. unix-like
-DETECTION_MODEL..... banner+tcl+tls
-CONFIDENCE.......... LOW
-VIEWS_24H........... 1284
-VIEWS_7D............ 6882
-UNIQUES_24H......... 402
-BOT_RATIO........... 11.8%
-CACHE_SIGNAL........ ACTIVE
-CONTENT_LENGTH...... 10 KB
-ANOMALY_SIGNAL...... NONE
-LAST_PROBE_UTC...... 2026-12-10T17:54:49Z
-DATA_STATE.......... LIVE
-PROBE_CONFIDENCE.... HIGH
-```
-<!-- GNLZ:SITE_INTEL:END -->
