@@ -1,10 +1,10 @@
 {
   "meta": {
-    "rendered_at": "2026-12-12T09:22:54+00:00",
+    "rendered_at": "2026-12-13T04:16:50+00:00",
     "render_mode": "option1=off|option2=off|option3_cli=on",
     "rendered_visual": false,
     "rendered_cli": true,
     "readme_changed": true,
-    "snapshot_hash": "0cc013b2baff4e75c3392b0055ace09c37068f1f295a976d30b0108b7130f5ae"
+    "snapshot_hash": "797a1d04fd79c8649ec48f10a29564eea09e37936d52131acbe48651687f1911"
   }
 }
