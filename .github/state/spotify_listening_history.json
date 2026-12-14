@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-13 23:54:06Z",
+  "updated_utc": "2026-12-14 14:30:24Z",
   "events": [
+    {
+      "track": "Chris Yerinides & the Rough Edges — Starting to Break",
+      "artist": "Chris Yerinides & the Rough Edges",
+      "title": "Starting to Break",
+      "album": "Home No More",
+      "uri": "spotify:track:2QR1zStCdmWMI4NGY6CYRd",
+      "url": "https://open.spotify.com/track/2QR1zStCdmWMI4NGY6CYRd",
+      "artist_ids": [
+        "5a0K3H5u8wdlX9sw6rfpBm"
+      ],
+      "played_at_utc": "2026-12-14 10:41:59Z",
+      "played_at_local": "2026-12-14 07:41:59 -03",
+      "local_hour": 7,
+      "weekday": 0,
+      "context_type": "album",
+      "context_uri": "spotify:album:0DYGCK259Boly3OAYSRVqb",
+      "context_url": "https://open.spotify.com/album/0DYGCK259Boly3OAYSRVqb"
+    },
     {
       "track": "Morphine — Have a Lucky Day",
       "artist": "Morphine",
