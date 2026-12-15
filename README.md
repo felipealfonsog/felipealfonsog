@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-14 10:41:59Z
 Played at (local)         : 2026-12-14 07:41:59 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 03:48:26
+Time since play           : 26:06:10
 Gap from previous play    : 67:01:19
 ------------------------------------------------------------
 Previous song             : Morphine — Have a Lucky Day
@@ -1436,52 +1436,52 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 37
-Unique tracks             : 23
-Unique artists            : 7
-Replay ratio              : ███████░░░░░░░░░░░  37.8%
-Artist diversity          : ███░░░░░░░░░░░░░░░  18.9%
-Dominant artist           : Morphine
-Dominant artist share     : ███████████████░░░  81.1%
-Artist switch ratio       : ███░░░░░░░░░░░░░░░  16.7%
-Longest artist streak     : Morphine × 30
+Observed events           : 2
+Unique tracks             : 2
+Unique artists            : 2
+Replay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%
+Artist diversity          : ██████████████████  100.0%
+Dominant artist           : Chris Yerinides & the Rough Edges
+Dominant artist share     : █████████░░░░░░░░░  50.0%
+Artist switch ratio       : ██████████████████  100.0%
+Longest artist streak     : Morphine × 1
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
 Night      00–06           : ░░░░░░░░░░░░░░░░░░    0.0%
-Morning    06–12           : ░░░░░░░░░░░░░░░░░░    2.7%
-Afternoon  12–18           : ████░░░░░░░░░░░░░░   24.3%
-Evening    18–24           : █████████████░░░░░   73.0%
-Dominant period           : EVENING
+Morning    06–12           : █████████░░░░░░░░░   50.0%
+Afternoon  12–18           : █████████░░░░░░░░░   50.0%
+Evening    18–24           : ░░░░░░░░░░░░░░░░░░    0.0%
+Dominant period           : MORNING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-12-07 17:29:53Z
+History first play (7d)   : 2026-12-11 15:40:40Z
 History last play (7d)    : 2026-12-14 10:41:59Z
-Observed time span        : 161:12:06
-Mean inter-play gap       : 04:28:40
-Median inter-play gap     : 00:04:56
-Longest inactivity gap    : 87:25:30
-Listening intensity       : 0.23 tracks/hour
+Observed time span        : 67:01:19
+Mean inter-play gap       : 67:01:19
+Median inter-play gap     : 67:01:19
+Longest inactivity gap    : 67:01:19
+Listening intensity       : 0.03 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 07:00
-Peak hour (7d)            : 19:00
-Heatmap (24h)             :        █                
-Heatmap (7d)              :        ▁    ▁ ▃▁  ▂█▃▂  
+Peak hour (24h)           : N/A
+Peak hour (7d)            : 07:00
+Heatmap (24h)             : N/A
+Heatmap (7d)              :        █    █           
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : █      
+Activity (Mon→Sun)        : █   █  
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :    █▁█     ▁ ▃ ▄▃▁  ▅ █       
+Activity trend (30d)      :   █▁█     ▁ ▃ ▄▃▁  ▅ █        
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
-Mon                       :        ▁      ▃▁  ▂█▃▂  
+Mon                       :        █                
 Tue                       :                         
 Wed                       :                         
 Thu                       :                         
@@ -1492,46 +1492,46 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 1
-Dominant artist           : Chris Yerinides & the Rough Edges
-Listening pattern         : Light activity
-Daily activity status     : LOW
+Tracks played (last 24h)  : 0
+Dominant artist           : N/A
+Listening pattern         : No activity
+Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-07 14:30:24Z → 2026-12-14 14:30:24Z
-Tracks played (7d)        : 37
-Dominant artist           : Morphine
-Cadence classification    : MEDIUM
+Week window (UTC)         : 2026-12-08 12:48:09Z → 2026-12-15 12:48:09Z
+Tracks played (7d)        : 2
+Dominant artist           : Chris Yerinides & the Rough Edges
+Cadence classification    : LOW
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 1
-Sessions (7d)             : 4
-Avg inter-play gap        : 04:28:40
+Sessions (24h)            : N/A
+Sessions (7d)             : 2
+Avg inter-play gap        : 67:01:19
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : grunge(1) | post-grunge(1)
-Top genres (7d)           : jazz(9) | bebop(6) | cool jazz(6) | hard bop(6) | free jazz(5) | jazz ballads(5)
+Top genres (24h)          : N/A
+Top genres (7d)           : grunge(1) | post-grunge(1)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Morphine — Have a Lucky Day → Chris Yerinides & the Rough Edges — Starting to Break
-Playback timestamp Δ      : 2026-12-11 15:40:40Z → 2026-12-14 10:41:59Z
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 14:36:19
+Telemetry interval        : 22:17:45
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 974
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-14 07:41:59 -03
-Events (24h)              : 1
-Events (7d)               : 37
-Events (30d)              : 212
+Events (24h)              : 0
+Events (7d)               : 2
+Events (30d)              : 186
 Playlist contexts retained: 202
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-14 14:30:24Z
+Report generated (UTC)    : 2026-12-15 12:48:09Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
