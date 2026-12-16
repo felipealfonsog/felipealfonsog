@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-14 10:41:59Z
 Played at (local)         : 2026-12-14 07:41:59 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 44:19:37
+Time since play           : 56:17:34
 Gap from previous play    : 67:01:19
 ------------------------------------------------------------
 Previous song             : Morphine — Have a Lucky Day
@@ -1499,7 +1499,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-09 07:01:36Z → 2026-12-16 07:01:36Z
+Week window (UTC)         : 2026-12-09 18:59:32Z → 2026-12-16 18:59:32Z
 Tracks played (7d)        : 2
 Dominant artist           : Chris Yerinides & the Rough Edges
 Cadence classification    : LOW
@@ -1522,7 +1522,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 18:13:27
+Telemetry interval        : 11:57:57
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1531,7 +1531,7 @@ Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-14 07:41:59 -03
 Events (24h)              : 0
 Events (7d)               : 2
-Events (30d)              : 186
+Events (30d)              : 185
 Playlist contexts retained: 202
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-16 07:01:36Z
+Report generated (UTC)    : 2026-12-16 18:59:32Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
