@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-14 10:41:59Z
 Played at (local)         : 2026-12-14 07:41:59 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 26:06:10
+Time since play           : 44:19:37
 Gap from previous play    : 67:01:19
 ------------------------------------------------------------
 Previous song             : Morphine — Have a Lucky Day
@@ -1476,7 +1476,7 @@ WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : █   █  
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :   █▁█     ▁ ▃ ▄▃▁  ▅ █        
+Activity trend (30d)      :  █▁█     ▁ ▃ ▄▃▁  ▅ █         
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1499,7 +1499,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-08 12:48:09Z → 2026-12-15 12:48:09Z
+Week window (UTC)         : 2026-12-09 07:01:36Z → 2026-12-16 07:01:36Z
 Tracks played (7d)        : 2
 Dominant artist           : Chris Yerinides & the Rough Edges
 Cadence classification    : LOW
@@ -1522,7 +1522,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 22:17:45
+Telemetry interval        : 18:13:27
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-15 12:48:09Z
+Report generated (UTC)    : 2026-12-16 07:01:36Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
