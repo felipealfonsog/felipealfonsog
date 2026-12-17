@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-14 10:41:59Z
 Played at (local)         : 2026-12-14 07:41:59 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 56:17:34
+Time since play           : 62:45:39
 Gap from previous play    : 67:01:19
 ------------------------------------------------------------
 Previous song             : Morphine — Have a Lucky Day
@@ -1499,7 +1499,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-09 18:59:32Z → 2026-12-16 18:59:32Z
+Week window (UTC)         : 2026-12-10 01:27:38Z → 2026-12-17 01:27:38Z
 Tracks played (7d)        : 2
 Dominant artist           : Chris Yerinides & the Rough Edges
 Cadence classification    : LOW
@@ -1522,7 +1522,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 11:57:57
+Telemetry interval        : 06:28:06
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-16 18:59:32Z
+Report generated (UTC)    : 2026-12-17 01:27:38Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
