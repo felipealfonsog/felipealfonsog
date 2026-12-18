@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-17_1751Z
+ snapshot_utc : 2026-12-18_1736Z
  ring_days    : 1
  slot         : 1/2
  period_hours : 12
@@ -549,7 +549,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-17T12:50:13+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-18T12:29:44+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -1361,7 +1361,7 @@ Played at (UTC)           : 2026-12-14 10:41:59Z
 Played at (local)         : 2026-12-14 07:41:59 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 78:00:06
+Time since play           : 101:39:51
 Gap from previous play    : 67:01:19
 ------------------------------------------------------------
 Previous song             : Morphine — Have a Lucky Day
@@ -1443,33 +1443,33 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 2
-Unique tracks             : 2
-Unique artists            : 2
+Observed events           : 1
+Unique tracks             : 1
+Unique artists            : 1
 Replay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%
 Artist diversity          : ██████████████████  100.0%
 Dominant artist           : Chris Yerinides & the Rough Edges
-Dominant artist share     : █████████░░░░░░░░░  50.0%
-Artist switch ratio       : ██████████████████  100.0%
-Longest artist streak     : Morphine × 1
+Dominant artist share     : ██████████████████  100.0%
+Artist switch ratio       : ░░░░░░░░░░░░░░░░░░  0.0%
+Longest artist streak     : Chris Yerinides & the Rough Edges × 1
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
 Night      00–06           : ░░░░░░░░░░░░░░░░░░    0.0%
-Morning    06–12           : █████████░░░░░░░░░   50.0%
-Afternoon  12–18           : █████████░░░░░░░░░   50.0%
+Morning    06–12           : ██████████████████  100.0%
+Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    0.0%
 Evening    18–24           : ░░░░░░░░░░░░░░░░░░    0.0%
 Dominant period           : MORNING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-12-11 15:40:40Z
+History first play (7d)   : 2026-12-14 10:41:59Z
 History last play (7d)    : 2026-12-14 10:41:59Z
-Observed time span        : 67:01:19
-Mean inter-play gap       : 67:01:19
-Median inter-play gap     : 67:01:19
-Longest inactivity gap    : 67:01:19
-Listening intensity       : 0.03 tracks/hour
+Observed time span        : 00:00:00
+Mean inter-play gap       : N/A
+Median inter-play gap     : N/A
+Longest inactivity gap    : N/A
+Listening intensity       : N/A
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
@@ -1477,13 +1477,13 @@ Local timezone            : America/Santiago
 Peak hour (24h)           : N/A
 Peak hour (7d)            : 07:00
 Heatmap (24h)             : N/A
-Heatmap (7d)              :        █    █           
+Heatmap (7d)              :        █                
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : █   █  
+Activity (Mon→Sun)        : █      
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : █▁█     ▁ ▃ ▄▃▁  ▅ █          
+Activity trend (30d)      : ▁█     ▁ ▃ ▄▃▁  ▅ █           
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1492,7 +1492,7 @@ Mon                       :        █
 Tue                       :                         
 Wed                       :                         
 Thu                       :                         
-Fri                       :             █           
+Fri                       :                         
 Sat                       :                         
 Sun                       :                         
 Hour axis                 : 00      06      12      18     23
@@ -1506,8 +1506,8 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-10 16:42:05Z → 2026-12-17 16:42:05Z
-Tracks played (7d)        : 2
+Week window (UTC)         : 2026-12-11 16:21:50Z → 2026-12-18 16:21:50Z
+Tracks played (7d)        : 1
 Dominant artist           : Chris Yerinides & the Rough Edges
 Cadence classification    : LOW
 ------------------------------------------------------------
@@ -1515,8 +1515,8 @@ SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
 Sessions (24h)            : N/A
-Sessions (7d)             : 2
-Avg inter-play gap        : 67:01:19
+Sessions (7d)             : 1
+Avg inter-play gap        : N/A
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
@@ -1529,7 +1529,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 08:06:08
+Telemetry interval        : 07:53:00
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1537,8 +1537,8 @@ Events retained           : 974
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-14 07:41:59 -03
 Events (24h)              : 0
-Events (7d)               : 2
-Events (30d)              : 185
+Events (7d)               : 1
+Events (30d)              : 183
 Playlist contexts retained: 202
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1567,7 +1567,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-17 16:42:05Z
+Report generated (UTC)    : 2026-12-18 16:21:50Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -1925,9 +1925,9 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 17 December 2026
+From: 04 December 2023 - To: 18 December 2026
 
-Total Time       : 1,081 hrs 42 mins
+Total Time       : 1,089 hrs 12 mins
 Mostly coding in : Other
 Daily average    : 58 mins
 Best day         : 2026-11-26 — 21 hrs 27 mins
@@ -1936,55 +1936,55 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,136 hrs 11 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Bash           177 hrs 35 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.42 %
-Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.15 %
-HTML           141 hrs 56 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.12 %
-PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.10 %
-Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.48 %
-C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.07 %
-Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.74 %
-C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.70 %
-YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.53 %
-INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.36 %
-JavaScript     35 hrs 50 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.31 %
-Common Lisp    26 hrs 39 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.46 %
-CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.04 %
+Other          1,139 hrs 8 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Bash           179 hrs 51 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.51 %
+Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.06 %
+HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.04 %
+PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.03 %
+Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.42 %
+C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.02 %
+JavaScript     40 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.76 %
+Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.71 %
+C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.67 %
+YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.50 %
+INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.34 %
+Common Lisp    26 hrs 39 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.45 %
+CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.03 %
 TeX            13 hrs 34 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.25 %
-Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
-Vim Script     12 hrs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.11 %
+Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.11 %
+Vim Script     12 hrs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.10 %
 XML            8 hrs 42 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.80 %
 JSON           7 hrs 8 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.66 %
-Crontab        7 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.65 %
+Crontab        7 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.64 %
 samba          6 hrs 24 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.59 %
 conf           5 hrs 44 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.53 %
-Prolog         5 hrs 35 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.52 %
-Groff          5 hrs 2 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.47 %
+Prolog         5 hrs 35 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
+Groff          5 hrs 2 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.46 %
 apache         4 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.37 %
 
 OPERATING SYSTEMS
 -----------------
 Mac            1,464 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          749 hrs 58 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  69.33 %
+Linux          760 hrs 25 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  69.81 %
 
 EDITORS - APPS
 --------------
-Firefox        782 hrs 20 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.33 %
-VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.98 %
-Vim            338 hrs 34 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.30 %
-Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.15 %
-Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.06 %
-‎WhatsApp      51 hrs 33 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.77 %
-Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
-Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.65 %
-Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.26 %
-Dia            22 hrs 27 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.08 %
-FileZilla      21 hrs 36 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.00 %
-TeXstudio      14 hrs 55 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.38 %
-Chrome         14 hrs 1 min   ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.30 %
-Notes          12 hrs 59 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.20 %
-Codex Vscode   12 hrs 26 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.15 %
-TextMate       12 hrs 10 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.13 %
+Firefox        787 hrs 10 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.27 %
+VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.56 %
+Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.60 %
+Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.09 %
+Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.02 %
+‎WhatsApp      51 hrs 33 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.73 %
+Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.13 %
+Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.63 %
+Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.24 %
+Dia            22 hrs 27 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.06 %
+FileZilla      21 hrs 36 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   1.98 %
+TeXstudio      14 hrs 55 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.37 %
+Chrome         14 hrs 1 min   ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.29 %
+Notes          12 hrs 59 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.19 %
+Codex Vscode   12 hrs 26 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.14 %
+TextMate       12 hrs 10 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
 Preview        6 hrs 29 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.60 %
 Antigravity    6 hrs 16 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.58 %
 Zoom           5 hrs 30 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
@@ -1997,16 +1997,16 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 
 CATEGORIES
 ----------
-Coding         1,325 hrs 13 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       783 hrs 24 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.42 %
-Meeting        62 hrs 28 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   5.77 %
-AI Coding      29 hrs 3 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.69 %
-Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.64 %
+Coding         1,325 hrs 27 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Browsing       788 hrs 14 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.37 %
+Meeting        62 hrs 28 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.74 %
+AI Coding      34 hrs 26 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
+Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.63 %
 Building       0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 17/12/2026 12:15:24 UTC
+Last updated     : 18/12/2026 17:17:48 UTC
 
 ```
 <!--END_SECTION:wakastats-->
@@ -2984,3 +2984,5 @@ All projects are distributed under their respective licenses as defined per repo
 -->
 
 <sub>[[Top Home]](#hi-there-)</sub>
+
+<a id="pinned-repositories"></a>
