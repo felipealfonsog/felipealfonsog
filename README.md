@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-14 10:41:59Z
 Played at (local)         : 2026-12-14 07:41:59 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 93:46:52
+Time since play           : 101:39:51
 Gap from previous play    : 67:01:19
 ------------------------------------------------------------
 Previous song             : Morphine — Have a Lucky Day
@@ -1436,33 +1436,33 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 2
-Unique tracks             : 2
-Unique artists            : 2
+Observed events           : 1
+Unique tracks             : 1
+Unique artists            : 1
 Replay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%
 Artist diversity          : ██████████████████  100.0%
 Dominant artist           : Chris Yerinides & the Rough Edges
-Dominant artist share     : █████████░░░░░░░░░  50.0%
-Artist switch ratio       : ██████████████████  100.0%
-Longest artist streak     : Morphine × 1
+Dominant artist share     : ██████████████████  100.0%
+Artist switch ratio       : ░░░░░░░░░░░░░░░░░░  0.0%
+Longest artist streak     : Chris Yerinides & the Rough Edges × 1
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
 Night      00–06           : ░░░░░░░░░░░░░░░░░░    0.0%
-Morning    06–12           : █████████░░░░░░░░░   50.0%
-Afternoon  12–18           : █████████░░░░░░░░░   50.0%
+Morning    06–12           : ██████████████████  100.0%
+Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    0.0%
 Evening    18–24           : ░░░░░░░░░░░░░░░░░░    0.0%
 Dominant period           : MORNING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-12-11 15:40:40Z
+History first play (7d)   : 2026-12-14 10:41:59Z
 History last play (7d)    : 2026-12-14 10:41:59Z
-Observed time span        : 67:01:19
-Mean inter-play gap       : 67:01:19
-Median inter-play gap     : 67:01:19
-Longest inactivity gap    : 67:01:19
-Listening intensity       : 0.03 tracks/hour
+Observed time span        : 00:00:00
+Mean inter-play gap       : N/A
+Median inter-play gap     : N/A
+Longest inactivity gap    : N/A
+Listening intensity       : N/A
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
@@ -1470,11 +1470,11 @@ Local timezone            : America/Santiago
 Peak hour (24h)           : N/A
 Peak hour (7d)            : 07:00
 Heatmap (24h)             : N/A
-Heatmap (7d)              :        █    █           
+Heatmap (7d)              :        █                
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : █   █  
+Activity (Mon→Sun)        : █      
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
 Activity trend (30d)      : ▁█     ▁ ▃ ▄▃▁  ▅ █           
 Trend order               : oldest → newest
@@ -1485,7 +1485,7 @@ Mon                       :        █
 Tue                       :                         
 Wed                       :                         
 Thu                       :                         
-Fri                       :             █           
+Fri                       :                         
 Sat                       :                         
 Sun                       :                         
 Hour axis                 : 00      06      12      18     23
@@ -1499,8 +1499,8 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-11 08:28:50Z → 2026-12-18 08:28:50Z
-Tracks played (7d)        : 2
+Week window (UTC)         : 2026-12-11 16:21:50Z → 2026-12-18 16:21:50Z
+Tracks played (7d)        : 1
 Dominant artist           : Chris Yerinides & the Rough Edges
 Cadence classification    : LOW
 ------------------------------------------------------------
@@ -1508,8 +1508,8 @@ SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
 Sessions (24h)            : N/A
-Sessions (7d)             : 2
-Avg inter-play gap        : 67:01:19
+Sessions (7d)             : 1
+Avg inter-play gap        : N/A
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
@@ -1522,7 +1522,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 06:55:48
+Telemetry interval        : 07:53:00
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1530,8 +1530,8 @@ Events retained           : 974
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-14 07:41:59 -03
 Events (24h)              : 0
-Events (7d)               : 2
-Events (30d)              : 185
+Events (7d)               : 1
+Events (30d)              : 183
 Playlist contexts retained: 202
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-18 08:28:50Z
+Report generated (UTC)    : 2026-12-18 16:21:50Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
