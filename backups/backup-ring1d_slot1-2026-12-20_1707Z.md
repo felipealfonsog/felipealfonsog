@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-19_1653Z
+ snapshot_utc : 2026-12-20_1707Z
  ring_days    : 1
  slot         : 1/2
  period_hours : 12
@@ -549,7 +549,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-19T11:52:23+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-20T11:57:34+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -1361,7 +1361,7 @@ Played at (UTC)           : 2026-12-14 10:41:59Z
 Played at (local)         : 2026-12-14 07:41:59 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 123:38:18
+Time since play           : 145:55:13
 Gap from previous play    : 67:01:19
 ------------------------------------------------------------
 Previous song             : Morphine — Have a Lucky Day
@@ -1483,7 +1483,7 @@ WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : █      
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : █     ▁ ▃ ▄▃▁  ▅ █            
+Activity trend (30d)      :      ▁ ▃ ▄▃▁  ▅ █             
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1506,7 +1506,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-12 14:20:16Z → 2026-12-19 14:20:16Z
+Week window (UTC)         : 2026-12-13 12:37:12Z → 2026-12-20 12:37:12Z
 Tracks played (7d)        : 1
 Dominant artist           : Chris Yerinides & the Rough Edges
 Cadence classification    : LOW
@@ -1529,7 +1529,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 06:14:27
+Telemetry interval        : 07:19:26
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1567,7 +1567,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-19 14:20:16Z
+Report generated (UTC)    : 2026-12-20 12:37:12Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -1925,7 +1925,7 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 19 December 2026
+From: 04 December 2023 - To: 20 December 2026
 
 Total Time       : 1,089 hrs 29 mins
 Mostly coding in : Other
@@ -1936,7 +1936,7 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,140 hrs 25 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Other          1,140 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
 Bash           180 hrs 8 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.53 %
 Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.05 %
 HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.04 %
@@ -1965,11 +1965,11 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 OPERATING SYSTEMS
 -----------------
 Mac            1,464 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          761 hrs 58 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  69.94 %
+Linux          762 hrs 3 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  69.95 %
 
 EDITORS - APPS
 --------------
-Firefox        788 hrs 44 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.39 %
+Firefox        788 hrs 48 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.40 %
 VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.55 %
 Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.59 %
 Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.09 %
@@ -1998,7 +1998,7 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 CATEGORIES
 ----------
 Coding         1,325 hrs 27 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       789 hrs 47 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.49 %
+Browsing       789 hrs 52 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.50 %
 Meeting        62 hrs 28 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.73 %
 AI Coding      34 hrs 26 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
 Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.63 %
@@ -2006,7 +2006,7 @@ Building       0 secs         ○○○○○○○○○○○○○○○○�
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 19/12/2026 16:26:20 UTC
+Last updated     : 20/12/2026 16:43:14 UTC
 
 ```
 <!--END_SECTION:wakastats-->
