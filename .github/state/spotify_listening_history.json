@@ -1,8 +1,30 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-21 15:47:07Z",
+  "updated_utc": "2026-12-21 23:06:35Z",
   "events": [
+    {
+      "track": "Amira Elfeky — A Dozen Roses",
+      "artist": "Amira Elfeky",
+      "title": "A Dozen Roses",
+      "album": "A Dozen Roses",
+      "uri": "spotify:track:5zfSxKmqBSKTaZjVkvPkmA",
+      "url": "https://open.spotify.com/track/5zfSxKmqBSKTaZjVkvPkmA",
+      "artist_ids": [
+        "6Z4kwq0LOaYQW2CqudoOIk"
+      ],
+      "played_at_utc": "2026-12-21 10:07:10Z",
+      "played_at_local": "2026-12-21 07:07:10 -03",
+      "local_hour": 7,
+      "weekday": 0,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:3K1FROtbwczl5P33i8vw8d",
+      "context_url": "https://open.spotify.com/playlist/3K1FROtbwczl5P33i8vw8d",
+      "playlist_id": "3K1FROtbwczl5P33i8vw8d",
+      "playlist_name": "Felipe’s Heavy, Dark & Drenched in Sound",
+      "playlist_uri": "spotify:playlist:3K1FROtbwczl5P33i8vw8d",
+      "playlist_url": "https://open.spotify.com/playlist/3K1FROtbwczl5P33i8vw8d"
+    },
     {
       "track": "Chris Yerinides & the Rough Edges — Starting to Break",
       "artist": "Chris Yerinides & the Rough Edges",
