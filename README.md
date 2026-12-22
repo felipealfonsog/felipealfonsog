@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-21 10:07:10Z
 Played at (local)         : 2026-12-21 07:07:10 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 29:50:15
+Time since play           : 35:26:11
 Gap from previous play    : 167:25:11
 ------------------------------------------------------------
 Previous song             : Chris Yerinides & the Rough Edges — Starting to Break
@@ -1499,7 +1499,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-15 15:57:25Z → 2026-12-22 15:57:25Z
+Week window (UTC)         : 2026-12-15 21:33:21Z → 2026-12-22 21:33:21Z
 Tracks played (7d)        : 1
 Dominant artist           : Amira Elfeky
 Cadence classification    : LOW
@@ -1522,7 +1522,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 09:06:27
+Telemetry interval        : 05:35:56
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-22 15:57:25Z
+Report generated (UTC)    : 2026-12-22 21:33:21Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
