@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-21 10:07:10Z
 Played at (local)         : 2026-12-21 07:07:10 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 12:59:26
+Time since play           : 20:43:49
 Gap from previous play    : 167:25:11
 ------------------------------------------------------------
 Previous song             : Chris Yerinides & the Rough Edges — Starting to Break
@@ -1476,7 +1476,7 @@ WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : █      
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :     ▁ ▃ ▄▃▁  ▅ █              
+Activity trend (30d)      :    ▁ ▃ ▄▃▁  ▅ █               
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1499,7 +1499,7 @@ Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-14 23:06:35Z → 2026-12-21 23:06:35Z
+Week window (UTC)         : 2026-12-15 06:50:58Z → 2026-12-22 06:50:58Z
 Tracks played (7d)        : 1
 Dominant artist           : Amira Elfeky
 Cadence classification    : LOW
@@ -1519,10 +1519,10 @@ Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Chris Yerinides & the Rough Edges — Starting to Break → Amira Elfeky — A Dozen Roses
-Playback timestamp Δ      : 2026-12-14 10:41:59Z → 2026-12-21 10:07:10Z
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 07:19:29
+Telemetry interval        : 07:44:24
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-21 23:06:35Z
+Report generated (UTC)    : 2026-12-22 06:50:58Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
