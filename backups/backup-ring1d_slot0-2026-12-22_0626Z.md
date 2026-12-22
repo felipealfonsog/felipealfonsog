@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-21_0509Z
+ snapshot_utc : 2026-12-22_0626Z
  ring_days    : 1
  slot         : 0/2
  period_hours : 12
@@ -549,7 +549,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-20T21:27:06+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-22T00:23:19+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -1350,87 +1350,87 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : Chris Yerinides & the Rough Edges — Starting to Break
-Artist                    : Chris Yerinides & the Rough Edges
-Title                     : Starting to Break
-Album                     : Home No More
-Spotify URI               : spotify:track:2QR1zStCdmWMI4NGY6CYRd
-Spotify URL               : https://open.spotify.com/track/2QR1zStCdmWMI4NGY6CYRd
+Track                     : Amira Elfeky — A Dozen Roses
+Artist                    : Amira Elfeky
+Title                     : A Dozen Roses
+Album                     : A Dozen Roses
+Spotify URI               : spotify:track:5zfSxKmqBSKTaZjVkvPkmA
+Spotify URL               : https://open.spotify.com/track/5zfSxKmqBSKTaZjVkvPkmA
 ------------------------------------------------------------
-Played at (UTC)           : 2026-12-14 10:41:59Z
-Played at (local)         : 2026-12-14 07:41:59 -03
+Played at (UTC)           : 2026-12-21 10:07:10Z
+Played at (local)         : 2026-12-21 07:07:10 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 156:59:31
-Gap from previous play    : 67:01:19
+Time since play           : 12:59:26
+Gap from previous play    : 167:25:11
 ------------------------------------------------------------
-Previous song             : Morphine — Have a Lucky Day
+Previous song             : Chris Yerinides & the Rough Edges — Starting to Break
 Same artist as previous   : NO
 Same track as previous    : NO
 Track plays (retained)    : 1
-Artist plays (retained)   : 2
+Artist plays (retained)   : 1
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
-Previous track #2         : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
-Previous track #3         : Morphine — The Only One | 2026-12-07 21:10:29 -03
-Previous track #4         : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
-Previous track #5         : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
-Previous track #6         : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
-Previous track #7         : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
-Previous track #8         : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
-Previous track #9         : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
-Previous track #10        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
-Previous track #11        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
-Previous track #12        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
-Previous track #13        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
-Previous track #14        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
-Previous track #15        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
-Previous track #16        : Morphine — Yes | 2026-12-07 19:32:31 -03
-Previous track #17        : Morphine — Whisper | 2026-12-07 19:30:30 -03
-Previous track #18        : Morphine — Radar | 2026-12-07 19:27:01 -03
-Previous track #19        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
-Previous track #20        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
-Previous track #21        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
-Previous track #22        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
-Previous track #23        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
-Previous track #24        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
-Previous track #25        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
-Previous track #26        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
-Previous track #27        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
-Previous track #28        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
-Previous track #29        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
-Previous track #30        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
-Previous track #31        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
-Previous track #32        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
-Previous track #33        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03
-Previous track #34        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03
-Previous track #35        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03
-Previous track #36        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:29:53 -03
-Previous track #37        : Soundgarden — Pretty Noose | 2026-12-05 19:57:15 -03
-Previous track #38        : Silverchair — Israel's Son | 2026-12-05 19:07:02 -03
-Previous track #39        : Silverchair — Pure Massacre | 2026-12-05 19:03:13 -03
-Previous track #40        : Silverchair — Faultline | 2026-12-05 19:01:21 -03
+Previous track #1         : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03
+Previous track #2         : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
+Previous track #3         : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
+Previous track #4         : Morphine — The Only One | 2026-12-07 21:10:29 -03
+Previous track #5         : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
+Previous track #6         : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
+Previous track #7         : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
+Previous track #8         : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
+Previous track #9         : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
+Previous track #10        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
+Previous track #11        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
+Previous track #12        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
+Previous track #13        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
+Previous track #14        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
+Previous track #15        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
+Previous track #16        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
+Previous track #17        : Morphine — Yes | 2026-12-07 19:32:31 -03
+Previous track #18        : Morphine — Whisper | 2026-12-07 19:30:30 -03
+Previous track #19        : Morphine — Radar | 2026-12-07 19:27:01 -03
+Previous track #20        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
+Previous track #21        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
+Previous track #22        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
+Previous track #23        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
+Previous track #24        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
+Previous track #25        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
+Previous track #26        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
+Previous track #27        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
+Previous track #28        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
+Previous track #29        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
+Previous track #30        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
+Previous track #31        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
+Previous track #32        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
+Previous track #33        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
+Previous track #34        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03
+Previous track #35        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03
+Previous track #36        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03
+Previous track #37        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:29:53 -03
+Previous track #38        : Soundgarden — Pretty Noose | 2026-12-05 19:57:15 -03
+Previous track #39        : Silverchair — Israel's Son | 2026-12-05 19:07:02 -03
+Previous track #40        : Silverchair — Pure Massacre | 2026-12-05 19:03:13 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
-Last playlist             : Homeland (TV Series) Jazz Collection
-Context observed (local)  : 2026-12-07 14:56:50 -03
-Track observed in context : Forward Jazz Series — Homeland
-Spotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi
-Spotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi
+Last playlist             : Felipe’s Heavy, Dark & Drenched in Sound
+Context observed (local)  : 2026-12-21 07:07:10 -03
+Track observed in context : Amira Elfeky — A Dozen Roses
+Spotify playlist URI      : spotify:playlist:3K1FROtbwczl5P33i8vw8d
+Spotify playlist URL      : https://open.spotify.com/playlist/3K1FROtbwczl5P33i8vw8d
 ------------------------------------------------------------
-Previous playlist #1      : Ibiza Sonica | 2026-11-28 09:57:52 -03
-Previous playlist #2      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03
-Previous playlist #3      : N/A | 2026-11-20 16:18:30 -03
-Previous playlist #4      : Calming Sleep Music  | 2026-11-20 13:17:41 -03
-Previous playlist #5      : N/A | 2026-11-20 13:17:11 -03
-Previous playlist #6      : Calming Sleep Music  | 2026-11-19 03:25:31 -03
-Previous playlist #7      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03
-Previous playlist #8      : N/A | 2026-10-22 06:23:12 -03
-Previous playlist #9      : Homeland (TV Series) Jazz Collection | 2026-10-21 13:07:48 -03
+Previous playlist #1      : Homeland (TV Series) Jazz Collection | 2026-12-07 14:56:50 -03
+Previous playlist #2      : Ibiza Sonica | 2026-11-28 09:57:52 -03
+Previous playlist #3      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03
+Previous playlist #4      : N/A | 2026-11-20 16:18:30 -03
+Previous playlist #5      : Calming Sleep Music  | 2026-11-20 13:17:41 -03
+Previous playlist #6      : N/A | 2026-11-20 13:17:11 -03
+Previous playlist #7      : Calming Sleep Music  | 2026-11-19 03:25:31 -03
+Previous playlist #8      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03
+Previous playlist #9      : N/A | 2026-10-22 06:23:12 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYBACK CONTEXT
 ------------------------------------------------------------
@@ -1448,10 +1448,10 @@ Unique tracks             : 1
 Unique artists            : 1
 Replay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%
 Artist diversity          : ██████████████████  100.0%
-Dominant artist           : Chris Yerinides & the Rough Edges
+Dominant artist           : Amira Elfeky
 Dominant artist share     : ██████████████████  100.0%
 Artist switch ratio       : ░░░░░░░░░░░░░░░░░░  0.0%
-Longest artist streak     : Chris Yerinides & the Rough Edges × 1
+Longest artist streak     : Amira Elfeky × 1
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
@@ -1463,8 +1463,8 @@ Dominant period           : MORNING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-12-14 10:41:59Z
-History last play (7d)    : 2026-12-14 10:41:59Z
+History first play (7d)   : 2026-12-21 10:07:10Z
+History last play (7d)    : 2026-12-21 10:07:10Z
 Observed time span        : 00:00:00
 Mean inter-play gap       : N/A
 Median inter-play gap     : N/A
@@ -1474,16 +1474,16 @@ Listening intensity       : N/A
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : N/A
+Peak hour (24h)           : 07:00
 Peak hour (7d)            : 07:00
-Heatmap (24h)             : N/A
+Heatmap (24h)             :        █                
 Heatmap (7d)              :        █                
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : █      
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :      ▁ ▃ ▄▃▁  ▅ █             
+Activity trend (30d)      :     ▁ ▃ ▄▃▁  ▅ █              
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1499,47 +1499,47 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 0
-Dominant artist           : N/A
-Listening pattern         : No activity
-Daily activity status     : NONE
+Tracks played (last 24h)  : 1
+Dominant artist           : Amira Elfeky
+Listening pattern         : Light activity
+Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-13 23:41:29Z → 2026-12-20 23:41:29Z
+Week window (UTC)         : 2026-12-14 23:06:35Z → 2026-12-21 23:06:35Z
 Tracks played (7d)        : 1
-Dominant artist           : Chris Yerinides & the Rough Edges
+Dominant artist           : Amira Elfeky
 Cadence classification    : LOW
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : N/A
+Sessions (24h)            : 1
 Sessions (7d)             : 1
 Avg inter-play gap        : N/A
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : N/A
-Top genres (7d)           : grunge(1) | post-grunge(1)
+Top genres (24h)          : shoegaze(1)
+Top genres (7d)           : shoegaze(1)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : NO CHANGE
-Playback timestamp Δ      : NO CHANGE
+Track transition          : Chris Yerinides & the Rough Edges — Starting to Break → Amira Elfeky — A Dozen Roses
+Playback timestamp Δ      : 2026-12-14 10:41:59Z → 2026-12-21 10:07:10Z
 State transition          : NO CHANGE
-Telemetry interval        : 05:05:32
+Telemetry interval        : 07:19:29
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 974
+Events retained           : 975
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-12-14 07:41:59 -03
-Events (24h)              : 0
+Newest retained event     : 2026-12-21 07:07:10 -03
+Events (24h)              : 1
 Events (7d)               : 1
-Events (30d)              : 118
-Playlist contexts retained: 202
+Events (30d)              : 116
+Playlist contexts retained: 203
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
 ------------------------------------------------------------
@@ -1567,7 +1567,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-20 23:41:29Z
+Report generated (UTC)    : 2026-12-21 23:06:35Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -1925,7 +1925,7 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 20 December 2026
+From: 04 December 2023 - To: 21 December 2026
 
 Total Time       : 1,089 hrs 29 mins
 Mostly coding in : Other
@@ -2006,7 +2006,7 @@ Building       0 secs         ○○○○○○○○○○○○○○○○�
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 21/12/2026 03:43:22 UTC
+Last updated     : 22/12/2026 06:04:54 UTC
 
 ```
 <!--END_SECTION:wakastats-->
