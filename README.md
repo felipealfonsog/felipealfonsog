@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-21 10:07:10Z
 Played at (local)         : 2026-12-21 07:07:10 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 20:43:49
+Time since play           : 29:50:15
 Gap from previous play    : 167:25:11
 ------------------------------------------------------------
 Previous song             : Chris Yerinides & the Rough Edges — Starting to Break
@@ -1467,9 +1467,9 @@ Listening intensity       : N/A
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 07:00
+Peak hour (24h)           : N/A
 Peak hour (7d)            : 07:00
-Heatmap (24h)             :        █                
+Heatmap (24h)             : N/A
 Heatmap (7d)              :        █                
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
@@ -1492,14 +1492,14 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 1
-Dominant artist           : Amira Elfeky
-Listening pattern         : Light activity
-Daily activity status     : LOW
+Tracks played (last 24h)  : 0
+Dominant artist           : N/A
+Listening pattern         : No activity
+Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-15 06:50:58Z → 2026-12-22 06:50:58Z
+Week window (UTC)         : 2026-12-15 15:57:25Z → 2026-12-22 15:57:25Z
 Tracks played (7d)        : 1
 Dominant artist           : Amira Elfeky
 Cadence classification    : LOW
@@ -1507,13 +1507,13 @@ Cadence classification    : LOW
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 1
+Sessions (24h)            : N/A
 Sessions (7d)             : 1
 Avg inter-play gap        : N/A
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : shoegaze(1)
+Top genres (24h)          : N/A
 Top genres (7d)           : shoegaze(1)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
@@ -1522,16 +1522,16 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 07:44:24
+Telemetry interval        : 09:06:27
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 975
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-21 07:07:10 -03
-Events (24h)              : 1
+Events (24h)              : 0
 Events (7d)               : 1
-Events (30d)              : 116
+Events (30d)              : 114
 Playlist contexts retained: 203
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-22 06:50:58Z
+Report generated (UTC)    : 2026-12-22 15:57:25Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
