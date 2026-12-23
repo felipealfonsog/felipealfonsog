@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-22_0626Z
+ snapshot_utc : 2026-12-23_0545Z
  ring_days    : 1
  slot         : 0/2
  period_hours : 12
@@ -549,7 +549,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-22T00:23:19+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-22T22:55:59+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -1361,7 +1361,7 @@ Played at (UTC)           : 2026-12-21 10:07:10Z
 Played at (local)         : 2026-12-21 07:07:10 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 12:59:26
+Time since play           : 40:28:10
 Gap from previous play    : 167:25:11
 ------------------------------------------------------------
 Previous song             : Chris Yerinides & the Rough Edges — Starting to Break
@@ -1474,16 +1474,16 @@ Listening intensity       : N/A
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 07:00
+Peak hour (24h)           : N/A
 Peak hour (7d)            : 07:00
-Heatmap (24h)             :        █                
+Heatmap (24h)             : N/A
 Heatmap (7d)              :        █                
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : █      
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :     ▁ ▃ ▄▃▁  ▅ █              
+Activity trend (30d)      :    ▁ ▃ ▄▃▁  ▅ █               
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1499,14 +1499,14 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 1
-Dominant artist           : Amira Elfeky
-Listening pattern         : Light activity
-Daily activity status     : LOW
+Tracks played (last 24h)  : 0
+Dominant artist           : N/A
+Listening pattern         : No activity
+Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-14 23:06:35Z → 2026-12-21 23:06:35Z
+Week window (UTC)         : 2026-12-16 02:35:19Z → 2026-12-23 02:35:19Z
 Tracks played (7d)        : 1
 Dominant artist           : Amira Elfeky
 Cadence classification    : LOW
@@ -1514,31 +1514,31 @@ Cadence classification    : LOW
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 1
+Sessions (24h)            : N/A
 Sessions (7d)             : 1
 Avg inter-play gap        : N/A
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : shoegaze(1)
+Top genres (24h)          : N/A
 Top genres (7d)           : shoegaze(1)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Chris Yerinides & the Rough Edges — Starting to Break → Amira Elfeky — A Dozen Roses
-Playback timestamp Δ      : 2026-12-14 10:41:59Z → 2026-12-21 10:07:10Z
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 07:19:29
+Telemetry interval        : 05:01:59
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 975
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-21 07:07:10 -03
-Events (24h)              : 1
+Events (24h)              : 0
 Events (7d)               : 1
-Events (30d)              : 116
+Events (30d)              : 114
 Playlist contexts retained: 203
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1567,7 +1567,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-21 23:06:35Z
+Report generated (UTC)    : 2026-12-23 02:35:19Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -1925,9 +1925,9 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 21 December 2026
+From: 04 December 2023 - To: 22 December 2026
 
-Total Time       : 1,089 hrs 29 mins
+Total Time       : 1,089 hrs 32 mins
 Mostly coding in : Other
 Daily average    : 58 mins
 Best day         : 2026-11-26 — 21 hrs 27 mins
@@ -1936,8 +1936,8 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,140 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Bash           180 hrs 8 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.53 %
+Other          1,143 hrs 25 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Bash           180 hrs 11 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.54 %
 Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.05 %
 HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.04 %
 PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.03 %
@@ -1965,12 +1965,12 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 OPERATING SYSTEMS
 -----------------
 Mac            1,464 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          762 hrs 3 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  69.95 %
+Linux          765 hrs 2 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.22 %
 
 EDITORS - APPS
 --------------
-Firefox        788 hrs 48 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.40 %
-VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.55 %
+Firefox        791 hrs 47 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.67 %
+VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.54 %
 Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.59 %
 Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.09 %
 Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.01 %
@@ -1998,7 +1998,7 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 CATEGORIES
 ----------
 Coding         1,325 hrs 27 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       789 hrs 52 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.50 %
+Browsing       792 hrs 51 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.77 %
 Meeting        62 hrs 28 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.73 %
 AI Coding      34 hrs 26 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
 Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.63 %
@@ -2006,7 +2006,7 @@ Building       0 secs         ○○○○○○○○○○○○○○○○�
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 22/12/2026 06:04:54 UTC
+Last updated     : 23/12/2026 04:33:40 UTC
 
 ```
 <!--END_SECTION:wakastats-->
