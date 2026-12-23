@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-21 10:07:10Z
 Played at (local)         : 2026-12-21 07:07:10 -03
 Local hour                : 07:00
 Daypart                   : MORNING
-Time since play           : 40:28:10
+Time since play           : 49:31:11
 Gap from previous play    : 167:25:11
 ------------------------------------------------------------
 Previous song             : Chris Yerinides & the Rough Edges — Starting to Break
@@ -1476,7 +1476,7 @@ WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : █      
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :    ▁ ▃ ▄▃▁  ▅ █               
+Activity trend (30d)      :   ▁ ▃ ▄▃▁  ▅ █                
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1499,7 +1499,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-16 02:35:19Z → 2026-12-23 02:35:19Z
+Week window (UTC)         : 2026-12-16 11:38:21Z → 2026-12-23 11:38:21Z
 Tracks played (7d)        : 1
 Dominant artist           : Amira Elfeky
 Cadence classification    : LOW
@@ -1522,7 +1522,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 05:01:59
+Telemetry interval        : 09:03:02
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-23 02:35:19Z
+Report generated (UTC)    : 2026-12-23 11:38:21Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
