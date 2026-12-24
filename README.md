@@ -2799,8 +2799,8 @@ xBUna8GGMn+3tz12so2TE8OaUWiiVLBZcrc=
   🧬 C · Shell · Nix  •  ⭐ 3
 
 ### 🆕 Latest OSS Projects
-- [vybint-lang](https://github.com/felipealfonsog/vybint-lang): VYBINT — an experimental AI-native, general-purpose programming language for vibe coding, combining human intent, formal semantics and AI-assisted software synthesis.
-  🧬 Python  •  ⭐ 0
+- [vybint-lang](https://github.com/felipealfonsog/vybint-lang): Official VYBINT repository — an AI-native, general-purpose programming language designed for vibe coding, combining explicit human intent, deterministic semantics and verifiable AI-assisted software synthesis.
+  🧬 Python  •  ⭐ 1
 - [AegisIntel](https://github.com/felipealfonsog/AegisIntel): AegisIntel - Defensive threat intelligence platform that aggregates, normalizes, and correlates indicators of compromise (IOCs) to produce actionable insights.
   🧬 Python · Shell · Batchfile  •  ⭐ 1
 - [intelforge](https://github.com/felipealfonsog/intelforge): Defensive CTI pipeline built in Perl. IntelForge is a Perl-first, CLI-driven defensive cyber threat intelligence (CTI) pipeline that ingests public sources, extracts and normalizes indicators, applies lightweight rules and scoring, and produces auditable artifacts (JSONL + reports).
