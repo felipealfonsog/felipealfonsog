@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-23 12:10:45Z
 Played at (local)         : 2026-12-23 09:10:45 -03
 Local hour                : 09:00
 Daypart                   : MORNING
-Time since play           : 06:57:28
+Time since play           : 12:18:56
 Gap from previous play    : 00:04:36
 ------------------------------------------------------------
 Previous song             : Tomasz Stanko Quintet — Terminal 7
@@ -1499,7 +1499,7 @@ Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-16 19:08:13Z → 2026-12-23 19:08:13Z
+Week window (UTC)         : 2026-12-17 00:29:40Z → 2026-12-24 00:29:40Z
 Tracks played (7d)        : 3
 Dominant artist           : Tomasz Stanko Quartet
 Cadence classification    : LOW
@@ -1519,10 +1519,10 @@ Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Amira Elfeky — A Dozen Roses → Tomasz Stanko Quartet — Trista
-Playback timestamp Δ      : 2026-12-21 10:07:10Z → 2026-12-23 12:10:45Z
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 07:29:52
+Telemetry interval        : 05:21:28
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-23 19:08:13Z
+Report generated (UTC)    : 2026-12-24 00:29:40Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
