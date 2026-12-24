@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-23_1854Z
+ snapshot_utc : 2026-12-24_1836Z
  ring_days    : 1
  slot         : 1/2
  period_hours : 12
@@ -549,7 +549,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-23T13:34:05+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-24T13:40:20+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -1350,87 +1350,87 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : Amira Elfeky — A Dozen Roses
-Artist                    : Amira Elfeky
-Title                     : A Dozen Roses
-Album                     : A Dozen Roses
-Spotify URI               : spotify:track:5zfSxKmqBSKTaZjVkvPkmA
-Spotify URL               : https://open.spotify.com/track/5zfSxKmqBSKTaZjVkvPkmA
+Track                     : Tomasz Stanko Quartet — Trista
+Artist                    : Tomasz Stanko Quartet
+Title                     : Trista
+Album                     : Lontano
+Spotify URI               : spotify:track:4371532zjTS1Llm2ZBxyEn
+Spotify URL               : https://open.spotify.com/track/4371532zjTS1Llm2ZBxyEn
 ------------------------------------------------------------
-Played at (UTC)           : 2026-12-21 10:07:10Z
-Played at (local)         : 2026-12-21 07:07:10 -03
-Local hour                : 07:00
+Played at (UTC)           : 2026-12-23 12:10:45Z
+Played at (local)         : 2026-12-23 09:10:45 -03
+Local hour                : 09:00
 Daypart                   : MORNING
-Time since play           : 49:31:11
-Gap from previous play    : 167:25:11
+Time since play           : 29:09:58
+Gap from previous play    : 00:04:36
 ------------------------------------------------------------
-Previous song             : Chris Yerinides & the Rough Edges — Starting to Break
+Previous song             : Tomasz Stanko Quintet — Terminal 7
 Same artist as previous   : NO
 Same track as previous    : NO
-Track plays (retained)    : 1
-Artist plays (retained)   : 1
+Track plays (retained)    : 14
+Artist plays (retained)   : 14
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03
-Previous track #2         : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
-Previous track #3         : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
-Previous track #4         : Morphine — The Only One | 2026-12-07 21:10:29 -03
-Previous track #5         : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
-Previous track #6         : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
-Previous track #7         : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
-Previous track #8         : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
-Previous track #9         : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
-Previous track #10        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
-Previous track #11        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
-Previous track #12        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
-Previous track #13        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
-Previous track #14        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
-Previous track #15        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
-Previous track #16        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
-Previous track #17        : Morphine — Yes | 2026-12-07 19:32:31 -03
-Previous track #18        : Morphine — Whisper | 2026-12-07 19:30:30 -03
-Previous track #19        : Morphine — Radar | 2026-12-07 19:27:01 -03
-Previous track #20        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
-Previous track #21        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
-Previous track #22        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
-Previous track #23        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
-Previous track #24        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
-Previous track #25        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
-Previous track #26        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
-Previous track #27        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
-Previous track #28        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
-Previous track #29        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
-Previous track #30        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
-Previous track #31        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
-Previous track #32        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
-Previous track #33        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
-Previous track #34        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03
-Previous track #35        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03
-Previous track #36        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03
-Previous track #37        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:29:53 -03
-Previous track #38        : Soundgarden — Pretty Noose | 2026-12-05 19:57:15 -03
-Previous track #39        : Silverchair — Israel's Son | 2026-12-05 19:07:02 -03
-Previous track #40        : Silverchair — Pure Massacre | 2026-12-05 19:03:13 -03
+Previous track #1         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03
+Previous track #2         : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03
+Previous track #3         : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03
+Previous track #4         : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
+Previous track #5         : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
+Previous track #6         : Morphine — The Only One | 2026-12-07 21:10:29 -03
+Previous track #7         : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
+Previous track #8         : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
+Previous track #9         : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
+Previous track #10        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
+Previous track #11        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
+Previous track #12        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
+Previous track #13        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
+Previous track #14        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
+Previous track #15        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
+Previous track #16        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
+Previous track #17        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
+Previous track #18        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
+Previous track #19        : Morphine — Yes | 2026-12-07 19:32:31 -03
+Previous track #20        : Morphine — Whisper | 2026-12-07 19:30:30 -03
+Previous track #21        : Morphine — Radar | 2026-12-07 19:27:01 -03
+Previous track #22        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
+Previous track #23        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
+Previous track #24        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
+Previous track #25        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
+Previous track #26        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
+Previous track #27        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
+Previous track #28        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
+Previous track #29        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
+Previous track #30        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
+Previous track #31        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
+Previous track #32        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
+Previous track #33        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
+Previous track #34        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
+Previous track #35        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
+Previous track #36        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03
+Previous track #37        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03
+Previous track #38        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03
+Previous track #39        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:29:53 -03
+Previous track #40        : Soundgarden — Pretty Noose | 2026-12-05 19:57:15 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
-Last playlist             : Felipe’s Heavy, Dark & Drenched in Sound
-Context observed (local)  : 2026-12-21 07:07:10 -03
-Track observed in context : Amira Elfeky — A Dozen Roses
-Spotify playlist URI      : spotify:playlist:3K1FROtbwczl5P33i8vw8d
-Spotify playlist URL      : https://open.spotify.com/playlist/3K1FROtbwczl5P33i8vw8d
+Last playlist             : Homeland (TV Series) Jazz Collection
+Context observed (local)  : 2026-12-23 09:10:45 -03
+Track observed in context : Tomasz Stanko Quartet — Trista
+Spotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi
+Spotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi
 ------------------------------------------------------------
-Previous playlist #1      : Homeland (TV Series) Jazz Collection | 2026-12-07 14:56:50 -03
-Previous playlist #2      : Ibiza Sonica | 2026-11-28 09:57:52 -03
-Previous playlist #3      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03
-Previous playlist #4      : N/A | 2026-11-20 16:18:30 -03
-Previous playlist #5      : Calming Sleep Music  | 2026-11-20 13:17:41 -03
-Previous playlist #6      : N/A | 2026-11-20 13:17:11 -03
-Previous playlist #7      : Calming Sleep Music  | 2026-11-19 03:25:31 -03
-Previous playlist #8      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03
-Previous playlist #9      : N/A | 2026-10-22 06:23:12 -03
+Previous playlist #1      : Felipe’s Heavy, Dark & Drenched in Sound | 2026-12-21 07:07:10 -03
+Previous playlist #2      : Homeland (TV Series) Jazz Collection | 2026-12-07 14:56:50 -03
+Previous playlist #3      : Ibiza Sonica | 2026-11-28 09:57:52 -03
+Previous playlist #4      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03
+Previous playlist #5      : N/A | 2026-11-20 16:18:30 -03
+Previous playlist #6      : Calming Sleep Music  | 2026-11-20 13:17:41 -03
+Previous playlist #7      : N/A | 2026-11-20 13:17:11 -03
+Previous playlist #8      : Calming Sleep Music  | 2026-11-19 03:25:31 -03
+Previous playlist #9      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYBACK CONTEXT
 ------------------------------------------------------------
@@ -1443,14 +1443,14 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 1
-Unique tracks             : 1
-Unique artists            : 1
+Observed events           : 3
+Unique tracks             : 3
+Unique artists            : 3
 Replay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%
 Artist diversity          : ██████████████████  100.0%
-Dominant artist           : Amira Elfeky
-Dominant artist share     : ██████████████████  100.0%
-Artist switch ratio       : ░░░░░░░░░░░░░░░░░░  0.0%
+Dominant artist           : Tomasz Stanko Quartet
+Dominant artist share     : ██████░░░░░░░░░░░░  33.3%
+Artist switch ratio       : ██████████████████  100.0%
 Longest artist streak     : Amira Elfeky × 1
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
@@ -1464,33 +1464,33 @@ Dominant period           : MORNING
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
 History first play (7d)   : 2026-12-21 10:07:10Z
-History last play (7d)    : 2026-12-21 10:07:10Z
-Observed time span        : 00:00:00
-Mean inter-play gap       : N/A
-Median inter-play gap     : N/A
-Longest inactivity gap    : N/A
-Listening intensity       : N/A
+History last play (7d)    : 2026-12-23 12:10:45Z
+Observed time span        : 50:03:35
+Mean inter-play gap       : 25:01:48
+Median inter-play gap     : 25:01:48
+Longest inactivity gap    : 49:58:59
+Listening intensity       : 0.06 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
 Peak hour (24h)           : N/A
-Peak hour (7d)            : 07:00
+Peak hour (7d)            : 09:00
 Heatmap (24h)             : N/A
-Heatmap (7d)              :        █                
+Heatmap (7d)              :        ▄ █              
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : █      
+Activity (Mon→Sun)        : ▄ █    
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :   ▁ ▃ ▄▃▁  ▅ █                
+Activity trend (30d)      :  ▁ ▃ ▄▃▁  ▅ █                 
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
 Mon                       :        █                
 Tue                       :                         
-Wed                       :                         
+Wed                       :          █              
 Thu                       :                         
 Fri                       :                         
 Sat                       :                         
@@ -1506,22 +1506,22 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-16 11:38:21Z → 2026-12-23 11:38:21Z
-Tracks played (7d)        : 1
-Dominant artist           : Amira Elfeky
+Week window (UTC)         : 2026-12-17 17:20:42Z → 2026-12-24 17:20:42Z
+Tracks played (7d)        : 3
+Dominant artist           : Tomasz Stanko Quartet
 Cadence classification    : LOW
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
 Sessions (24h)            : N/A
-Sessions (7d)             : 1
-Avg inter-play gap        : N/A
+Sessions (7d)             : 2
+Avg inter-play gap        : 25:01:48
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
 Top genres (24h)          : N/A
-Top genres (7d)           : shoegaze(1)
+Top genres (7d)           : ambient jazz(2) | free jazz(2) | jazz(2) | shoegaze(1)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
@@ -1529,17 +1529,17 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 09:03:02
+Telemetry interval        : 08:21:23
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 975
+Events retained           : 977
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-12-21 07:07:10 -03
+Newest retained event     : 2026-12-23 09:10:45 -03
 Events (24h)              : 0
-Events (7d)               : 1
-Events (30d)              : 114
-Playlist contexts retained: 203
+Events (7d)               : 3
+Events (30d)              : 115
+Playlist contexts retained: 205
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
 ------------------------------------------------------------
@@ -1567,7 +1567,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-23 11:38:21Z
+Report generated (UTC)    : 2026-12-24 17:20:42Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -1925,7 +1925,7 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 23 December 2026
+From: 04 December 2023 - To: 24 December 2026
 
 Total Time       : 1,089 hrs 32 mins
 Mostly coding in : Other
@@ -1936,8 +1936,8 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,143 hrs 25 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Bash           180 hrs 11 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.54 %
+Other          1,144 hrs 52 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Bash           180 hrs 12 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.54 %
 Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.05 %
 HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.04 %
 PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.03 %
@@ -1965,11 +1965,11 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 OPERATING SYSTEMS
 -----------------
 Mac            1,464 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          765 hrs 2 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.22 %
+Linux          766 hrs 30 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.35 %
 
 EDITORS - APPS
 --------------
-Firefox        791 hrs 47 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.67 %
+Firefox        793 hrs 15 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.81 %
 VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.54 %
 Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.59 %
 Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.09 %
@@ -1998,7 +1998,7 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 CATEGORIES
 ----------
 Coding         1,325 hrs 27 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       792 hrs 51 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.77 %
+Browsing       794 hrs 19 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.90 %
 Meeting        62 hrs 28 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.73 %
 AI Coding      34 hrs 26 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
 Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.63 %
@@ -2006,7 +2006,7 @@ Building       0 secs         ○○○○○○○○○○○○○○○○�
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 23/12/2026 12:59:39 UTC
+Last updated     : 24/12/2026 13:07:35 UTC
 
 ```
 <!--END_SECTION:wakastats-->
