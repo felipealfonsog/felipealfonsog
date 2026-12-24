@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-23 12:10:45Z
 Played at (local)         : 2026-12-23 09:10:45 -03
 Local hour                : 09:00
 Daypart                   : MORNING
-Time since play           : 20:48:36
+Time since play           : 29:09:58
 Gap from previous play    : 00:04:36
 ------------------------------------------------------------
 Previous song             : Tomasz Stanko Quintet — Terminal 7
@@ -1467,9 +1467,9 @@ Listening intensity       : 0.06 tracks/hour
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 09:00
+Peak hour (24h)           : N/A
 Peak hour (7d)            : 09:00
-Heatmap (24h)             :          █              
+Heatmap (24h)             : N/A
 Heatmap (7d)              :        ▄ █              
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
@@ -1492,14 +1492,14 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 2
-Dominant artist           : Tomasz Stanko Quartet
-Listening pattern         : Light activity
-Daily activity status     : LOW
+Tracks played (last 24h)  : 0
+Dominant artist           : N/A
+Listening pattern         : No activity
+Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-17 08:59:20Z → 2026-12-24 08:59:20Z
+Week window (UTC)         : 2026-12-17 17:20:42Z → 2026-12-24 17:20:42Z
 Tracks played (7d)        : 3
 Dominant artist           : Tomasz Stanko Quartet
 Cadence classification    : LOW
@@ -1507,13 +1507,13 @@ Cadence classification    : LOW
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 1
+Sessions (24h)            : N/A
 Sessions (7d)             : 2
 Avg inter-play gap        : 25:01:48
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : ambient jazz(2) | free jazz(2) | jazz(2)
+Top genres (24h)          : N/A
 Top genres (7d)           : ambient jazz(2) | free jazz(2) | jazz(2) | shoegaze(1)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
@@ -1522,14 +1522,14 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 08:29:41
+Telemetry interval        : 08:21:23
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 977
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-23 09:10:45 -03
-Events (24h)              : 2
+Events (24h)              : 0
 Events (7d)               : 3
 Events (30d)              : 115
 Playlist contexts retained: 205
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-24 08:59:20Z
+Report generated (UTC)    : 2026-12-24 17:20:42Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
