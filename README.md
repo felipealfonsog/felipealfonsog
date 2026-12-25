@@ -1354,7 +1354,7 @@ Played at (UTC)           : 2026-12-23 12:10:45Z
 Played at (local)         : 2026-12-23 09:10:45 -03
 Local hour                : 09:00
 Daypart                   : MORNING
-Time since play           : 51:38:49
+Time since play           : 57:12:12
 Gap from previous play    : 00:04:36
 ------------------------------------------------------------
 Previous song             : Tomasz Stanko Quintet — Terminal 7
@@ -1499,7 +1499,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-18 15:49:33Z → 2026-12-25 15:49:33Z
+Week window (UTC)         : 2026-12-18 21:22:57Z → 2026-12-25 21:22:57Z
 Tracks played (7d)        : 3
 Dominant artist           : Tomasz Stanko Quartet
 Cadence classification    : LOW
@@ -1522,7 +1522,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 09:23:10
+Telemetry interval        : 05:33:24
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1560,7 +1560,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-25 15:49:33Z
+Report generated (UTC)    : 2026-12-25 21:22:57Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
