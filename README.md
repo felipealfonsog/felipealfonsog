@@ -1918,9 +1918,9 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 24 December 2026
+From: 04 December 2023 - To: 25 December 2026
 
-Total Time       : 1,089 hrs 32 mins
+Total Time       : 1,089 hrs 57 mins
 Mostly coding in : Other
 Daily average    : 58 mins
 Best day         : 2026-11-26 — 21 hrs 27 mins
@@ -1929,13 +1929,13 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,144 hrs 52 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Bash           180 hrs 12 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.54 %
+Other          1,145 hrs 7 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Bash           180 hrs 36 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.57 %
 Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.05 %
-HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.04 %
-PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.03 %
+HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.03 %
+PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.02 %
 Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.42 %
-C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.02 %
+C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.01 %
 JavaScript     40 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.76 %
 Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.71 %
 C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.67 %
@@ -1958,14 +1958,14 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 OPERATING SYSTEMS
 -----------------
 Mac            1,464 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          766 hrs 30 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.35 %
+Linux          767 hrs 9 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.38 %
 
 EDITORS - APPS
 --------------
-Firefox        793 hrs 15 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.81 %
-VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.54 %
-Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.59 %
-Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.09 %
+Firefox        793 hrs 54 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.84 %
+VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.52 %
+Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.58 %
+Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.08 %
 Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.01 %
 ‎WhatsApp      51 hrs 33 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.73 %
 Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.13 %
@@ -1979,7 +1979,7 @@ Notes          12 hrs 59 mins ○○○○○○○○○○○○○○○○�
 Codex Vscode   12 hrs 26 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.14 %
 TextMate       12 hrs 10 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
 Preview        6 hrs 29 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.60 %
-Antigravity    6 hrs 16 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.58 %
+Antigravity    6 hrs 16 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.57 %
 Zoom           5 hrs 30 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
 Skim           4 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.37 %
 TorBrowser     3 hrs 23 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.31 %
@@ -1991,7 +1991,7 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 CATEGORIES
 ----------
 Coding         1,325 hrs 27 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       794 hrs 19 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.90 %
+Browsing       794 hrs 58 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.94 %
 Meeting        62 hrs 28 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.73 %
 AI Coding      34 hrs 26 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
 Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.63 %
@@ -1999,7 +1999,7 @@ Building       0 secs         ○○○○○○○○○○○○○○○○�
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 25/12/2026 04:21:23 UTC
+Last updated     : 25/12/2026 12:57:45 UTC
 
 ```
 <!--END_SECTION:wakastats-->
