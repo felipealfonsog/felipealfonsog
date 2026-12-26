@@ -192,7 +192,7 @@ CLI_LABEL_LAST_UPDATE = "last_update"
 # Show the last actual network attempt separately from the data timestamp.
 CLI_SHOW_LAST_ATTEMPT = True
 
-# Small standalone line below the CLI, outside the code fence.
+# Discreet standalone line at the end of the CLI, inside the code fence.
 # True = display last successful data synchronization; False = hide the footer.
 CLI_SHOW_LAST_SUCCESSFUL_SYNC_FOOTER = True
 CLI_LAST_SUCCESSFUL_SYNC_FOOTER_LABEL = "Last successful synchronization"

@@ -453,7 +453,7 @@ def render_cli_sync_footer(snapshot: dict[str, Any]) -> str:
     )
     label = getattr(config, "CLI_LAST_SUCCESSFUL_SYNC_FOOTER_LABEL",
                     "Last successful synchronization")
-    return f"<sub>{html_escape(label)}: <strong>{html_escape(human_date)}</strong></sub>"
+    return f"# {label}: {human_date}"
 
 
 def render_cli_block(snapshot: dict[str, Any]) -> str:
@@ -483,12 +483,13 @@ def render_cli_block(snapshot: dict[str, Any]) -> str:
     if len(lines) <= 4:
         lines.append(config.CLI_EMPTY_MESSAGE)
 
-    lines.append("```")
-
     footer = render_cli_sync_footer(snapshot)
     if footer:
-        lines.extend(["", footer])
+        if lines[-1] != "":
+            lines.append("")
+        lines.append(footer)
 
+    lines.append("```")
     return "\n".join(lines)
 
 
