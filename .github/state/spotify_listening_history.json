@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-26 17:44:31Z",
+  "updated_utc": "2026-12-26 22:02:54Z",
   "events": [
+    {
+      "track": "Morphine — Cocoon",
+      "artist": "Morphine",
+      "title": "Cocoon",
+      "album": "Cocoon",
+      "uri": "spotify:track:1pf9jX7Gp4917jQ1FA04by",
+      "url": "https://open.spotify.com/track/1pf9jX7Gp4917jQ1FA04by",
+      "artist_ids": [
+        "3QgSmABpItIdj908ek80n5"
+      ],
+      "played_at_utc": "2026-12-26 00:25:05Z",
+      "played_at_local": "2026-12-25 21:25:05 -03",
+      "local_hour": 21,
+      "weekday": 4,
+      "context_type": "album",
+      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
+      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
+    },
     {
       "track": "Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008",
       "artist": "Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath",
