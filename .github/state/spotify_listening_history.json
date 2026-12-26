@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-25 21:22:57Z",
+  "updated_utc": "2026-12-26 02:25:38Z",
   "events": [
+    {
+      "track": "Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008",
+      "artist": "Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath",
+      "title": "Airegin - RVG Remastered 2008",
+      "album": "Bags' Groove (Rudy Van Gelder 2008 Remaster)",
+      "uri": "spotify:track:6KvK5mvFIx4JjfVU0gjl7j",
+      "url": "https://open.spotify.com/track/6KvK5mvFIx4JjfVU0gjl7j",
+      "artist_ids": [
+        "0kbYTNQb4Pb1rPbbaF0pT4",
+        "1VEzN9lxvG6KPR3QQGsebR",
+        "5ZATfKurLqflrBhv2FLht5",
+        "7xwlN7fhoOwNgDmRTwYZOa",
+        "0vKbTTNdtagd8xiERj6Szb"
+      ],
+      "played_at_utc": "2026-12-23 12:12:45Z",
+      "played_at_local": "2026-12-23 09:12:45 -03",
+      "local_hour": 9,
+      "weekday": 2,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
     {
       "track": "Tomasz Stanko Quartet — Trista",
       "artist": "Tomasz Stanko Quartet",
