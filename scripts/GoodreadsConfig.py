@@ -15,7 +15,7 @@ LAST_RENDER_PATH = DATA_DIR / "GoodreadsLastRender.json"
 # NETWORK
 # ============================================================
 REQUEST_TIMEOUT = 20
-USER_AGENT = "Mozilla/5.0 (compatible; GoodreadsTelemetry/15.2; +https://github.com/felipealfonsog)"
+USER_AGENT = "Mozilla/5.0 (compatible; GoodreadsTelemetry/15.3; +https://github.com/felipealfonsog)"
 
 
 # ============================================================
@@ -25,6 +25,17 @@ USER_AGENT = "Mozilla/5.0 (compatible; GoodreadsTelemetry/15.2; +https://github.
 # snapshot (or import an official CSV locally with GoodreadsSync.py --csv).
 # Set True only if Goodreads restores its RSS endpoint.
 GOODREADS_RSS_ENABLED = False
+
+# Primary automatic source: the public, official Goodreads Custom Widget.
+# Each shelf uses a separate widget ID and URL; no credentials are required.
+# Set False to use RSS (if explicitly enabled above) or the saved snapshot.
+GOODREADS_WIDGET_ENABLED = True
+GOODREADS_WIDGET_URL_TEMPLATE = "https://www.goodreads.com/review/custom_widget/{user_id}.{title}"
+GOODREADS_WIDGET_TITLE_PREFIX = "Felipe's bookshelf"
+GOODREADS_WIDGET_SORT_READING = "date_added"
+GOODREADS_WIDGET_SORT_WANT = "date_added"
+GOODREADS_WIDGET_SORT_READ = "date_read"
+GOODREADS_WIDGET_MAX_RESPONSE_BYTES = 2_000_000
 
 GOODREADS_USER_ID = "10606567"
 GOODREADS_RSS_URL_TEMPLATE = (

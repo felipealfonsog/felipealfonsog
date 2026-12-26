@@ -392,6 +392,10 @@ def render_cli_section(section: dict[str, Any], section_name: str, label: str) -
         if getattr(config, "CLI_SHOW_SECTION_LIMIT", True):
             header_parts.append(f"limit={limit}")
 
+        if section.get("fetch_mode") == "cache":
+            header_parts.append("mode=cache")
+            if section.get("last_successful_sync"):
+                header_parts.append(f"sync={section['last_successful_sync']}")
         lines.append(" ".join(header_parts))
 
     if not books:
