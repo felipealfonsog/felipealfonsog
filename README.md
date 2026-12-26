@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-23 12:12:45Z
 Played at (local)         : 2026-12-23 09:12:45 -03
 Local hour                : 09:00
 Daypart                   : MORNING
-Time since play           : 62:12:54
+Time since play           : 70:52:50
 Gap from previous play    : 00:02:00
 ------------------------------------------------------------
 Previous song             : Tomasz Stanko Quartet — Trista
@@ -1481,7 +1481,7 @@ WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : ▃ █    
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▁ ▃ ▄▃▁  ▅ █               ▁  
+Activity trend (30d)      :  ▃ ▄▃▁  ▅ █               ▁   
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1504,7 +1504,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-19 02:25:38Z → 2026-12-26 02:25:38Z
+Week window (UTC)         : 2026-12-19 11:05:34Z → 2026-12-26 11:05:34Z
 Tracks played (7d)        : 4
 Dominant artist           : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath
 Cadence classification    : LOW
@@ -1524,10 +1524,10 @@ Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Tomasz Stanko Quartet — Trista → Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008
-Playback timestamp Δ      : 2026-12-23 12:10:45Z → 2026-12-23 12:12:45Z
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 05:02:42
+Telemetry interval        : 08:39:57
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-26 02:25:38Z
+Report generated (UTC)    : 2026-12-26 11:05:34Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
