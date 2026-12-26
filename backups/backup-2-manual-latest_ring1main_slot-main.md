@@ -545,132 +545,133 @@ ICONOS INICIALES INLINE SVG1
 <!-- GOODREADS:CLI_START -->
 ```text
 # Goodreads Telemetry
-# Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-26T05:39:17+00:00 | source=goodreads_rss
+# Structured Goodreads shelf telemetry with validated snapshot continuity.
+# status=ok | mode=network | sync=2026-12-26T07:46:46+00:00 | last_update=2026-12-26T07:46:46+00:00 | last_attempt=2026-12-26T07:46:46+00:00 | source=goodreads_widget
 
 [currently_reading] shelf=currently-reading books=30 limit=30
-01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
-02. Seneca's Letters from a Stoic — Seneca
-03. Jaime Galté: El más grande médium de nuestra historia...maestro espiritual más allá del tiempo (Spanish Edition) — Sergio Salinas Cañas
-04. The Conspiracy Against the Human Race: A Contrivance of Horror — Thomas Ligotti
-05. Del inconveniente de haber nacido — Emil M. Cioran
-06. El ser y el tiempo — Martin Heidegger
-07. Critique of Pure Reason — Immanuel Kant
-08. Libro del desasosiego — Fernando Pessoa
-09. Las partículas elementales — Michel Houellebecq
-10. Casos reales — Yasmina Reza
-11. Pensamientos (Spanish Edition) — Blaise Pascal
-12. Silogismos da amargura (Portuguese Edition) — Emil M. Cioran
-13. Gulliver's Travels — Jonathan Swift
-14. El mundo como voluntad y representación (Vol. 1) (Spanish Edition) — Arthur Schopenhauer
+01. Proyecto Hail Mary — Andy Weir
+02. Shobogenzo: the Arhat — Dōgen
+03. Shobogenzo “Genjokoan” - Spanish edition — dogen kigen
+04. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
+05. Seneca's Letters from a Stoic — Seneca
+06. Del inconveniente de haber nacido — Emil M. Cioran
+07. Libro del desasosiego — Fernando Pessoa
+08. Las partículas elementales — Michel Houellebecq
+09. Casos reales — Yasmina Reza
+10. Pensamientos — Blaise Pascal
+11. Silogismos da amargura — Emil M. Cioran
+12. Gulliver's Travels — Jonathan Swift
+13. The Conspiracy Against the Human Race: A Contrivance of Horror — Thomas Ligotti
+14. El mundo como voluntad y representación (Vol. 1) — Arthur Schopenhauer
 15. Ética a Nicómaco — Aristotle
-16. El mito de Sísifo — Albert Camus
-17. Sobre la Brevedad de la Vida - Sobre la Felicidad: Séneca (Colección Filosofia) (Spanish Edition) — Seneca
-18. SOBRE LA BREVEDAD DE LA VIDA (Spanish Edition) — Lucio Séneca
-19. Más allá del bien y del mal: Edición enriquecida. (Spanish Edition) — Friedrich Nietzsche
-20. Human, All Too Human — Friedrich Nietzsche
+16. Sobre la Brevedad de la Vida - Sobre la Felicidad: Séneca (Colección Filosofia) — Seneca
+17. SOBRE LA BREVEDAD DE LA VIDA — Lucio Séneca
+18. El ser y el tiempo — Martin Heidegger
+19. El mito de Sísifo — Albert Camus
+20. Sobre la brevedad de la vida, el ocio y la felicidad — Seneca
 21. La Ética a Nicómaco de Aristóteles — Vicente Hernández Pedrero
-22. Sobre la brevedad de la vida, el ocio y la felicidad — Seneca
-23. An Introduction to Zen Buddhism — D.T. Suzuki
-24. Shobogenzo "Zazengi"- English edition — dogen kigen
-25. Zen Essentials: Exploring Rinzai and Soto Traditions: 2 Books in One: Rinzai Zen for Beginners: Mindfulness, Koans, and the Art of Simplicity, Soto Zen for Beginners: Timeless Teachings for Modern... — Jeri Takimoto
-26. The Simulation Hypothesis: An MIT Computer Scientist Shows Why AI, Quantum Physics, and Eastern Mystics All Agree We Are in a Video Game — Rizwan Virk
-27. The Simulated Multiverse: An MIT Computer Scientist Explores Parallel Universes, The Simulation Hypothesis, Quantum Computing and the Mandela Effect — Rizwan Virk
-28. Lectura rápida: Cómo leer un libro al día con más retención que nunca — Peter Hollins
-29. The Autobiography of a Yogi — Paramahansa Yogananda
-30. PAYBACK: A CIA Assassin Thriller of Betrayal and Revenge (COREY PEARSON- CIA SPYMASTER SERIES 3) — Robert Morton
+22. An Introduction to Zen Buddhism — D.T. Suzuki
+23. Zen Essentials: Exploring Rinzai and Soto Traditions: 2 Books in One: Rinzai Zen for Beginners: Mindfulness, Koans, and the Art of Simplicity, Soto Zen for Beginners: Timeless Teachings for Modern... — Jeri Takimoto
+24. Jaime Galté: El más grande médium de nuestra historia...maestro espiritual más allá del tiempo — Sergio Salinas Cañas
+25. The Simulation Hypothesis: An MIT Computer Scientist Shows Why AI, Quantum Physics, and Eastern Mystics All Agree We Are in a Video Game — Rizwan Virk
+26. The Simulated Multiverse: An MIT Computer Scientist Explores Parallel Universes, The Simulation Hypothesis, Quantum Computing and the Mandela Effect — Rizwan Virk
+27. Lectura rápida: Cómo leer un libro al día con más retención que nunca — Peter Hollins
+28. The Autobiography of a Yogi — Paramahansa Yogananda
+29. PAYBACK: A CIA Assassin Thriller of Betrayal and Revenge — Robert Morton
+30. Leviathan — Thomas Hobbes
 
 [want_to_read] shelf=to-read books=30 limit=30
 01. The Stranger — Albert Camus
-02. Bolívar según Chávez: ensayo de una tendencia (Spanish Edition) — Gilberto Aranda
-03. GABRIELA MISTRAL Y SU DESCONOCIDA HISTORIA ESPIRITUAL (Spanish Edition) — Sergio Salinas Cañas
+02. Bolívar según Chávez: ensayo de una tendencia — Gilberto Aranda
+03. GABRIELA MISTRAL Y SU DESCONOCIDA HISTORIA ESPIRITUAL — Sergio Salinas Cañas
 04. Spiritual Activism: Leadership as service — Alastair McIntosh
 05. Next-Gen Coders — Katie Cunningham
 06. Creative Journal Writing: The Art and Heart of Reflection — Stephanie Dowrick
-07. Dune (Dune, #1) — Frank Herbert
+07. Dune — Frank Herbert
 08. Born a Crime: Stories from a South African Childhood — Trevor Noah
 09. Einstein: His Life and Universe — Walter Isaacson
 10. A Flicker in the Dark — Stacy Willingham
 11. Unbroken: A World War II Story of Survival, Resilience and Redemption — Laura Hillenbrand
 12. The Particle at the End of the Universe: How the Hunt for the Higgs Boson Leads Us to the Edge of a New World — Sean Carroll
 13. The History of Jazz — Ted Gioia
-14. An Introduction to Genetic Algorithms (Complex Adaptive Systems) — Melanie Mitchell
+14. An Introduction to Genetic Algorithms — Melanie Mitchell
 15. The Art of Computer Programming, Volume 4, Fascicle 0: Introduction to Combinatorial Algorithms and Boolean Functions — Donald Ervin Knuth
 16. Gödel, Escher, Bach: An Eternal Golden Braid — Suha Lkharita
-17. Eckhart Tolle Lessons: Learn to Access The Power of Now (The Power of Now, Eckhart Tolle) — Quick Reads
-18. Summary and Analysis of Waking Up: A Guide to Spirituality without Religion By Sam Harris — Acesprint
+17. Eckhart Tolle Lessons: Learn to Access The Power of Now — Quick Reads
+18. Summary of Digital Minimalism Cal Newport - Choosing a Focused Life in a Noisy World — DMPublishers
 19. Summary of “Why Buddhism is True” by Robert Wright — QuickRead
-20. Summary of Digital Minimalism Cal Newport - Choosing a Focused Life in a Noisy World — DMPublishers
+20. Summary and Analysis of Waking Up: A Guide to Spirituality without Religion By Sam Harris — Acesprint
 21. Stay True — Hua Hsu
 22. The Mountain Is You: Transforming Self-Sabotage Into Self-Mastery — Brianna Wiest
 23. The Courage to Be Disliked: How to Free Yourself, Change Your Life and Achieve Real Happiness — Ichiro Kishimi
-24. Machine Learning for Absolute Beginners: A Plain English Introduction (Third Edition) (Learn Machine Learning for Beginners) — Oliver Theobald
+24. Machine Learning for Absolute Beginners: A Plain English Introduction (Third Edition) — Oliver Theobald
 25. Essentialism: The Disciplined Pursuit of Less - The Two-Million-Copy Bestseller — Greg McKeown
 26. Database Internals: A deep-dive into how distributed data systems work — Alex Petrov
 27. Anxiety Rx: A New Prescription for Anxiety Relief from the Doctor Who Created It — Russell Kennedy
-28. Les Traités et le poème: traduit et présenté par Gwendoline Jarczyk et Pierre-Jean Labarrière (French Edition) — Meister Eckhart
+28. Les Traités et le poème: traduit et présenté par Gwendoline Jarczyk et Pierre-Jean Labarrière — Meister Eckhart
 29. No Rules Rules: Netflix and the Culture of Reinvention — Reed Hastings
 30. Deep Work: Rules for Focused Success in a Distracted World — Cal Newport
 
 [recent_read] shelf=read books=50 limit=50
-01. Programming Perl — Tom Christiansen
-02. Human, All-Too-Human by Friedrich Nietzsche — Friedrich Nietzsche
-03. A New Earth: Awakening to Your Life's Purpose — Eckhart Tolle
-04. Programming Perl (3rd Edition) — Larry Wall
-05. Mala onda — Alberto Fuguet
-06. Old Path White Clouds: Walking in the Footsteps of the Buddha — Thich Nhat Hanh
-07. Freedom from the Known — J. Krishnamurti
-08. In My Father's Den — Maurice Gee
-09. The Poetry of Pablo Neruda — Pablo Neruda
-10. Scenes from Provincial Life: Boyhood, Youth, Summertime — J.M. Coetzee
-11. Cujo — Stephen King
-12. On Writing — Ernest Hemingway
-13. Más Allá de la Tristeza: Entendiendo y Superando la Depresión (Spanish Edition) — Victor Chavez
-14. PROYECTOS WEB: Espanol, Manual Users, Manuales Users (Spanish Edition) — Mariano Makedonsky
-15. PHP and MySQL for Dynamic Web Sites: Visual QuickPro Guide — Larry Ullman
-16. Ajax Web 2.0: Espanol, Manual Users, Manuales Users (Spanish Edition) — Francisco Minera
-17. Ebano — Ryszard Kapuściński
-18. MARY LAVELLE — Kate O'Brien
-19. Nosotras que nos queremos tanto — Marcela Serrano
-20. Donde mueren los valientes — Hernán Rivera Letelier
-21. Linear Algebra and Its Applications — Gilbert Strang
-22. Waking Up: A Guide to Spirituality Without Religion By Sam Harris - Book Summary: BOOK SUMMARY by GetFlashNotes — BOOK SUMMARY by GetFlashNotes
-23. Estadística Descriptiva e Inferencial - Esquemas de Teoría y Problemas Resueltos (Spanish Edition) — Mercedes Orus Lacort
-24. Elementos de estadística descriptiva — Miguel Gómez Barrantes
-25. Programacion En C/c++java Y Uml. El Precio Es En Dolares — IGNACIO ZAHONERO MARTINEZ LUIS JOYANES AGUILAR
-26. Calculus — Purcell Rigdon Varberg
-27. CONVERSACIONES CON EL DEMONIO — Carl Goldberg
-28. The Way to Freedom: Core Teachings of Tibetan Buddhism — Dalai Lama XIV
-29. La vida, un enigma — Daisaku Ikeda
-30. The Count of Monte Cristo — Alexandre Dumas
-31. LECTURA SUPERDOTADA X2: Ejercicios de lectura veloz para un aprendizaje acelerado (Nivel) — Sociedad Celestial
-32. LECTURA SUPERDOTADA 2: Ejercicios de lectura veloz para un aprendizaje acelerado — Heavenly Society
-33. LECTURA SUPERDOTADA: Ejercicios de lectura veloz para un rápido aprendisaje (Nivel nº 1) — Heavenly Society
-34. Awaken the Giant Within: How to Take Immediate Control of Your Mental, Emotional, Physical and Financial Destiny! — Anthony Robbins
-35. Walking Meditation: Easy Steps to Mindfulness — Thich Nhat Hanh
-36. The Silva Mind Control Method — José Silva
-37. Flow: The Psychology of Optimal Experience — Mihály Csíkszentmihályi
-38. De Sapos a Principes — Richard Bandler
-39. SUMMARY: The Structure of Scientific Revolutions (UNOFFICIAL SUMMARY: Lesson from Thomas S. Kuhn) — Powerful Insights
-40. The Definitive Book of Body Language: The Hidden Meaning Behind People's Gestures and Expressions — Allan Pease
-41. Psychology: The Science of Mind and Behaviour — Richard Gross
-42. Evil: Inside Human Violence and Cruelty — Roy F. Baumeister
-43. Manipulation: The Dark Side of Human Nature, Mind Games, and Psychopathology — Joshua Coopers
-44. The Angry Smile: The Psychology of Passive-Aggressive Behavior in Families, Schools, and Workplaces — Nicholas James Long
-45. Understanding Psychology — Robert S. Feldman
-46. Becoming — Michelle Obama
-47. Emotional Intelligence: Why It Can Matter More Than IQ — Daniel Goleman
-48. Steve Jobs by Walter Isaacson (2011-10-24) — Walter Isaacson
-49. Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy — Cathy O'Neil
-50. The Code Book: The Science of Secrecy from Ancient Egypt to Quantum Cryptography — Simon Singh
+01. Shobogenzo "Zazengi"- English edition — dogen kigen
+02. Flow: The Psychology of Optimal Experience — Mihály Csíkszentmihályi
+03. Waking Up: A Guide to Spirituality Without Religion By Sam Harris - Book Summary: BOOK SUMMARY by GetFlashNotes — BOOK SUMMARY by GetFlashNotes
+04. The Structure of Scientific Revolutions — Thomas S. Kuhn
+05. Meditations on First Philosophy: Rene Descartes — René Descartes
+06. The War of Art — Steven Pressfield
+07. What the Buddha Taught — Walpola Rahula
+08. Writing Fiction: The Practical Guide from New York's Acclaimed Creative Writing School — Alexander Steele
+09. Así Habló Zaratustra: obra filosófica alemana clásica — Friedrich Nietzsche
+10. American Desperado: My Life--From Mafia Soldier to Cocaine Cowboy to Secret Government Asset — Jon Roberts
+11. El libro de Steve Jobs — Brent Schlender
+12. Dare: The New Way to End Anxiety and Stop Panic Attacks Fast — Barry McDonagh
+13. Mentiras fundamentales de la Iglesia católica — Pepe Rodríguez
+14. Understanding Power: The Indispensable Chomsky — Noam Chomsky
+15. The Zen Path Through Depression — Philip Martin
+16. In My Father's Den — Maurice Gee
+17. Waiting for the Barbarians — J.M. Coetzee
+18. Old Path White Clouds: Walking in the Footsteps of the Buddha — Thich Nhat Hanh
+19. Kitchen Confidential: Adventures in the Culinary Underbelly — Anthony Bourdain
+20. Boyhood — J.M. Coetzee
+21. Freedom from the Known — J. Krishnamurti
+22. Youth — J.M. Coetzee
+23. The Power of Now: A Guide to Spiritual Enlightenment — Eckhart Tolle
+24. The Way to Freedom: Core Teachings of Tibetan Buddhism — Dalai Lama XIV
+25. El fantasista — Hernán Rivera Letelier
+26. El príncipe — Niccolò Machiavelli
+27. Hypnotic Writing: How to Seduce and Persuade Customers with Only Your Words — Joe Vitale
+28. Ebano — Ryszard Kapuściński
+29. El túnel — Ernesto Sabato
+30. Walking Meditation — Thich Nhat Hanh
+31. Las meditaciones de Marco Aurelio — Marcus Aurelius
+32. PHP and MySQL for Dynamic Web Sites: Visual QuickPro Guide — Larry Ullman
+33. On Writing — Ernest Hemingway
+34. Papelucho: Historiador — Marcela Paz
+35. La tregua — Mario Benedetti
+36. Being Digital — Nicholas Negroponte
+37. The Mist — Stephen King
+38. Putas asesinas — Roberto Bolaño
+39. Halcones de la noche — Roberto Ampuero
+40. De Sapos a Principes — Richard Bandler
+41. The Denial of Death — Ernest Becker
+42. PHP for the World Wide Web — Larry Ullman
+43. 1984 — George Orwell
+44. The Upanishads — Anonymous
+45. Linear Algebra and Its Applications — Gilbert Strang
+46. The Silva Mind Control Method — José Silva
+47. A House in the Country — José Donoso
+48. The Definitive Book of Body Language: The Hidden Meaning Behind People's Gestures and Expressions — Allan Pease
+49. The Count of Monte Cristo — Alexandre Dumas
+50. The Lost Keys of Freemasonry — Manly P. Hall
 
+# Last successful synchronization: 2026-12-26 — 07:46:46 UTC
 ```
 <!-- GOODREADS:CLI_END -->
 
 
 <!-- 
-<sub><sub><strong>Note</strong> — *Goodreads Reading Intelligence — operational-style telemetry layer generated from <a href="https://www.goodreads.com/">Goodreads</a> shelf ingestion, RSS parsing, structured normalization, and resilient snapshot validation.</sub><br>
-<sub>Book entries, metadata fields, cover extraction, and cache continuity markers are updated automatically every 3 hours through GitHub Actions, retaining the last valid snapshot if the upstream source becomes unavailable or returns invalid data.</sub>
+<sub><sub><strong>Note</strong> — *Goodreads Reading Intelligence — operational-style telemetry layer generated from <a href="https://www.goodreads.com/">Goodreads</a> shelf data, structured normalization, and resilient snapshot validation.</sub><br>
+<sub>GitHub Actions refreshes shelf data every 6 hours using the public Goodreads Custom Widget, replacing retired RSS feeds. Each shelf retains its last valid snapshot if its source fails or returns invalid data.</sub>
 
 [![Goodreads Widget](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml/badge.svg)](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml)
 -->
@@ -681,8 +682,8 @@ ICONOS INICIALES INLINE SVG1
 
 
 > [!NOTE]
-> <sub>*Goodreads Reading Intelligence — operational-style telemetry layer generated from <a href="https://www.goodreads.com/">Goodreads</a> shelf ingestion, RSS parsing, structured normalization, and resilient snapshot validation.</sub><br>
-> <sub>Book entries, metadata fields, cover extraction, and cache continuity markers are updated automatically every 3 hours through GitHub Actions, retaining the last valid snapshot if the upstream source becomes unavailable or returns invalid data.</sub>
+> <sub>*Goodreads Reading Intelligence — operational-style telemetry layer generated from <a href="https://www.goodreads.com/">Goodreads</a> shelf data, structured normalization, and resilient snapshot validation.</sub><br>
+> <sub>GitHub Actions refreshes shelf data every 6 hours using the public Goodreads Custom Widget, replacing retired RSS feeds. Each shelf retains its last valid snapshot if its source fails or returns invalid data.</sub>
 
 [![Goodreads Widget](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml/badge.svg)](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml) 
 
