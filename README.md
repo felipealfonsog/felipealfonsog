@@ -664,7 +664,7 @@ ICONOS INICIALES INLINE SVG1
 49. The Count of Monte Cristo — Alexandre Dumas
 50. The Lost Keys of Freemasonry — Manly P. Hall
 
-# Last successful synchronization: 26 December 2026 — 07:46:46 UTC
+# Last successful synchronization: 2026-12-26 — 07:46:46 UTC
 ```
 <!-- GOODREADS:CLI_END -->
 

@@ -445,12 +445,7 @@ def render_cli_sync_footer(snapshot: dict[str, Any]) -> str:
     except ValueError:
         return ""
 
-    months = ("January", "February", "March", "April", "May", "June",
-              "July", "August", "September", "October", "November", "December")
-    human_date = (
-        f"{timestamp.day:02d} {months[timestamp.month - 1]} {timestamp.year}"
-        f" — {timestamp:%H:%M:%S} UTC"
-    )
+    human_date = f"{timestamp:%Y-%m-%d} — {timestamp:%H:%M:%S} UTC"
     label = getattr(config, "CLI_LAST_SUCCESSFUL_SYNC_FOOTER_LABEL",
                     "Last successful synchronization")
     return f"# {label}: {human_date}"
