@@ -531,7 +531,7 @@ ICONOS INICIALES INLINE SVG1
 <a id="goodreads"></a>
 
 <details open>
-<summary><strong>📚 GOODREADS READING DATA</strong> — updated automatically at regular intervals • shelf telemetry active • last valid snapshot retained on source failure.*</summary>
+<summary><strong>📚 GOODREADS READING DATA</strong> — cached reading snapshot • shelf telemetry active • Goodreads RSS retired.*</summary>
 
 <br>
 
@@ -545,8 +545,8 @@ ICONOS INICIALES INLINE SVG1
 <!-- GOODREADS:CLI_START -->
 ```text
 # Goodreads Telemetry
-# Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-26T05:39:17+00:00 | source=goodreads_rss
+# Structured Goodreads shelf telemetry with validated snapshot continuity.
+# status=rss_retired_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-10-27T17:55:20+00:00 | last_attempt=2026-12-26T05:39:17+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -669,8 +669,8 @@ ICONOS INICIALES INLINE SVG1
 
 
 <!-- 
-<sub><sub><strong>Note</strong> — *Goodreads Reading Intelligence — operational-style telemetry layer generated from <a href="https://www.goodreads.com/">Goodreads</a> shelf ingestion, RSS parsing, structured normalization, and resilient snapshot validation.</sub><br>
-<sub>Book entries, metadata fields, cover extraction, and cache continuity markers are updated automatically every 3 hours through GitHub Actions, retaining the last valid snapshot if the upstream source becomes unavailable or returns invalid data.</sub>
+<sub><sub><strong>Note</strong> — *Goodreads Reading Intelligence — operational-style telemetry layer generated from <a href="https://www.goodreads.com/">Goodreads</a> shelf data, structured normalization, and resilient snapshot validation.</sub><br>
+<sub>GitHub Actions checks the preserved reading snapshot every 6 hours. Goodreads retired its RSS feeds in October 2026; live shelf updates are unavailable. The last valid data remains visible and can be refreshed from an official Goodreads CSV export.</sub>
 
 [![Goodreads Widget](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml/badge.svg)](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml)
 -->
@@ -681,8 +681,8 @@ ICONOS INICIALES INLINE SVG1
 
 
 > [!NOTE]
-> <sub>*Goodreads Reading Intelligence — operational-style telemetry layer generated from <a href="https://www.goodreads.com/">Goodreads</a> shelf ingestion, RSS parsing, structured normalization, and resilient snapshot validation.</sub><br>
-> <sub>Book entries, metadata fields, cover extraction, and cache continuity markers are updated automatically every 3 hours through GitHub Actions, retaining the last valid snapshot if the upstream source becomes unavailable or returns invalid data.</sub>
+> <sub>*Goodreads Reading Intelligence — operational-style telemetry layer generated from <a href="https://www.goodreads.com/">Goodreads</a> shelf data, structured normalization, and resilient snapshot validation.</sub><br>
+> <sub>GitHub Actions checks the preserved reading snapshot every 6 hours. Goodreads retired its RSS feeds in October 2026; live shelf updates are unavailable. The last valid data remains visible and can be refreshed from an official Goodreads CSV export.</sub>
 
 [![Goodreads Widget](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml/badge.svg)](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml) 
 

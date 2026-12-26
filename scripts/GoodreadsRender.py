@@ -49,15 +49,9 @@ def resolve_section_limit_from_snapshot(section: dict[str, Any], fallback_name: 
 def build_last_update_utc(snapshot: dict[str, Any]) -> str:
     meta = snapshot.get("meta", {})
 
-    attempted = str(meta.get("last_attempted_sync", "")).strip()
-    if attempted:
-        return attempted
-
+    # This is the last actual data acquisition/import, not a failed retry.
     successful = str(meta.get("last_successful_sync", "")).strip()
-    if successful:
-        return successful
-
-    return utc_now_iso()
+    return successful or "unknown"
 
 
 def build_visual_footer_meta_line(snapshot: dict[str, Any]) -> str:
@@ -94,6 +88,11 @@ def build_cli_meta_line(snapshot: dict[str, Any]) -> str:
 
     if getattr(config, "SHOW_LAST_UPDATE", True):
         parts.append(f"{config.CLI_LABEL_LAST_UPDATE}={build_last_update_utc(snapshot)}")
+
+    if getattr(config, "CLI_SHOW_LAST_ATTEMPT", True):
+        attempted = str(meta.get("last_attempted_sync", "")).strip()
+        if attempted:
+            parts.append(f"last_attempt={attempted}")
 
     if getattr(config, "SHOW_SOURCE", True):
         parts.append(f"source={meta.get('source', '')}")
@@ -481,6 +480,13 @@ def write_render_metadata(
         }
     }
 
+    # Do not commit a new timestamp for an identical cached render.
+    previous = read_json(config.LAST_RENDER_PATH) or {}
+    old_meta = previous.get("meta", {})
+    stable_keys = ("render_mode", "rendered_visual", "rendered_cli", "snapshot_hash")
+    if not readme_changed and all(old_meta.get(key) == payload["meta"][key] for key in stable_keys):
+        return
+
     write_json(
         config.LAST_RENDER_PATH,
         payload,
@@ -538,6 +544,19 @@ def main() -> int:
     snapshot = read_json(config.CACHE_PATH)
     if snapshot is None:
         snapshot = build_empty_snapshot()
+
+    # Reapply current display toggles and limits even in offline/cache mode.
+    for section_id, enabled, limit in (
+        ("currently_reading", config.SHOW_CURRENTLY_READING_SECTION, config.CURRENTLY_READING_LIMIT),
+        ("want_to_read", config.SHOW_WANT_TO_READ_SECTION, config.WANT_TO_READ_LIMIT),
+        ("recent_read", config.SHOW_RECENT_READ_SECTION, config.RECENT_READ_LIMIT),
+    ):
+        section = snapshot.get("sections", {}).get(section_id)
+        if isinstance(section, dict):
+            section["enabled"] = enabled
+            section["limit"] = config.GLOBAL_SECTION_LIMIT if config.USE_GLOBAL_SECTION_LIMIT else limit
+            section["books"] = section.get("books", [])[:max(0, section["limit"])]
+            section["item_count"] = len(section["books"])
 
     readme = read_text(config.README_PATH)
 

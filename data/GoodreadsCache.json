@@ -1,11 +1,11 @@
 {
   "meta": {
     "source": "goodreads_rss",
-    "status": "source_unavailable_using_cache",
+    "status": "rss_retired_using_cache",
     "fetch_mode": "cache",
     "last_attempted_sync": "2026-12-26T05:39:17+00:00",
     "last_successful_sync": "2026-10-27T17:55:20+00:00",
-    "error_message": "HTTP Error 404: Not Found"
+    "error_message": "Goodreads retired RSS feeds in October 2026."
   },
   "sections": {
     "currently_reading": {

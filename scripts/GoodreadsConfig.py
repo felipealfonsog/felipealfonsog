@@ -15,12 +15,17 @@ LAST_RENDER_PATH = DATA_DIR / "GoodreadsLastRender.json"
 # NETWORK
 # ============================================================
 REQUEST_TIMEOUT = 20
-USER_AGENT = "Mozilla/5.0 (compatible; GoodreadsTelemetry/15.1; +https://github.com/felipealfonsog)"
+USER_AGENT = "Mozilla/5.0 (compatible; GoodreadsTelemetry/15.2; +https://github.com/felipealfonsog)"
 
 
 # ============================================================
 # GOODREADS SOURCE
 # ============================================================
+# Goodreads retired RSS in October 2026. Keep False to use the last valid
+# snapshot (or import an official CSV locally with GoodreadsSync.py --csv).
+# Set True only if Goodreads restores its RSS endpoint.
+GOODREADS_RSS_ENABLED = False
+
 GOODREADS_USER_ID = "10606567"
 GOODREADS_RSS_URL_TEMPLATE = (
     "https://www.goodreads.com/review/list_rss/{user_id}?shelf={shelf}"
@@ -165,7 +170,7 @@ SHOW_FETCH_MODE = True
 
 CLI_BLOCK_TITLE = "Goodreads Telemetry"
 CLI_DESCRIPTION = (
-    "Structured shelf telemetry derived from Goodreads RSS with validated caching continuity."
+    "Structured Goodreads shelf telemetry with validated snapshot continuity."
 )
 CLI_CODE_FENCE_LANGUAGE = "text"
 CLI_SHOW_LINKS_INLINE = False
@@ -173,6 +178,8 @@ CLI_BOOK_INDEX_PAD = 2
 CLI_COMPACT_META = True
 CLI_DIVIDER = True
 CLI_LABEL_LAST_UPDATE = "last_update"
+# Show the last actual network attempt separately from the data timestamp.
+CLI_SHOW_LAST_ATTEMPT = True
 CLI_MAX_TITLE_LENGTH = 0
 CLI_MAX_AUTHOR_LENGTH = 0
 CLI_SHOW_SECTION_HEADERS = True

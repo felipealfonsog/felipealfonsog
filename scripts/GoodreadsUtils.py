@@ -2,6 +2,8 @@ import hashlib
 import html
 import json
 import re
+import os
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -30,7 +32,17 @@ def read_json(path: Path) -> dict[str, Any] | None:
 
 def write_json(path: Path, data: dict[str, Any], indent: int = 2, sort_keys: bool = False) -> None:
     text = json.dumps(data, indent=indent, ensure_ascii=False, sort_keys=sort_keys) + "\n"
-    path.write_text(text, encoding="utf-8")
+    # Identical cache writes are unnecessary; replacement is atomic.
+    if path.exists() and path.read_text(encoding="utf-8") == text:
+        return
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as handle:
+            handle.write(text)
+        os.replace(tmp, path)
+    finally:
+        if os.path.exists(tmp):
+            os.unlink(tmp)
 
 
 def read_text(path: Path) -> str:
@@ -157,7 +169,7 @@ def replace_between_markers(
         re.DOTALL,
     )
     new_block = f"{start_marker}\n{replacement.rstrip()}\n{end_marker}"
-    return pattern.sub(new_block, text, count=1)
+    return pattern.sub(lambda _match: new_block, text, count=1)
 
 
 def html_escape(text: str) -> str:

@@ -1,8 +1,11 @@
+import argparse
+import csv
 import re
 import sys
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from pathlib import Path
 from typing import Any
 
 import GoodreadsConfig as config
@@ -13,6 +16,7 @@ from GoodreadsUtils import (
     strip_html_tags,
     utc_now_iso,
     validate_book,
+    validate_snapshot,
     write_json,
 )
 
@@ -244,6 +248,13 @@ def fetch_section(section_name: str, shelf: str) -> dict[str, Any]:
     url = build_rss_url(shelf)
     xml_text = http_get(url)
     parsed_items = parse_rss_items(xml_text)
+    if config.STRICT_VALIDATION:
+        unique = normalize_books(parsed_items, max(len(parsed_items), 1))
+        valid, reason = validate_snapshot(
+            parsed_items, config.MIN_VALID_BOOKS_PER_SECTION, config.MAX_DUPLICATE_RATIO
+        )
+        if not valid or len(unique) < config.MIN_VALID_BOOKS_PER_SECTION:
+            raise ValueError(f"{section_name}: {reason if not valid else 'too_few_valid_books'}")
     books = normalize_books(parsed_items, limit)
 
     return {
@@ -296,14 +307,130 @@ def build_failure_snapshot(previous_cache: dict[str, Any] | None, error_message:
     }
 
 
+def valid_cached_snapshot(snapshot: Any) -> bool:
+    if not isinstance(snapshot, dict) or not isinstance(snapshot.get("meta"), dict):
+        return False
+    sections = snapshot.get("sections")
+    if not isinstance(sections, dict):
+        return False
+    if not snapshot["meta"].get("last_successful_sync"):
+        return False
+    found = False
+    for section_def in SECTION_DEFINITIONS:
+        section = sections.get(section_def["id"])
+        if not isinstance(section, dict):
+            return False
+        books = section.get("books")
+        if not isinstance(books, list):
+            return False
+        if any(not isinstance(book, dict) or not validate_book(
+            book, allow_empty_cover=True, allow_empty_link=False, allow_empty_author=False
+        ) for book in books):
+            return False
+        found = found or bool(books)
+    return found
+
+
+def use_cached_snapshot(previous_cache: Any) -> int:
+    # No upstream request: preserve the original data/sync timestamps and books.
+    if not config.USE_CACHE_FALLBACK or not config.PRESERVE_LAST_GOOD_SNAPSHOT:
+        print("Goodreads RSS disabled; cache fallback is disabled.", file=sys.stderr)
+        return 1
+    if not valid_cached_snapshot(previous_cache):
+        print("Goodreads cache missing or invalid; leaving README unchanged.", file=sys.stderr)
+        return 1
+
+    meta = previous_cache["meta"]
+    is_csv = meta.get("source") == "goodreads_csv"
+    meta["status"] = "csv_snapshot" if is_csv else "rss_retired_using_cache"
+    meta["fetch_mode"] = "cache"
+    meta["error_message"] = "" if is_csv else "Goodreads retired RSS feeds in October 2026."
+    write_json(config.CACHE_PATH, previous_cache,
+               indent=config.JSON_INDENT, sort_keys=config.JSON_SORT_KEYS)
+    print("Goodreads: valid saved snapshot retained; no RSS request made.")
+    return 0
+
+
+def import_csv_snapshot(path: Path, previous_cache: Any) -> int:
+    """Import the official Goodreads export; never publish its raw CSV/reviews."""
+    required = {"Book Id", "Title", "Author", "Exclusive Shelf", "Date Added", "Date Read"}
+    sections = build_empty_sections_snapshot()
+    shelf_map = {section["shelf"]: key for key, section in sections.items()}
+    pending = {key: [] for key in sections}
+    old_covers = {}
+    if valid_cached_snapshot(previous_cache):
+        for section in previous_cache["sections"].values():
+            for book in section.get("books", []):
+                old_covers[(book.get("title", "").casefold(), book.get("author", "").casefold())] = book.get("cover", "")
+
+    try:
+        with path.open(encoding="utf-8-sig", newline="") as source:
+            reader = csv.DictReader(source)
+            if not required.issubset(set(reader.fieldnames or [])):
+                raise ValueError("not an official Goodreads CSV (missing required columns)")
+            for row in reader:
+                if None in row or any(row.get(column) is None for column in required):
+                    raise ValueError("malformed or truncated CSV row")
+                shelf = (row.get("Exclusive Shelf") or "").strip()
+                section_id = shelf_map.get(shelf)
+                if section_id is None:
+                    continue
+                title = sanitize_text(row["Title"])
+                author = sanitize_text(row["Author"])
+                book_id = row["Book Id"].strip()
+                if not (title and author and book_id.isdecimal()):
+                    raise ValueError(f"invalid Goodreads book in {shelf}")
+                date = (row["Date Read"] if shelf == config.RECENT_READ_SHELF else "") or row["Date Added"]
+                link = f"https://www.goodreads.com/book/show/{book_id}"
+                pending[section_id].append({
+                    "title": title, "author": author, "link": link,
+                    "cover": old_covers.get((title.casefold(), author.casefold()), ""),
+                    "summary": "", "guid": link, "pub_date": date,
+                })
+        if not any(pending.values()):
+            raise ValueError("CSV contains no supported shelf records")
+        for section_id, section in sections.items():
+            records = sorted(pending[section_id], key=lambda book: book["pub_date"], reverse=True)
+            books = normalize_books(records, section["limit"])
+            if records and not books:
+                raise ValueError(f"{section_id}: no valid books")
+            section["books"] = books
+            section["item_count"] = len(books)
+            section["source_url"] = ""
+        now = utc_now_iso()
+        snapshot = {
+            "meta": {
+                "source": "goodreads_csv", "status": "csv_snapshot",
+                "fetch_mode": "cache", "last_attempted_sync": "",
+                "last_successful_sync": now, "error_message": "",
+            },
+            "sections": sections,
+        }
+        if not valid_cached_snapshot(snapshot):
+            raise ValueError("CSV snapshot validation failed")
+        write_json(config.CACHE_PATH, snapshot, indent=config.JSON_INDENT,
+                   sort_keys=config.JSON_SORT_KEYS)
+        print("Goodreads official CSV imported successfully.")
+        return 0
+    except (OSError, csv.Error, ValueError) as exc:
+        print(f"Goodreads CSV import rejected; prior snapshot retained: {exc}", file=sys.stderr)
+        return 1
+
+
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Goodreads shelf snapshot sync")
+    parser.add_argument("--csv", type=Path, help="Import a local official Goodreads export")
+    args = parser.parse_args()
     ensure_dir(config.DATA_DIR)
+    previous_cache = read_json(config.CACHE_PATH)
+    if args.csv is not None:
+        return import_csv_snapshot(args.csv, previous_cache)
+    if not config.GOODREADS_RSS_ENABLED:
+        return use_cached_snapshot(previous_cache)
 
     if not str(config.GOODREADS_USER_ID).strip():
         print("ERROR: Goodreads user id is not configured.", file=sys.stderr)
         return 1
-
-    previous_cache = read_json(config.CACHE_PATH)
 
     try:
         sections: dict[str, Any] = {}
@@ -342,10 +469,13 @@ def main() -> int:
                 if section["item_count"] >= config.MIN_VALID_BOOKS_PER_SECTION:
                     valid_count += 1
 
-        if config.STRICT_VALIDATION and required_enabled_sections > 0 and valid_count == 0:
+        if config.STRICT_VALIDATION and required_enabled_sections > 0 and valid_count != required_enabled_sections:
+            if not valid_cached_snapshot(previous_cache):
+                print("Invalid Goodreads response and no valid cache; README retained.", file=sys.stderr)
+                return 1
             snapshot = build_failure_snapshot(
                 previous_cache,
-                "all_enabled_sections_invalid_or_empty",
+                "one_or_more_enabled_sections_invalid_or_empty",
             )
             write_json(
                 config.CACHE_PATH,
@@ -353,7 +483,7 @@ def main() -> int:
                 indent=config.JSON_INDENT,
                 sort_keys=config.JSON_SORT_KEYS,
             )
-            print("Goodreads sync fallback: all enabled sections invalid or empty.")
+            print("Goodreads sync fallback: one or more enabled sections invalid or empty.")
             return 0
 
         previous_success = ""
@@ -392,6 +522,9 @@ def main() -> int:
         ET.ParseError,
         ValueError,
     ) as exc:
+        if not valid_cached_snapshot(previous_cache):
+            print(f"Goodreads source failed, no valid cache; leaving README unchanged: {exc}", file=sys.stderr)
+            return 1
         snapshot = build_failure_snapshot(previous_cache, str(exc))
         write_json(
             config.CACHE_PATH,
