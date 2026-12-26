@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-25_1837Z
+ snapshot_utc : 2026-12-26_1735Z
  ring_days    : 1
  slot         : 1/2
  period_hours : 12
@@ -186,8 +186,12 @@ https://www.paypal.com/donate/?hosted_button_id=3DBTCL6RZ2HN8
 [<img src="https://img.shields.io/badge/WakaTime_Telemetry/Stats-000000?style=plastic&logo=wakatime&logoColor=white&labelColor=000000&color=000000&logoWidth=20" height="19"/>](#wakatime)
 [<img src="https://img.shields.io/badge/Spotify_Telemetry/Stats-1DB954?style=plastic&logo=spotify&logoColor=white&labelColor=1DB954&color=1DB954&logoWidth=20" height="19"/>](#spotify)
 [<img src="https://img.shields.io/badge/Goodreads-Reading_Profile-553B08?style=plastic&logo=goodreads&logoColor=white&labelColor=553B08&color=553B08&logoWidth=20" height="19"/>](#goodreads)
+
+<!-- 
+
 [<img src="https://img.shields.io/badge/Voyager_Telemetry_NASA%2FJPL-0B3D91?style=plastic&logo=nasa&logoColor=white&labelColor=0B3D91&color=0B3D91&logoWidth=20" height="19"/>](#voyager-telemetry)
 
+-->
 
 [<img src="https://img.shields.io/badge/Refresh_Page-0078D7?style=plastic&logo=checkmarx&logoColor=white&labelColor=0078D7&color=0078D7&logoWidth=20" height="19"/>](https://github.com/felipealfonsog?cache-bypass=1) [<img src="https://img.shields.io/badge/Email-D14836?style=plastic&logo=gmail&logoColor=white&labelColor=D14836&logoWidth=20" height="19"/>](mailto:felipe.alfonso.glz@gmail.com)
 [<img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?logo=linkedin-white&logoColor=white&labelColor=0077B5&logoWidth=20" height="19"/>](https://www.linkedin.com/in/felipealfonsog/)
@@ -548,132 +552,133 @@ ICONOS INICIALES INLINE SVG1
 <!-- GOODREADS:CLI_START -->
 ```text
 # Goodreads Telemetry
-# Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-25T13:31:09+00:00 | source=goodreads_rss
+# Structured Goodreads shelf telemetry with validated snapshot continuity.
+# status=ok | mode=network | sync=2026-12-26T12:50:16+00:00 | last_update=2026-12-26T12:50:16+00:00 | last_attempt=2026-12-26T12:50:16+00:00 | source=goodreads_widget
 
 [currently_reading] shelf=currently-reading books=30 limit=30
-01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
-02. Seneca's Letters from a Stoic — Seneca
-03. Jaime Galté: El más grande médium de nuestra historia...maestro espiritual más allá del tiempo (Spanish Edition) — Sergio Salinas Cañas
-04. The Conspiracy Against the Human Race: A Contrivance of Horror — Thomas Ligotti
-05. Del inconveniente de haber nacido — Emil M. Cioran
-06. El ser y el tiempo — Martin Heidegger
-07. Critique of Pure Reason — Immanuel Kant
-08. Libro del desasosiego — Fernando Pessoa
-09. Las partículas elementales — Michel Houellebecq
-10. Casos reales — Yasmina Reza
-11. Pensamientos (Spanish Edition) — Blaise Pascal
-12. Silogismos da amargura (Portuguese Edition) — Emil M. Cioran
-13. Gulliver's Travels — Jonathan Swift
-14. El mundo como voluntad y representación (Vol. 1) (Spanish Edition) — Arthur Schopenhauer
+01. Proyecto Hail Mary — Andy Weir
+02. Shobogenzo: the Arhat — Dōgen
+03. Shobogenzo “Genjokoan” - Spanish edition — dogen kigen
+04. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
+05. Seneca's Letters from a Stoic — Seneca
+06. Del inconveniente de haber nacido — Emil M. Cioran
+07. Libro del desasosiego — Fernando Pessoa
+08. Las partículas elementales — Michel Houellebecq
+09. Casos reales — Yasmina Reza
+10. Pensamientos — Blaise Pascal
+11. Silogismos da amargura — Emil M. Cioran
+12. Gulliver's Travels — Jonathan Swift
+13. The Conspiracy Against the Human Race: A Contrivance of Horror — Thomas Ligotti
+14. El mundo como voluntad y representación (Vol. 1) — Arthur Schopenhauer
 15. Ética a Nicómaco — Aristotle
-16. El mito de Sísifo — Albert Camus
-17. Sobre la Brevedad de la Vida - Sobre la Felicidad: Séneca (Colección Filosofia) (Spanish Edition) — Seneca
-18. SOBRE LA BREVEDAD DE LA VIDA (Spanish Edition) — Lucio Séneca
-19. Más allá del bien y del mal: Edición enriquecida. (Spanish Edition) — Friedrich Nietzsche
-20. Human, All Too Human — Friedrich Nietzsche
+16. Sobre la Brevedad de la Vida - Sobre la Felicidad: Séneca (Colección Filosofia) — Seneca
+17. SOBRE LA BREVEDAD DE LA VIDA — Lucio Séneca
+18. El ser y el tiempo — Martin Heidegger
+19. El mito de Sísifo — Albert Camus
+20. Sobre la brevedad de la vida, el ocio y la felicidad — Seneca
 21. La Ética a Nicómaco de Aristóteles — Vicente Hernández Pedrero
-22. Sobre la brevedad de la vida, el ocio y la felicidad — Seneca
-23. An Introduction to Zen Buddhism — D.T. Suzuki
-24. Shobogenzo "Zazengi"- English edition — dogen kigen
-25. Zen Essentials: Exploring Rinzai and Soto Traditions: 2 Books in One: Rinzai Zen for Beginners: Mindfulness, Koans, and the Art of Simplicity, Soto Zen for Beginners: Timeless Teachings for Modern... — Jeri Takimoto
-26. The Simulation Hypothesis: An MIT Computer Scientist Shows Why AI, Quantum Physics, and Eastern Mystics All Agree We Are in a Video Game — Rizwan Virk
-27. The Simulated Multiverse: An MIT Computer Scientist Explores Parallel Universes, The Simulation Hypothesis, Quantum Computing and the Mandela Effect — Rizwan Virk
-28. Lectura rápida: Cómo leer un libro al día con más retención que nunca — Peter Hollins
-29. The Autobiography of a Yogi — Paramahansa Yogananda
-30. PAYBACK: A CIA Assassin Thriller of Betrayal and Revenge (COREY PEARSON- CIA SPYMASTER SERIES 3) — Robert Morton
+22. An Introduction to Zen Buddhism — D.T. Suzuki
+23. Zen Essentials: Exploring Rinzai and Soto Traditions: 2 Books in One: Rinzai Zen for Beginners: Mindfulness, Koans, and the Art of Simplicity, Soto Zen for Beginners: Timeless Teachings for Modern... — Jeri Takimoto
+24. Jaime Galté: El más grande médium de nuestra historia...maestro espiritual más allá del tiempo — Sergio Salinas Cañas
+25. The Simulation Hypothesis: An MIT Computer Scientist Shows Why AI, Quantum Physics, and Eastern Mystics All Agree We Are in a Video Game — Rizwan Virk
+26. The Simulated Multiverse: An MIT Computer Scientist Explores Parallel Universes, The Simulation Hypothesis, Quantum Computing and the Mandela Effect — Rizwan Virk
+27. Lectura rápida: Cómo leer un libro al día con más retención que nunca — Peter Hollins
+28. The Autobiography of a Yogi — Paramahansa Yogananda
+29. PAYBACK: A CIA Assassin Thriller of Betrayal and Revenge — Robert Morton
+30. Leviathan — Thomas Hobbes
 
 [want_to_read] shelf=to-read books=30 limit=30
 01. The Stranger — Albert Camus
-02. Bolívar según Chávez: ensayo de una tendencia (Spanish Edition) — Gilberto Aranda
-03. GABRIELA MISTRAL Y SU DESCONOCIDA HISTORIA ESPIRITUAL (Spanish Edition) — Sergio Salinas Cañas
+02. Bolívar según Chávez: ensayo de una tendencia — Gilberto Aranda
+03. GABRIELA MISTRAL Y SU DESCONOCIDA HISTORIA ESPIRITUAL — Sergio Salinas Cañas
 04. Spiritual Activism: Leadership as service — Alastair McIntosh
 05. Next-Gen Coders — Katie Cunningham
 06. Creative Journal Writing: The Art and Heart of Reflection — Stephanie Dowrick
-07. Dune (Dune, #1) — Frank Herbert
+07. Dune — Frank Herbert
 08. Born a Crime: Stories from a South African Childhood — Trevor Noah
 09. Einstein: His Life and Universe — Walter Isaacson
 10. A Flicker in the Dark — Stacy Willingham
 11. Unbroken: A World War II Story of Survival, Resilience and Redemption — Laura Hillenbrand
 12. The Particle at the End of the Universe: How the Hunt for the Higgs Boson Leads Us to the Edge of a New World — Sean Carroll
 13. The History of Jazz — Ted Gioia
-14. An Introduction to Genetic Algorithms (Complex Adaptive Systems) — Melanie Mitchell
+14. An Introduction to Genetic Algorithms — Melanie Mitchell
 15. The Art of Computer Programming, Volume 4, Fascicle 0: Introduction to Combinatorial Algorithms and Boolean Functions — Donald Ervin Knuth
 16. Gödel, Escher, Bach: An Eternal Golden Braid — Suha Lkharita
-17. Eckhart Tolle Lessons: Learn to Access The Power of Now (The Power of Now, Eckhart Tolle) — Quick Reads
-18. Summary and Analysis of Waking Up: A Guide to Spirituality without Religion By Sam Harris — Acesprint
+17. Eckhart Tolle Lessons: Learn to Access The Power of Now — Quick Reads
+18. Summary of Digital Minimalism Cal Newport - Choosing a Focused Life in a Noisy World — DMPublishers
 19. Summary of “Why Buddhism is True” by Robert Wright — QuickRead
-20. Summary of Digital Minimalism Cal Newport - Choosing a Focused Life in a Noisy World — DMPublishers
+20. Summary and Analysis of Waking Up: A Guide to Spirituality without Religion By Sam Harris — Acesprint
 21. Stay True — Hua Hsu
 22. The Mountain Is You: Transforming Self-Sabotage Into Self-Mastery — Brianna Wiest
 23. The Courage to Be Disliked: How to Free Yourself, Change Your Life and Achieve Real Happiness — Ichiro Kishimi
-24. Machine Learning for Absolute Beginners: A Plain English Introduction (Third Edition) (Learn Machine Learning for Beginners) — Oliver Theobald
+24. Machine Learning for Absolute Beginners: A Plain English Introduction (Third Edition) — Oliver Theobald
 25. Essentialism: The Disciplined Pursuit of Less - The Two-Million-Copy Bestseller — Greg McKeown
 26. Database Internals: A deep-dive into how distributed data systems work — Alex Petrov
 27. Anxiety Rx: A New Prescription for Anxiety Relief from the Doctor Who Created It — Russell Kennedy
-28. Les Traités et le poème: traduit et présenté par Gwendoline Jarczyk et Pierre-Jean Labarrière (French Edition) — Meister Eckhart
+28. Les Traités et le poème: traduit et présenté par Gwendoline Jarczyk et Pierre-Jean Labarrière — Meister Eckhart
 29. No Rules Rules: Netflix and the Culture of Reinvention — Reed Hastings
 30. Deep Work: Rules for Focused Success in a Distracted World — Cal Newport
 
 [recent_read] shelf=read books=50 limit=50
-01. Programming Perl — Tom Christiansen
-02. Human, All-Too-Human by Friedrich Nietzsche — Friedrich Nietzsche
-03. A New Earth: Awakening to Your Life's Purpose — Eckhart Tolle
-04. Programming Perl (3rd Edition) — Larry Wall
-05. Mala onda — Alberto Fuguet
-06. Old Path White Clouds: Walking in the Footsteps of the Buddha — Thich Nhat Hanh
-07. Freedom from the Known — J. Krishnamurti
-08. In My Father's Den — Maurice Gee
-09. The Poetry of Pablo Neruda — Pablo Neruda
-10. Scenes from Provincial Life: Boyhood, Youth, Summertime — J.M. Coetzee
-11. Cujo — Stephen King
-12. On Writing — Ernest Hemingway
-13. Más Allá de la Tristeza: Entendiendo y Superando la Depresión (Spanish Edition) — Victor Chavez
-14. PROYECTOS WEB: Espanol, Manual Users, Manuales Users (Spanish Edition) — Mariano Makedonsky
-15. PHP and MySQL for Dynamic Web Sites: Visual QuickPro Guide — Larry Ullman
-16. Ajax Web 2.0: Espanol, Manual Users, Manuales Users (Spanish Edition) — Francisco Minera
-17. Ebano — Ryszard Kapuściński
-18. MARY LAVELLE — Kate O'Brien
-19. Nosotras que nos queremos tanto — Marcela Serrano
-20. Donde mueren los valientes — Hernán Rivera Letelier
-21. Linear Algebra and Its Applications — Gilbert Strang
-22. Waking Up: A Guide to Spirituality Without Religion By Sam Harris - Book Summary: BOOK SUMMARY by GetFlashNotes — BOOK SUMMARY by GetFlashNotes
-23. Estadística Descriptiva e Inferencial - Esquemas de Teoría y Problemas Resueltos (Spanish Edition) — Mercedes Orus Lacort
-24. Elementos de estadística descriptiva — Miguel Gómez Barrantes
-25. Programacion En C/c++java Y Uml. El Precio Es En Dolares — IGNACIO ZAHONERO MARTINEZ LUIS JOYANES AGUILAR
-26. Calculus — Purcell Rigdon Varberg
-27. CONVERSACIONES CON EL DEMONIO — Carl Goldberg
-28. The Way to Freedom: Core Teachings of Tibetan Buddhism — Dalai Lama XIV
-29. La vida, un enigma — Daisaku Ikeda
-30. The Count of Monte Cristo — Alexandre Dumas
-31. LECTURA SUPERDOTADA X2: Ejercicios de lectura veloz para un aprendizaje acelerado (Nivel) — Sociedad Celestial
-32. LECTURA SUPERDOTADA 2: Ejercicios de lectura veloz para un aprendizaje acelerado — Heavenly Society
-33. LECTURA SUPERDOTADA: Ejercicios de lectura veloz para un rápido aprendisaje (Nivel nº 1) — Heavenly Society
-34. Awaken the Giant Within: How to Take Immediate Control of Your Mental, Emotional, Physical and Financial Destiny! — Anthony Robbins
-35. Walking Meditation: Easy Steps to Mindfulness — Thich Nhat Hanh
-36. The Silva Mind Control Method — José Silva
-37. Flow: The Psychology of Optimal Experience — Mihály Csíkszentmihályi
-38. De Sapos a Principes — Richard Bandler
-39. SUMMARY: The Structure of Scientific Revolutions (UNOFFICIAL SUMMARY: Lesson from Thomas S. Kuhn) — Powerful Insights
-40. The Definitive Book of Body Language: The Hidden Meaning Behind People's Gestures and Expressions — Allan Pease
-41. Psychology: The Science of Mind and Behaviour — Richard Gross
-42. Evil: Inside Human Violence and Cruelty — Roy F. Baumeister
-43. Manipulation: The Dark Side of Human Nature, Mind Games, and Psychopathology — Joshua Coopers
-44. The Angry Smile: The Psychology of Passive-Aggressive Behavior in Families, Schools, and Workplaces — Nicholas James Long
-45. Understanding Psychology — Robert S. Feldman
-46. Becoming — Michelle Obama
-47. Emotional Intelligence: Why It Can Matter More Than IQ — Daniel Goleman
-48. Steve Jobs by Walter Isaacson (2011-10-24) — Walter Isaacson
-49. Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy — Cathy O'Neil
-50. The Code Book: The Science of Secrecy from Ancient Egypt to Quantum Cryptography — Simon Singh
+01. Shobogenzo "Zazengi"- English edition — dogen kigen
+02. Flow: The Psychology of Optimal Experience — Mihály Csíkszentmihályi
+03. Waking Up: A Guide to Spirituality Without Religion By Sam Harris - Book Summary: BOOK SUMMARY by GetFlashNotes — BOOK SUMMARY by GetFlashNotes
+04. The Structure of Scientific Revolutions — Thomas S. Kuhn
+05. Meditations on First Philosophy: Rene Descartes — René Descartes
+06. The War of Art — Steven Pressfield
+07. What the Buddha Taught — Walpola Rahula
+08. Writing Fiction: The Practical Guide from New York's Acclaimed Creative Writing School — Alexander Steele
+09. Así Habló Zaratustra: obra filosófica alemana clásica — Friedrich Nietzsche
+10. American Desperado: My Life--From Mafia Soldier to Cocaine Cowboy to Secret Government Asset — Jon Roberts
+11. El libro de Steve Jobs — Brent Schlender
+12. Dare: The New Way to End Anxiety and Stop Panic Attacks Fast — Barry McDonagh
+13. Mentiras fundamentales de la Iglesia católica — Pepe Rodríguez
+14. Understanding Power: The Indispensable Chomsky — Noam Chomsky
+15. The Zen Path Through Depression — Philip Martin
+16. In My Father's Den — Maurice Gee
+17. Waiting for the Barbarians — J.M. Coetzee
+18. Old Path White Clouds: Walking in the Footsteps of the Buddha — Thich Nhat Hanh
+19. Kitchen Confidential: Adventures in the Culinary Underbelly — Anthony Bourdain
+20. Boyhood — J.M. Coetzee
+21. Freedom from the Known — J. Krishnamurti
+22. Youth — J.M. Coetzee
+23. The Power of Now: A Guide to Spiritual Enlightenment — Eckhart Tolle
+24. The Way to Freedom: Core Teachings of Tibetan Buddhism — Dalai Lama XIV
+25. El fantasista — Hernán Rivera Letelier
+26. El príncipe — Niccolò Machiavelli
+27. Hypnotic Writing: How to Seduce and Persuade Customers with Only Your Words — Joe Vitale
+28. Ebano — Ryszard Kapuściński
+29. El túnel — Ernesto Sabato
+30. Walking Meditation — Thich Nhat Hanh
+31. Las meditaciones de Marco Aurelio — Marcus Aurelius
+32. PHP and MySQL for Dynamic Web Sites: Visual QuickPro Guide — Larry Ullman
+33. On Writing — Ernest Hemingway
+34. Papelucho: Historiador — Marcela Paz
+35. La tregua — Mario Benedetti
+36. Being Digital — Nicholas Negroponte
+37. The Mist — Stephen King
+38. Putas asesinas — Roberto Bolaño
+39. Halcones de la noche — Roberto Ampuero
+40. De Sapos a Principes — Richard Bandler
+41. The Denial of Death — Ernest Becker
+42. PHP for the World Wide Web — Larry Ullman
+43. 1984 — George Orwell
+44. The Upanishads — Anonymous
+45. Linear Algebra and Its Applications — Gilbert Strang
+46. The Silva Mind Control Method — José Silva
+47. A House in the Country — José Donoso
+48. The Definitive Book of Body Language: The Hidden Meaning Behind People's Gestures and Expressions — Allan Pease
+49. The Count of Monte Cristo — Alexandre Dumas
+50. The Lost Keys of Freemasonry — Manly P. Hall
 
+# Last successful synchronization: 2026-12-26 — 12:50:16 UTC
 ```
 <!-- GOODREADS:CLI_END -->
 
 
 <!-- 
-<sub><sub><strong>Note</strong> — *Goodreads Reading Intelligence — operational-style telemetry layer generated from <a href="https://www.goodreads.com/">Goodreads</a> shelf ingestion, RSS parsing, structured normalization, and resilient snapshot validation.</sub><br>
-<sub>Book entries, metadata fields, cover extraction, and cache continuity markers are updated automatically every 3 hours through GitHub Actions, retaining the last valid snapshot if the upstream source becomes unavailable or returns invalid data.</sub>
+<sub><sub><strong>Note</strong> — *Goodreads Reading Intelligence — operational-style telemetry layer generated from <a href="https://www.goodreads.com/">Goodreads</a> shelf data, structured normalization, and resilient snapshot validation.</sub><br>
+<sub>GitHub Actions refreshes shelf data every 6 hours using the public Goodreads Custom Widget, replacing retired RSS feeds. Each shelf retains its last valid snapshot if its source fails or returns invalid data.</sub>
 
 [![Goodreads Widget](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml/badge.svg)](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml)
 -->
@@ -684,8 +689,8 @@ ICONOS INICIALES INLINE SVG1
 
 
 > [!NOTE]
-> <sub>*Goodreads Reading Intelligence — operational-style telemetry layer generated from <a href="https://www.goodreads.com/">Goodreads</a> shelf ingestion, RSS parsing, structured normalization, and resilient snapshot validation.</sub><br>
-> <sub>Book entries, metadata fields, cover extraction, and cache continuity markers are updated automatically every 3 hours through GitHub Actions, retaining the last valid snapshot if the upstream source becomes unavailable or returns invalid data.</sub>
+> <sub>*Goodreads Reading Intelligence — operational-style telemetry layer generated from <a href="https://www.goodreads.com/">Goodreads</a> shelf data, structured normalization, and resilient snapshot validation.</sub><br>
+> <sub>GitHub Actions refreshes shelf data every 6 hours using the public Goodreads Custom Widget, replacing retired RSS feeds. Each shelf retains its last valid snapshot if its source fails or returns invalid data.</sub>
 
 [![Goodreads Widget](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml/badge.svg)](https://github.com/felipealfonsog/felipealfonsog/actions/workflows/GoodreadsWidget.yml) 
 
@@ -1350,75 +1355,75 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : Tomasz Stanko Quartet — Trista
-Artist                    : Tomasz Stanko Quartet
-Title                     : Trista
-Album                     : Lontano
-Spotify URI               : spotify:track:4371532zjTS1Llm2ZBxyEn
-Spotify URL               : https://open.spotify.com/track/4371532zjTS1Llm2ZBxyEn
+Track                     : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008
+Artist                    : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath
+Title                     : Airegin - RVG Remastered 2008
+Album                     : Bags' Groove (Rudy Van Gelder 2008 Remaster)
+Spotify URI               : spotify:track:6KvK5mvFIx4JjfVU0gjl7j
+Spotify URL               : https://open.spotify.com/track/6KvK5mvFIx4JjfVU0gjl7j
 ------------------------------------------------------------
-Played at (UTC)           : 2026-12-23 12:10:45Z
-Played at (local)         : 2026-12-23 09:10:45 -03
+Played at (UTC)           : 2026-12-23 12:12:45Z
+Played at (local)         : 2026-12-23 09:12:45 -03
 Local hour                : 09:00
 Daypart                   : MORNING
-Time since play           : 51:38:49
-Gap from previous play    : 00:04:36
+Time since play           : 70:52:50
+Gap from previous play    : 00:02:00
 ------------------------------------------------------------
-Previous song             : Tomasz Stanko Quintet — Terminal 7
+Previous song             : Tomasz Stanko Quartet — Trista
 Same artist as previous   : NO
 Same track as previous    : NO
-Track plays (retained)    : 14
-Artist plays (retained)   : 14
+Track plays (retained)    : 5
+Artist plays (retained)   : 6
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03
-Previous track #2         : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03
-Previous track #3         : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03
-Previous track #4         : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
-Previous track #5         : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
-Previous track #6         : Morphine — The Only One | 2026-12-07 21:10:29 -03
-Previous track #7         : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
-Previous track #8         : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
-Previous track #9         : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
-Previous track #10        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
-Previous track #11        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
-Previous track #12        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
-Previous track #13        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
-Previous track #14        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
-Previous track #15        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
-Previous track #16        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
-Previous track #17        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
-Previous track #18        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
-Previous track #19        : Morphine — Yes | 2026-12-07 19:32:31 -03
-Previous track #20        : Morphine — Whisper | 2026-12-07 19:30:30 -03
-Previous track #21        : Morphine — Radar | 2026-12-07 19:27:01 -03
-Previous track #22        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
-Previous track #23        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
-Previous track #24        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
-Previous track #25        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
-Previous track #26        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
-Previous track #27        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
-Previous track #28        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
-Previous track #29        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
-Previous track #30        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
-Previous track #31        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
-Previous track #32        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
-Previous track #33        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
-Previous track #34        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
-Previous track #35        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
-Previous track #36        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03
-Previous track #37        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03
-Previous track #38        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03
-Previous track #39        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:29:53 -03
-Previous track #40        : Soundgarden — Pretty Noose | 2026-12-05 19:57:15 -03
+Previous track #1         : Tomasz Stanko Quartet — Trista | 2026-12-23 09:10:45 -03
+Previous track #2         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03
+Previous track #3         : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03
+Previous track #4         : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03
+Previous track #5         : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
+Previous track #6         : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
+Previous track #7         : Morphine — The Only One | 2026-12-07 21:10:29 -03
+Previous track #8         : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
+Previous track #9         : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
+Previous track #10        : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
+Previous track #11        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
+Previous track #12        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
+Previous track #13        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
+Previous track #14        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
+Previous track #15        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
+Previous track #16        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
+Previous track #17        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
+Previous track #18        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
+Previous track #19        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
+Previous track #20        : Morphine — Yes | 2026-12-07 19:32:31 -03
+Previous track #21        : Morphine — Whisper | 2026-12-07 19:30:30 -03
+Previous track #22        : Morphine — Radar | 2026-12-07 19:27:01 -03
+Previous track #23        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
+Previous track #24        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
+Previous track #25        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
+Previous track #26        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
+Previous track #27        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
+Previous track #28        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
+Previous track #29        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
+Previous track #30        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
+Previous track #31        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
+Previous track #32        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
+Previous track #33        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
+Previous track #34        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
+Previous track #35        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
+Previous track #36        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
+Previous track #37        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03
+Previous track #38        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03
+Previous track #39        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03
+Previous track #40        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:29:53 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
 Last playlist             : Homeland (TV Series) Jazz Collection
-Context observed (local)  : 2026-12-23 09:10:45 -03
-Track observed in context : Tomasz Stanko Quartet — Trista
+Context observed (local)  : 2026-12-23 09:12:45 -03
+Track observed in context : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008
 Spotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi
 Spotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi
 ------------------------------------------------------------
@@ -1443,13 +1448,13 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 3
-Unique tracks             : 3
-Unique artists            : 3
+Observed events           : 4
+Unique tracks             : 4
+Unique artists            : 4
 Replay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%
 Artist diversity          : ██████████████████  100.0%
-Dominant artist           : Tomasz Stanko Quartet
-Dominant artist share     : ██████░░░░░░░░░░░░  33.3%
+Dominant artist           : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath
+Dominant artist share     : ████░░░░░░░░░░░░░░  25.0%
 Artist switch ratio       : ██████████████████  100.0%
 Longest artist streak     : Amira Elfeky × 1
 ------------------------------------------------------------
@@ -1464,12 +1469,12 @@ Dominant period           : MORNING
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
 History first play (7d)   : 2026-12-21 10:07:10Z
-History last play (7d)    : 2026-12-23 12:10:45Z
-Observed time span        : 50:03:35
-Mean inter-play gap       : 25:01:48
-Median inter-play gap     : 25:01:48
+History last play (7d)    : 2026-12-23 12:12:45Z
+Observed time span        : 50:05:35
+Mean inter-play gap       : 16:41:52
+Median inter-play gap     : 00:04:36
 Longest inactivity gap    : 49:58:59
-Listening intensity       : 0.06 tracks/hour
+Listening intensity       : 0.08 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
@@ -1477,13 +1482,13 @@ Local timezone            : America/Santiago
 Peak hour (24h)           : N/A
 Peak hour (7d)            : 09:00
 Heatmap (24h)             : N/A
-Heatmap (7d)              :        ▄ █              
+Heatmap (7d)              :        ▃ █              
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : ▄ █    
+Activity (Mon→Sun)        : ▃ █    
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▁ ▃ ▄▃▁  ▅ █                  
+Activity trend (30d)      :  ▃ ▄▃▁  ▅ █               ▁   
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1506,9 +1511,9 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-18 15:49:33Z → 2026-12-25 15:49:33Z
-Tracks played (7d)        : 3
-Dominant artist           : Tomasz Stanko Quartet
+Week window (UTC)         : 2026-12-19 11:05:34Z → 2026-12-26 11:05:34Z
+Tracks played (7d)        : 4
+Dominant artist           : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath
 Cadence classification    : LOW
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
@@ -1516,12 +1521,12 @@ SESSION ESTIMATES (inferred)
 Session gap threshold     : 25 minutes
 Sessions (24h)            : N/A
 Sessions (7d)             : 2
-Avg inter-play gap        : 25:01:48
+Avg inter-play gap        : 16:41:52
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
 Top genres (24h)          : N/A
-Top genres (7d)           : ambient jazz(2) | free jazz(2) | jazz(2) | shoegaze(1)
+Top genres (7d)           : jazz(7) | bebop(5) | cool jazz(5) | hard bop(5) | jazz ballads(4) | free jazz(3)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
@@ -1529,17 +1534,17 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 09:23:10
+Telemetry interval        : 08:39:57
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 977
+Events retained           : 978
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-12-23 09:10:45 -03
+Newest retained event     : 2026-12-23 09:12:45 -03
 Events (24h)              : 0
-Events (7d)               : 3
-Events (30d)              : 115
-Playlist contexts retained: 205
+Events (7d)               : 4
+Events (30d)              : 116
+Playlist contexts retained: 206
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
 ------------------------------------------------------------
@@ -1567,7 +1572,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-25 15:49:33Z
+Report generated (UTC)    : 2026-12-26 11:05:34Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -1925,9 +1930,9 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 25 December 2026
+From: 04 December 2023 - To: 26 December 2026
 
-Total Time       : 1,089 hrs 57 mins
+Total Time       : 1,090 hrs 7 mins
 Mostly coding in : Other
 Daily average    : 58 mins
 Best day         : 2026-11-26 — 21 hrs 27 mins
@@ -1936,8 +1941,8 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,145 hrs 7 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Bash           180 hrs 36 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.57 %
+Other          1,145 hrs 23 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Bash           180 hrs 46 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.58 %
 Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.05 %
 HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.03 %
 PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.02 %
@@ -1950,7 +1955,7 @@ YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○�
 INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.34 %
 Common Lisp    26 hrs 39 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.45 %
 CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.03 %
-TeX            13 hrs 34 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.25 %
+TeX            13 hrs 34 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.24 %
 Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.11 %
 Vim Script     12 hrs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.10 %
 XML            8 hrs 42 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.80 %
@@ -1965,13 +1970,13 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 OPERATING SYSTEMS
 -----------------
 Mac            1,464 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          767 hrs 9 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.38 %
+Linux          767 hrs 35 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.41 %
 
 EDITORS - APPS
 --------------
-Firefox        793 hrs 54 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.84 %
-VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.52 %
-Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.58 %
+Firefox        794 hrs 20 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.87 %
+VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.51 %
+Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.57 %
 Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.08 %
 Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.01 %
 ‎WhatsApp      51 hrs 33 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.73 %
@@ -1998,7 +2003,7 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 CATEGORIES
 ----------
 Coding         1,325 hrs 27 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       794 hrs 58 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.94 %
+Browsing       795 hrs 24 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.96 %
 Meeting        62 hrs 28 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.73 %
 AI Coding      34 hrs 26 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
 Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.63 %
@@ -2006,7 +2011,7 @@ Building       0 secs         ○○○○○○○○○○○○○○○○�
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 25/12/2026 12:57:45 UTC
+Last updated     : 26/12/2026 12:18:58 UTC
 
 ```
 <!--END_SECTION:wakastats-->
