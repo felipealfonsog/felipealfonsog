@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-23 12:12:45Z
 Played at (local)         : 2026-12-23 09:12:45 -03
 Local hour                : 09:00
 Daypart                   : MORNING
-Time since play           : 70:52:50
+Time since play           : 77:31:46
 Gap from previous play    : 00:02:00
 ------------------------------------------------------------
 Previous song             : Tomasz Stanko Quartet — Trista
@@ -1504,7 +1504,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-19 11:05:34Z → 2026-12-26 11:05:34Z
+Week window (UTC)         : 2026-12-19 17:44:31Z → 2026-12-26 17:44:31Z
 Tracks played (7d)        : 4
 Dominant artist           : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath
 Cadence classification    : LOW
@@ -1527,7 +1527,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 08:39:57
+Telemetry interval        : 06:38:57
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-26 11:05:34Z
+Report generated (UTC)    : 2026-12-26 17:44:31Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
