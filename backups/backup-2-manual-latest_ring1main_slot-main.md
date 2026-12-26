@@ -179,8 +179,12 @@ https://www.paypal.com/donate/?hosted_button_id=3DBTCL6RZ2HN8
 [<img src="https://img.shields.io/badge/WakaTime_Telemetry/Stats-000000?style=plastic&logo=wakatime&logoColor=white&labelColor=000000&color=000000&logoWidth=20" height="19"/>](#wakatime)
 [<img src="https://img.shields.io/badge/Spotify_Telemetry/Stats-1DB954?style=plastic&logo=spotify&logoColor=white&labelColor=1DB954&color=1DB954&logoWidth=20" height="19"/>](#spotify)
 [<img src="https://img.shields.io/badge/Goodreads-Reading_Profile-553B08?style=plastic&logo=goodreads&logoColor=white&labelColor=553B08&color=553B08&logoWidth=20" height="19"/>](#goodreads)
+
+<!-- 
+
 [<img src="https://img.shields.io/badge/Voyager_Telemetry_NASA%2FJPL-0B3D91?style=plastic&logo=nasa&logoColor=white&labelColor=0B3D91&color=0B3D91&logoWidth=20" height="19"/>](#voyager-telemetry)
 
+-->
 
 [<img src="https://img.shields.io/badge/Refresh_Page-0078D7?style=plastic&logo=checkmarx&logoColor=white&labelColor=0078D7&color=0078D7&logoWidth=20" height="19"/>](https://github.com/felipealfonsog?cache-bypass=1) [<img src="https://img.shields.io/badge/Email-D14836?style=plastic&logo=gmail&logoColor=white&labelColor=D14836&logoWidth=20" height="19"/>](mailto:felipe.alfonso.glz@gmail.com)
 [<img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?logo=linkedin-white&logoColor=white&labelColor=0077B5&logoWidth=20" height="19"/>](https://www.linkedin.com/in/felipealfonsog/)
@@ -542,7 +546,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured shelf telemetry derived from Goodreads RSS with validated caching continuity.
-# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-17T21:57:37+00:00 | source=goodreads_rss
+# status=source_unavailable_using_cache | mode=cache | sync=2026-10-27T17:55:20+00:00 | last_update=2026-12-26T05:39:17+00:00 | source=goodreads_rss
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Complete Works of Lucius Annaeus Seneca. Illustrated: Tragedies. Epistles. Essays. Seneca's Letters from a Stoic and others — Seneca
@@ -1343,87 +1347,87 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : Chris Yerinides & the Rough Edges — Starting to Break
-Artist                    : Chris Yerinides & the Rough Edges
-Title                     : Starting to Break
-Album                     : Home No More
-Spotify URI               : spotify:track:2QR1zStCdmWMI4NGY6CYRd
-Spotify URL               : https://open.spotify.com/track/2QR1zStCdmWMI4NGY6CYRd
+Track                     : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008
+Artist                    : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath
+Title                     : Airegin - RVG Remastered 2008
+Album                     : Bags' Groove (Rudy Van Gelder 2008 Remaster)
+Spotify URI               : spotify:track:6KvK5mvFIx4JjfVU0gjl7j
+Spotify URL               : https://open.spotify.com/track/6KvK5mvFIx4JjfVU0gjl7j
 ------------------------------------------------------------
-Played at (UTC)           : 2026-12-14 10:41:59Z
-Played at (local)         : 2026-12-14 07:41:59 -03
-Local hour                : 07:00
+Played at (UTC)           : 2026-12-23 12:12:45Z
+Played at (local)         : 2026-12-23 09:12:45 -03
+Local hour                : 09:00
 Daypart                   : MORNING
-Time since play           : 83:32:52
-Gap from previous play    : 67:01:19
+Time since play           : 62:12:54
+Gap from previous play    : 00:02:00
 ------------------------------------------------------------
-Previous song             : Morphine — Have a Lucky Day
+Previous song             : Tomasz Stanko Quartet — Trista
 Same artist as previous   : NO
 Same track as previous    : NO
-Track plays (retained)    : 1
-Artist plays (retained)   : 2
+Track plays (retained)    : 5
+Artist plays (retained)   : 6
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
-Previous track #2         : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
-Previous track #3         : Morphine — The Only One | 2026-12-07 21:10:29 -03
-Previous track #4         : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
-Previous track #5         : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
-Previous track #6         : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
-Previous track #7         : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
-Previous track #8         : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
-Previous track #9         : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
-Previous track #10        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
-Previous track #11        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
-Previous track #12        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
-Previous track #13        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
-Previous track #14        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
-Previous track #15        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
-Previous track #16        : Morphine — Yes | 2026-12-07 19:32:31 -03
-Previous track #17        : Morphine — Whisper | 2026-12-07 19:30:30 -03
-Previous track #18        : Morphine — Radar | 2026-12-07 19:27:01 -03
-Previous track #19        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
-Previous track #20        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
-Previous track #21        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
-Previous track #22        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
-Previous track #23        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
-Previous track #24        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
-Previous track #25        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
-Previous track #26        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
-Previous track #27        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
-Previous track #28        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
-Previous track #29        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
-Previous track #30        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
-Previous track #31        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
-Previous track #32        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
-Previous track #33        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03
-Previous track #34        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03
-Previous track #35        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03
-Previous track #36        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:29:53 -03
-Previous track #37        : Soundgarden — Pretty Noose | 2026-12-05 19:57:15 -03
-Previous track #38        : Silverchair — Israel's Son | 2026-12-05 19:07:02 -03
-Previous track #39        : Silverchair — Pure Massacre | 2026-12-05 19:03:13 -03
-Previous track #40        : Silverchair — Faultline | 2026-12-05 19:01:21 -03
+Previous track #1         : Tomasz Stanko Quartet — Trista | 2026-12-23 09:10:45 -03
+Previous track #2         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03
+Previous track #3         : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03
+Previous track #4         : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03
+Previous track #5         : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
+Previous track #6         : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
+Previous track #7         : Morphine — The Only One | 2026-12-07 21:10:29 -03
+Previous track #8         : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
+Previous track #9         : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
+Previous track #10        : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
+Previous track #11        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
+Previous track #12        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
+Previous track #13        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
+Previous track #14        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
+Previous track #15        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
+Previous track #16        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
+Previous track #17        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
+Previous track #18        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
+Previous track #19        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
+Previous track #20        : Morphine — Yes | 2026-12-07 19:32:31 -03
+Previous track #21        : Morphine — Whisper | 2026-12-07 19:30:30 -03
+Previous track #22        : Morphine — Radar | 2026-12-07 19:27:01 -03
+Previous track #23        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
+Previous track #24        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
+Previous track #25        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
+Previous track #26        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
+Previous track #27        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
+Previous track #28        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
+Previous track #29        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
+Previous track #30        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
+Previous track #31        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
+Previous track #32        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
+Previous track #33        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
+Previous track #34        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
+Previous track #35        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
+Previous track #36        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
+Previous track #37        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03
+Previous track #38        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03
+Previous track #39        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03
+Previous track #40        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:29:53 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
 Last playlist             : Homeland (TV Series) Jazz Collection
-Context observed (local)  : 2026-12-07 14:56:50 -03
-Track observed in context : Forward Jazz Series — Homeland
+Context observed (local)  : 2026-12-23 09:12:45 -03
+Track observed in context : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008
 Spotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi
 Spotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi
 ------------------------------------------------------------
-Previous playlist #1      : Ibiza Sonica | 2026-11-28 09:57:52 -03
-Previous playlist #2      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03
-Previous playlist #3      : N/A | 2026-11-20 16:18:30 -03
-Previous playlist #4      : Calming Sleep Music  | 2026-11-20 13:17:41 -03
-Previous playlist #5      : N/A | 2026-11-20 13:17:11 -03
-Previous playlist #6      : Calming Sleep Music  | 2026-11-19 03:25:31 -03
-Previous playlist #7      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03
-Previous playlist #8      : N/A | 2026-10-22 06:23:12 -03
-Previous playlist #9      : Homeland (TV Series) Jazz Collection | 2026-10-21 13:07:48 -03
+Previous playlist #1      : Felipe’s Heavy, Dark & Drenched in Sound | 2026-12-21 07:07:10 -03
+Previous playlist #2      : Homeland (TV Series) Jazz Collection | 2026-12-07 14:56:50 -03
+Previous playlist #3      : Ibiza Sonica | 2026-11-28 09:57:52 -03
+Previous playlist #4      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03
+Previous playlist #5      : N/A | 2026-11-20 16:18:30 -03
+Previous playlist #6      : Calming Sleep Music  | 2026-11-20 13:17:41 -03
+Previous playlist #7      : N/A | 2026-11-20 13:17:11 -03
+Previous playlist #8      : Calming Sleep Music  | 2026-11-19 03:25:31 -03
+Previous playlist #9      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYBACK CONTEXT
 ------------------------------------------------------------
@@ -1436,56 +1440,56 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 2
-Unique tracks             : 2
-Unique artists            : 2
+Observed events           : 4
+Unique tracks             : 4
+Unique artists            : 4
 Replay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%
 Artist diversity          : ██████████████████  100.0%
-Dominant artist           : Chris Yerinides & the Rough Edges
-Dominant artist share     : █████████░░░░░░░░░  50.0%
+Dominant artist           : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath
+Dominant artist share     : ████░░░░░░░░░░░░░░  25.0%
 Artist switch ratio       : ██████████████████  100.0%
-Longest artist streak     : Morphine × 1
+Longest artist streak     : Amira Elfeky × 1
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
 Night      00–06           : ░░░░░░░░░░░░░░░░░░    0.0%
-Morning    06–12           : █████████░░░░░░░░░   50.0%
-Afternoon  12–18           : █████████░░░░░░░░░   50.0%
+Morning    06–12           : ██████████████████  100.0%
+Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    0.0%
 Evening    18–24           : ░░░░░░░░░░░░░░░░░░    0.0%
 Dominant period           : MORNING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-12-11 15:40:40Z
-History last play (7d)    : 2026-12-14 10:41:59Z
-Observed time span        : 67:01:19
-Mean inter-play gap       : 67:01:19
-Median inter-play gap     : 67:01:19
-Longest inactivity gap    : 67:01:19
-Listening intensity       : 0.03 tracks/hour
+History first play (7d)   : 2026-12-21 10:07:10Z
+History last play (7d)    : 2026-12-23 12:12:45Z
+Observed time span        : 50:05:35
+Mean inter-play gap       : 16:41:52
+Median inter-play gap     : 00:04:36
+Longest inactivity gap    : 49:58:59
+Listening intensity       : 0.08 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
 Peak hour (24h)           : N/A
-Peak hour (7d)            : 07:00
+Peak hour (7d)            : 09:00
 Heatmap (24h)             : N/A
-Heatmap (7d)              :        █    █           
+Heatmap (7d)              :        ▃ █              
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : █   █  
+Activity (Mon→Sun)        : ▃ █    
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : █▁█     ▁ ▃ ▄▃▁  ▅ █          
+Activity trend (30d)      : ▁ ▃ ▄▃▁  ▅ █               ▁  
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
 Mon                       :        █                
 Tue                       :                         
-Wed                       :                         
+Wed                       :          █              
 Thu                       :                         
-Fri                       :             █           
+Fri                       :                         
 Sat                       :                         
 Sun                       :                         
 Hour axis                 : 00      06      12      18     23
@@ -1499,9 +1503,9 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-10 22:14:51Z → 2026-12-17 22:14:51Z
-Tracks played (7d)        : 2
-Dominant artist           : Chris Yerinides & the Rough Edges
+Week window (UTC)         : 2026-12-19 02:25:38Z → 2026-12-26 02:25:38Z
+Tracks played (7d)        : 4
+Dominant artist           : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath
 Cadence classification    : LOW
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
@@ -1509,30 +1513,30 @@ SESSION ESTIMATES (inferred)
 Session gap threshold     : 25 minutes
 Sessions (24h)            : N/A
 Sessions (7d)             : 2
-Avg inter-play gap        : 67:01:19
+Avg inter-play gap        : 16:41:52
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
 Top genres (24h)          : N/A
-Top genres (7d)           : grunge(1) | post-grunge(1)
+Top genres (7d)           : jazz(7) | bebop(5) | cool jazz(5) | hard bop(5) | jazz ballads(4) | free jazz(3)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : NO CHANGE
-Playback timestamp Δ      : NO CHANGE
+Track transition          : Tomasz Stanko Quartet — Trista → Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008
+Playback timestamp Δ      : 2026-12-23 12:10:45Z → 2026-12-23 12:12:45Z
 State transition          : NO CHANGE
-Telemetry interval        : 05:32:46
+Telemetry interval        : 05:02:42
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 974
+Events retained           : 978
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-12-14 07:41:59 -03
+Newest retained event     : 2026-12-23 09:12:45 -03
 Events (24h)              : 0
-Events (7d)               : 2
-Events (30d)              : 185
-Playlist contexts retained: 202
+Events (7d)               : 4
+Events (30d)              : 116
+Playlist contexts retained: 206
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
 ------------------------------------------------------------
@@ -1560,7 +1564,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-17 22:14:51Z
+Report generated (UTC)    : 2026-12-26 02:25:38Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -1918,9 +1922,9 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 17 December 2026
+From: 04 December 2023 - To: 25 December 2026
 
-Total Time       : 1,081 hrs 42 mins
+Total Time       : 1,089 hrs 57 mins
 Mostly coding in : Other
 Daily average    : 58 mins
 Best day         : 2026-11-26 — 21 hrs 27 mins
@@ -1929,57 +1933,57 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,136 hrs 11 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Bash           177 hrs 35 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.42 %
-Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.15 %
-HTML           141 hrs 56 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.12 %
-PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.10 %
-Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.48 %
-C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.07 %
-Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.74 %
-C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.70 %
-YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.53 %
-INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.36 %
-JavaScript     35 hrs 50 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.31 %
-Common Lisp    26 hrs 39 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.46 %
-CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.04 %
+Other          1,145 hrs 7 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Bash           180 hrs 36 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.57 %
+Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.05 %
+HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.03 %
+PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.02 %
+Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.42 %
+C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.01 %
+JavaScript     40 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.76 %
+Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.71 %
+C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.67 %
+YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.50 %
+INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.34 %
+Common Lisp    26 hrs 39 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.45 %
+CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.03 %
 TeX            13 hrs 34 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.25 %
-Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
-Vim Script     12 hrs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.11 %
+Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.11 %
+Vim Script     12 hrs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.10 %
 XML            8 hrs 42 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.80 %
 JSON           7 hrs 8 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.66 %
-Crontab        7 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.65 %
+Crontab        7 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.64 %
 samba          6 hrs 24 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.59 %
 conf           5 hrs 44 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.53 %
-Prolog         5 hrs 35 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.52 %
-Groff          5 hrs 2 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.47 %
+Prolog         5 hrs 35 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
+Groff          5 hrs 2 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.46 %
 apache         4 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.37 %
 
 OPERATING SYSTEMS
 -----------------
 Mac            1,464 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          749 hrs 58 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  69.33 %
+Linux          767 hrs 9 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.38 %
 
 EDITORS - APPS
 --------------
-Firefox        782 hrs 20 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.33 %
-VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.98 %
-Vim            338 hrs 34 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.30 %
-Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.15 %
-Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.06 %
-‎WhatsApp      51 hrs 33 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.77 %
-Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
-Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.65 %
-Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.26 %
-Dia            22 hrs 27 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.08 %
-FileZilla      21 hrs 36 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.00 %
-TeXstudio      14 hrs 55 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.38 %
-Chrome         14 hrs 1 min   ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.30 %
-Notes          12 hrs 59 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.20 %
-Codex Vscode   12 hrs 26 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.15 %
-TextMate       12 hrs 10 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.13 %
+Firefox        793 hrs 54 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.84 %
+VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.52 %
+Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.58 %
+Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.08 %
+Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.01 %
+‎WhatsApp      51 hrs 33 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.73 %
+Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.13 %
+Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.63 %
+Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.24 %
+Dia            22 hrs 27 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.06 %
+FileZilla      21 hrs 36 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   1.98 %
+TeXstudio      14 hrs 55 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.37 %
+Chrome         14 hrs 1 min   ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.29 %
+Notes          12 hrs 59 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.19 %
+Codex Vscode   12 hrs 26 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.14 %
+TextMate       12 hrs 10 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
 Preview        6 hrs 29 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.60 %
-Antigravity    6 hrs 16 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.58 %
+Antigravity    6 hrs 16 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.57 %
 Zoom           5 hrs 30 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
 Skim           4 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.37 %
 TorBrowser     3 hrs 23 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.31 %
@@ -1990,16 +1994,16 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 
 CATEGORIES
 ----------
-Coding         1,325 hrs 13 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       783 hrs 24 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.42 %
-Meeting        62 hrs 28 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   5.77 %
-AI Coding      29 hrs 3 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.69 %
-Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.64 %
+Coding         1,325 hrs 27 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Browsing       794 hrs 58 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.94 %
+Meeting        62 hrs 28 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.73 %
+AI Coding      34 hrs 26 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
+Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.63 %
 Building       0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 17/12/2026 21:43:36 UTC
+Last updated     : 26/12/2026 04:19:33 UTC
 
 ```
 <!--END_SECTION:wakastats-->
@@ -2799,6 +2803,8 @@ xBUna8GGMn+3tz12so2TE8OaUWiiVLBZcrc=
   🧬 C · Shell · Nix  •  ⭐ 3
 
 ### 🆕 Latest OSS Projects
+- [vybint-lang](https://github.com/felipealfonsog/vybint-lang): Official VYBINT repository — an AI-native, general-purpose programming language designed for vibe coding, combining explicit human intent, deterministic semantics and verifiable AI-assisted software synthesis.
+  🧬 Python  •  ⭐ 1
 - [AegisIntel](https://github.com/felipealfonsog/AegisIntel): AegisIntel - Defensive threat intelligence platform that aggregates, normalizes, and correlates indicators of compromise (IOCs) to produce actionable insights.
   🧬 Python · Shell · Batchfile  •  ⭐ 1
 - [intelforge](https://github.com/felipealfonsog/intelforge): Defensive CTI pipeline built in Perl. IntelForge is a Perl-first, CLI-driven defensive cyber threat intelligence (CTI) pipeline that ingests public sources, extracts and normalizes indicators, applies lightweight rules and scoring, and produces auditable artifacts (JSONL + reports).
@@ -2809,8 +2815,6 @@ xBUna8GGMn+3tz12so2TE8OaUWiiVLBZcrc=
   🧬 Python  •  ⭐ 2
 - [NoIP-Manager](https://github.com/felipealfonsog/NoIP-Manager): A versatile tool for managing No-IP dynamic DNS updates and client operations.
   🧬 Shell · Python · C  •  ⭐ 1
-- [OpenVPN-GUI-Connect](https://github.com/felipealfonsog/OpenVPN-GUI-Connect): Streamlined graphical interface for connecting to VPNs using OpenVPN, with file selection and credential entry features.
-  🧬 Python · Shell  •  ⭐ 4
 
 ### 🕒 Recently Active Projects
 - [FeatherPDF](https://github.com/felipealfonsog/FeatherPDF): FeatherPDF is an ultra-lightweight PDF viewer designed for Linux and macOS. It provides a simple and intuitive user interface for reading PDF documents.
@@ -2831,6 +2835,8 @@ xBUna8GGMn+3tz12so2TE8OaUWiiVLBZcrc=
   🧬 Python · Shell  •  ⭐ 2
 
 ### 📈 Popular Projects (Stars + Forks)
+- [OpenVPN-GUI-Connect](https://github.com/felipealfonsog/OpenVPN-GUI-Connect): Streamlined graphical interface for connecting to VPNs using OpenVPN, with file selection and credential entry features.
+  🧬 Python · Shell  •  ⭐ 4
 - [BashGuardian](https://github.com/felipealfonsog/BashGuardian): Bash script for backups/encrypted on Unix-like (Linux & macOS) systems.
   🧬 Shell · C  •  ⭐ 1
 - [BookmarkNest](https://github.com/felipealfonsog/BookmarkNest): BookmarkNest: Easily save and organize your bookmarks in the cloud or locally with this Chrome extension.
@@ -2845,10 +2851,10 @@ xBUna8GGMn+3tz12so2TE8OaUWiiVLBZcrc=
   🧬 Swift · Ruby  •  ⭐ 1
 - [TerminaLite](https://github.com/felipealfonsog/TerminaLite): A lightweight and versatile terminal emulator for Linux and macOS built with GTK3 and VTE.
   🧬 Shell · C · Makefile  •  ⭐ 1
-- [NetScanSSH](https://github.com/felipealfonsog/NetScanSSH): NetScanSSH is a Python script for scanning local networks to detect devices with open SSH ports, providing their hostnames and corresponding IP addresses.
-  🧬 Shell · Python  •  ⭐ 1
 
 ### 🧠 Curated Project Collection
+- [NetScanSSH](https://github.com/felipealfonsog/NetScanSSH): NetScanSSH is a Python script for scanning local networks to detect devices with open SSH ports, providing their hostnames and corresponding IP addresses.
+  🧬 Shell · Python  •  ⭐ 1
 - [SpendWisePy](https://github.com/felipealfonsog/SpendWisePy): SpendWisePy is a simple expense tracker application written in Python that allows users to create and manage their expenses.
   🧬 Python  •  ⭐ 1
 - [Restockify](https://github.com/openvelora/Restockify): Restockify+ is a feature-rich ReST API for NodeJS and MongoDB. Simplify inventory management and streamline stock tracking with ease.
