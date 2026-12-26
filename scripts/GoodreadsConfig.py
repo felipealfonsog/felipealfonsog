@@ -191,6 +191,11 @@ CLI_DIVIDER = True
 CLI_LABEL_LAST_UPDATE = "last_update"
 # Show the last actual network attempt separately from the data timestamp.
 CLI_SHOW_LAST_ATTEMPT = True
+
+# Small standalone line below the CLI, outside the code fence.
+# True = display last successful data synchronization; False = hide the footer.
+CLI_SHOW_LAST_SUCCESSFUL_SYNC_FOOTER = True
+CLI_LAST_SUCCESSFUL_SYNC_FOOTER_LABEL = "Last successful synchronization"
 CLI_MAX_TITLE_LENGTH = 0
 CLI_MAX_AUTHOR_LENGTH = 0
 CLI_SHOW_SECTION_HEADERS = True

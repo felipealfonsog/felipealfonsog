@@ -1,3 +1,4 @@
+from datetime import datetime, timezone
 from typing import Any
 
 import GoodreadsConfig as config
@@ -428,6 +429,33 @@ def render_cli_section(section: dict[str, Any], section_name: str, label: str) -
     return lines
 
 
+def render_cli_sync_footer(snapshot: dict[str, Any]) -> str:
+    """Display the last successful sync, never the last failed attempt."""
+    if not getattr(config, "CLI_SHOW_LAST_SUCCESSFUL_SYNC_FOOTER", True):
+        return ""
+
+    raw = str(snapshot.get("meta", {}).get("last_successful_sync", "")).strip()
+    if not raw:
+        return ""
+    try:
+        timestamp = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        if timestamp.tzinfo is None:
+            return ""
+        timestamp = timestamp.astimezone(timezone.utc)
+    except ValueError:
+        return ""
+
+    months = ("January", "February", "March", "April", "May", "June",
+              "July", "August", "September", "October", "November", "December")
+    human_date = (
+        f"{timestamp.day:02d} {months[timestamp.month - 1]} {timestamp.year}"
+        f" — {timestamp:%H:%M:%S} UTC"
+    )
+    label = getattr(config, "CLI_LAST_SUCCESSFUL_SYNC_FOOTER_LABEL",
+                    "Last successful synchronization")
+    return f"<sub>{html_escape(label)}: <strong>{html_escape(human_date)}</strong></sub>"
+
+
 def render_cli_block(snapshot: dict[str, Any]) -> str:
     sections = snapshot.get("sections", {})
 
@@ -456,6 +484,11 @@ def render_cli_block(snapshot: dict[str, Any]) -> str:
         lines.append(config.CLI_EMPTY_MESSAGE)
 
     lines.append("```")
+
+    footer = render_cli_sync_footer(snapshot)
+    if footer:
+        lines.extend(["", footer])
+
     return "\n".join(lines)
 
 
