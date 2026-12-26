@@ -546,7 +546,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured Goodreads shelf telemetry with validated snapshot continuity.
-# status=ok | mode=network | sync=2026-12-26T07:46:46+00:00 | last_update=2026-12-26T07:46:46+00:00 | last_attempt=2026-12-26T07:46:46+00:00 | source=goodreads_widget
+# status=ok | mode=network | sync=2026-12-26T12:50:16+00:00 | last_update=2026-12-26T12:50:16+00:00 | last_attempt=2026-12-26T12:50:16+00:00 | source=goodreads_widget
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Proyecto Hail Mary — Andy Weir
@@ -664,7 +664,7 @@ ICONOS INICIALES INLINE SVG1
 49. The Count of Monte Cristo — Alexandre Dumas
 50. The Lost Keys of Freemasonry — Manly P. Hall
 
-# Last successful synchronization: 2026-12-26 — 07:46:46 UTC
+# Last successful synchronization: 2026-12-26 — 12:50:16 UTC
 ```
 <!-- GOODREADS:CLI_END -->
 
