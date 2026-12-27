@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-26 00:25:05Z
 Played at (local)         : 2026-12-25 21:25:05 -03
 Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 21:37:50
+Time since play           : 25:17:55
 Gap from previous play    : 60:12:20
 ------------------------------------------------------------
 Previous song             : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008
@@ -1472,9 +1472,9 @@ Listening intensity       : 0.05 tracks/hour
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 21:00
+Peak hour (24h)           : N/A
 Peak hour (7d)            : 09:00
-Heatmap (24h)             :                      █  
+Heatmap (24h)             : N/A
 Heatmap (7d)              :        ▃ █           ▃  
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
@@ -1497,14 +1497,14 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 1
-Dominant artist           : Morphine
-Listening pattern         : Light activity
-Daily activity status     : LOW
+Tracks played (last 24h)  : 0
+Dominant artist           : N/A
+Listening pattern         : No activity
+Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-19 22:02:54Z → 2026-12-26 22:02:54Z
+Week window (UTC)         : 2026-12-20 01:43:00Z → 2026-12-27 01:43:00Z
 Tracks played (7d)        : 5
 Dominant artist           : Morphine
 Cadence classification    : LOW
@@ -1512,7 +1512,7 @@ Cadence classification    : LOW
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 1
+Sessions (24h)            : N/A
 Sessions (7d)             : 3
 Avg inter-play gap        : 27:34:29
 ------------------------------------------------------------
@@ -1524,19 +1524,19 @@ Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 → Morphine — Cocoon
-Playback timestamp Δ      : 2026-12-23 12:12:45Z → 2026-12-26 00:25:05Z
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 04:18:24
+Telemetry interval        : 03:40:06
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 979
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-25 21:25:05 -03
-Events (24h)              : 1
+Events (24h)              : 0
 Events (7d)               : 5
-Events (30d)              : 117
+Events (30d)              : 112
 Playlist contexts retained: 206
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-26 22:02:54Z
+Report generated (UTC)    : 2026-12-27 01:43:00Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
