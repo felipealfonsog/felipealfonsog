@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-26 00:25:05Z
 Played at (local)         : 2026-12-25 21:25:05 -03
 Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 46:02:55
+Time since play           : 54:31:43
 Gap from previous play    : 60:12:20
 ------------------------------------------------------------
 Previous song             : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008
@@ -1481,7 +1481,7 @@ WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : ▃ █ ▃  
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▃ ▄▃▁  ▅ █               ▁    
+Activity trend (30d)      :  ▄▃▁  ▅ █               ▁     
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1504,7 +1504,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-20 22:27:59Z → 2026-12-27 22:27:59Z
+Week window (UTC)         : 2026-12-21 06:56:48Z → 2026-12-28 06:56:48Z
 Tracks played (7d)        : 5
 Dominant artist           : Morphine
 Cadence classification    : LOW
@@ -1527,7 +1527,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 05:28:02
+Telemetry interval        : 08:28:49
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-27 22:27:59Z
+Report generated (UTC)    : 2026-12-28 06:56:48Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
