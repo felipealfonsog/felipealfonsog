@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-27_1757Z
+ snapshot_utc : 2026-12-28_2216Z
  ring_days    : 1
  slot         : 1/2
  period_hours : 12
@@ -553,7 +553,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured Goodreads shelf telemetry with validated snapshot continuity.
-# status=ok | mode=network | sync=2026-12-27T13:00:02+00:00 | last_update=2026-12-27T13:00:02+00:00 | last_attempt=2026-12-27T13:00:02+00:00 | source=goodreads_widget
+# status=ok | mode=network | sync=2026-12-28T16:20:09+00:00 | last_update=2026-12-28T16:20:09+00:00 | last_attempt=2026-12-28T16:20:09+00:00 | source=goodreads_widget
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Proyecto Hail Mary — Andy Weir
@@ -671,7 +671,7 @@ ICONOS INICIALES INLINE SVG1
 49. The Count of Monte Cristo — Alexandre Dumas
 50. The Lost Keys of Freemasonry — Manly P. Hall
 
-# Last successful synchronization: 2026-12-27 — 13:00:02 UTC
+# Last successful synchronization: 2026-12-28 — 16:20:09 UTC
 ```
 <!-- GOODREADS:CLI_END -->
 
@@ -1366,7 +1366,7 @@ Played at (UTC)           : 2026-12-26 00:25:05Z
 Played at (local)         : 2026-12-25 21:25:05 -03
 Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 40:34:54
+Time since play           : 66:48:46
 Gap from previous play    : 60:12:20
 ------------------------------------------------------------
 Previous song             : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008
@@ -1448,33 +1448,33 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 5
-Unique tracks             : 5
-Unique artists            : 5
+Observed events           : 4
+Unique tracks             : 4
+Unique artists            : 4
 Replay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%
 Artist diversity          : ██████████████████  100.0%
 Dominant artist           : Morphine
-Dominant artist share     : ████░░░░░░░░░░░░░░  20.0%
+Dominant artist share     : ████░░░░░░░░░░░░░░  25.0%
 Artist switch ratio       : ██████████████████  100.0%
-Longest artist streak     : Amira Elfeky × 1
+Longest artist streak     : Tomasz Stanko Quintet × 1
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
 Night      00–06           : ░░░░░░░░░░░░░░░░░░    0.0%
-Morning    06–12           : ██████████████░░░░   80.0%
+Morning    06–12           : ██████████████░░░░   75.0%
 Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    0.0%
-Evening    18–24           : ████░░░░░░░░░░░░░░   20.0%
+Evening    18–24           : ████░░░░░░░░░░░░░░   25.0%
 Dominant period           : MORNING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-12-21 10:07:10Z
+History first play (7d)   : 2026-12-23 12:06:09Z
 History last play (7d)    : 2026-12-26 00:25:05Z
-Observed time span        : 110:17:55
-Mean inter-play gap       : 27:34:29
-Median inter-play gap     : 25:01:48
+Observed time span        : 60:18:56
+Mean inter-play gap       : 20:06:19
+Median inter-play gap     : 00:04:36
 Longest inactivity gap    : 60:12:20
-Listening intensity       : 0.05 tracks/hour
+Listening intensity       : 0.07 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
@@ -1482,18 +1482,18 @@ Local timezone            : America/Santiago
 Peak hour (24h)           : N/A
 Peak hour (7d)            : 09:00
 Heatmap (24h)             : N/A
-Heatmap (7d)              :        ▃ █           ▃  
+Heatmap (7d)              :          █           ▃  
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : ▃ █ ▃  
+Activity (Mon→Sun)        :   █ ▃  
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▃ ▄▃▁  ▅ █               ▁    
+Activity trend (30d)      :  ▄▃▁  ▅ █               ▁     
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
-Mon                       :        █                
+Mon                       :                         
 Tue                       :                         
 Wed                       :          █              
 Thu                       :                         
@@ -1511,8 +1511,8 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-20 16:59:58Z → 2026-12-27 16:59:58Z
-Tracks played (7d)        : 5
+Week window (UTC)         : 2026-12-21 19:13:51Z → 2026-12-28 19:13:51Z
+Tracks played (7d)        : 4
 Dominant artist           : Morphine
 Cadence classification    : LOW
 ------------------------------------------------------------
@@ -1520,8 +1520,8 @@ SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
 Sessions (24h)            : N/A
-Sessions (7d)             : 3
-Avg inter-play gap        : 27:34:29
+Sessions (7d)             : 2
+Avg inter-play gap        : 20:06:19
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
@@ -1534,7 +1534,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 08:00:37
+Telemetry interval        : 12:17:03
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1542,8 +1542,8 @@ Events retained           : 979
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-25 21:25:05 -03
 Events (24h)              : 0
-Events (7d)               : 5
-Events (30d)              : 112
+Events (7d)               : 4
+Events (30d)              : 105
 Playlist contexts retained: 206
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1572,7 +1572,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-27 16:59:58Z
+Report generated (UTC)    : 2026-12-28 19:13:51Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -1930,7 +1930,7 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 27 December 2026
+From: 04 December 2023 - To: 28 December 2026
 
 Total Time       : 1,090 hrs 24 mins
 Mostly coding in : Other
@@ -1941,7 +1941,7 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,148 hrs 17 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Other          1,150 hrs 35 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
 Bash           181 hrs 4 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.61 %
 Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.04 %
 HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.02 %
@@ -1969,12 +1969,12 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 
 OPERATING SYSTEMS
 -----------------
-Mac            1,464 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Mac            1,466 hrs 47 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
 Linux          770 hrs 46 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.69 %
 
 EDITORS - APPS
 --------------
-Firefox        797 hrs 32 mins ●●●●●●●●●●●●●●●●●●●○○○○○○○  73.14 %
+Firefox        799 hrs 46 mins ●●●●●●●●●●●●●●●●●●●○○○○○○○  73.35 %
 VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.49 %
 Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.56 %
 Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.08 %
@@ -1990,7 +1990,7 @@ Chrome         14 hrs 1 min   ○○○○○○○○○○○○○○○○�
 Notes          12 hrs 59 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.19 %
 Codex Vscode   12 hrs 26 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.14 %
 TextMate       12 hrs 10 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
-Preview        6 hrs 29 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.60 %
+Preview        6 hrs 32 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.60 %
 Antigravity    6 hrs 16 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.57 %
 Zoom           5 hrs 30 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
 Skim           4 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.37 %
@@ -2002,8 +2002,8 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 
 CATEGORIES
 ----------
-Coding         1,325 hrs 27 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       798 hrs 35 mins ●●●●●●●●●●●●●●●●●●●○○○○○○○  73.24 %
+Coding         1,325 hrs 31 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Browsing       800 hrs 50 mins ●●●●●●●●●●●●●●●●●●●○○○○○○○  73.44 %
 Meeting        62 hrs 28 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.73 %
 AI Coding      34 hrs 26 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
 Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.63 %
@@ -2011,7 +2011,7 @@ Building       0 secs         ○○○○○○○○○○○○○○○○�
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 27/12/2026 12:33:20 UTC
+Last updated     : 28/12/2026 15:25:47 UTC
 
 ```
 <!--END_SECTION:wakastats-->
