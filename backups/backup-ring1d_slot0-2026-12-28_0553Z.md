@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-27_0524Z
+ snapshot_utc : 2026-12-28_0553Z
  ring_days    : 1
  slot         : 0/2
  period_hours : 12
@@ -553,7 +553,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured Goodreads shelf telemetry with validated snapshot continuity.
-# status=ok | mode=network | sync=2026-12-26T21:40:09+00:00 | last_update=2026-12-26T21:40:09+00:00 | last_attempt=2026-12-26T21:40:09+00:00 | source=goodreads_widget
+# status=ok | mode=network | sync=2026-12-27T22:05:23+00:00 | last_update=2026-12-27T22:05:23+00:00 | last_attempt=2026-12-27T22:05:23+00:00 | source=goodreads_widget
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Proyecto Hail Mary — Andy Weir
@@ -671,7 +671,7 @@ ICONOS INICIALES INLINE SVG1
 49. The Count of Monte Cristo — Alexandre Dumas
 50. The Lost Keys of Freemasonry — Manly P. Hall
 
-# Last successful synchronization: 2026-12-26 — 21:40:09 UTC
+# Last successful synchronization: 2026-12-27 — 22:05:23 UTC
 ```
 <!-- GOODREADS:CLI_END -->
 
@@ -1366,7 +1366,7 @@ Played at (UTC)           : 2026-12-26 00:25:05Z
 Played at (local)         : 2026-12-25 21:25:05 -03
 Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 25:17:55
+Time since play           : 46:02:55
 Gap from previous play    : 60:12:20
 ------------------------------------------------------------
 Previous song             : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008
@@ -1488,7 +1488,7 @@ WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
 Activity (Mon→Sun)        : ▃ █ ▃  
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :  ▃ ▄▃▁  ▅ █               ▁   
+Activity trend (30d)      : ▃ ▄▃▁  ▅ █               ▁    
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
@@ -1511,7 +1511,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-20 01:43:00Z → 2026-12-27 01:43:00Z
+Week window (UTC)         : 2026-12-20 22:27:59Z → 2026-12-27 22:27:59Z
 Tracks played (7d)        : 5
 Dominant artist           : Morphine
 Cadence classification    : LOW
@@ -1534,7 +1534,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 03:40:06
+Telemetry interval        : 05:28:02
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1572,7 +1572,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-27 01:43:00Z
+Report generated (UTC)    : 2026-12-27 22:27:59Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -1930,9 +1930,9 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 26 December 2026
+From: 04 December 2023 - To: 27 December 2026
 
-Total Time       : 1,090 hrs 7 mins
+Total Time       : 1,090 hrs 24 mins
 Mostly coding in : Other
 Daily average    : 58 mins
 Best day         : 2026-11-26 — 21 hrs 27 mins
@@ -1941,10 +1941,10 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,145 hrs 23 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Bash           180 hrs 46 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.58 %
-Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.05 %
-HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.03 %
+Other          1,148 hrs 17 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Bash           181 hrs 4 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.61 %
+Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.04 %
+HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.02 %
 PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.02 %
 Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.42 %
 C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.01 %
@@ -1953,13 +1953,13 @@ Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○�
 C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.67 %
 YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.50 %
 INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.34 %
-Common Lisp    26 hrs 39 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.45 %
+Common Lisp    26 hrs 39 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.44 %
 CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.03 %
 TeX            13 hrs 34 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.24 %
 Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.11 %
 Vim Script     12 hrs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.10 %
 XML            8 hrs 42 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.80 %
-JSON           7 hrs 8 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.66 %
+JSON           7 hrs 8 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.65 %
 Crontab        7 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.64 %
 samba          6 hrs 24 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.59 %
 conf           5 hrs 44 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.53 %
@@ -1970,18 +1970,18 @@ apache         4 hrs          ○○○○○○○○○○○○○○○○�
 OPERATING SYSTEMS
 -----------------
 Mac            1,464 hrs 30 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          767 hrs 35 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.41 %
+Linux          770 hrs 46 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.69 %
 
 EDITORS - APPS
 --------------
-Firefox        794 hrs 20 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.87 %
-VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.51 %
-Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.57 %
+Firefox        797 hrs 32 mins ●●●●●●●●●●●●●●●●●●●○○○○○○○  73.14 %
+VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.49 %
+Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.56 %
 Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.08 %
 Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.01 %
 ‎WhatsApp      51 hrs 33 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.73 %
 Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.13 %
-Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.63 %
+Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.62 %
 Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.24 %
 Dia            22 hrs 27 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.06 %
 FileZilla      21 hrs 36 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   1.98 %
@@ -2003,7 +2003,7 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 CATEGORIES
 ----------
 Coding         1,325 hrs 27 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       795 hrs 24 mins ●●●●●●●●●●●●●●●●●●◔○○○○○○○  72.96 %
+Browsing       798 hrs 35 mins ●●●●●●●●●●●●●●●●●●●○○○○○○○  73.24 %
 Meeting        62 hrs 28 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.73 %
 AI Coding      34 hrs 26 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
 Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.63 %
@@ -2011,7 +2011,7 @@ Building       0 secs         ○○○○○○○○○○○○○○○○�
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 27/12/2026 03:58:23 UTC
+Last updated     : 28/12/2026 04:27:17 UTC
 
 ```
 <!--END_SECTION:wakastats-->
