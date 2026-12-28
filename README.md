@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-26 00:25:05Z
 Played at (local)         : 2026-12-25 21:25:05 -03
 Local hour                : 21:00
 Daypart                   : EVENING
-Time since play           : 54:31:43
+Time since play           : 66:48:46
 Gap from previous play    : 60:12:20
 ------------------------------------------------------------
 Previous song             : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008
@@ -1441,33 +1441,33 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 5
-Unique tracks             : 5
-Unique artists            : 5
+Observed events           : 4
+Unique tracks             : 4
+Unique artists            : 4
 Replay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%
 Artist diversity          : ██████████████████  100.0%
 Dominant artist           : Morphine
-Dominant artist share     : ████░░░░░░░░░░░░░░  20.0%
+Dominant artist share     : ████░░░░░░░░░░░░░░  25.0%
 Artist switch ratio       : ██████████████████  100.0%
-Longest artist streak     : Amira Elfeky × 1
+Longest artist streak     : Tomasz Stanko Quintet × 1
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
 Night      00–06           : ░░░░░░░░░░░░░░░░░░    0.0%
-Morning    06–12           : ██████████████░░░░   80.0%
+Morning    06–12           : ██████████████░░░░   75.0%
 Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    0.0%
-Evening    18–24           : ████░░░░░░░░░░░░░░   20.0%
+Evening    18–24           : ████░░░░░░░░░░░░░░   25.0%
 Dominant period           : MORNING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-12-21 10:07:10Z
+History first play (7d)   : 2026-12-23 12:06:09Z
 History last play (7d)    : 2026-12-26 00:25:05Z
-Observed time span        : 110:17:55
-Mean inter-play gap       : 27:34:29
-Median inter-play gap     : 25:01:48
+Observed time span        : 60:18:56
+Mean inter-play gap       : 20:06:19
+Median inter-play gap     : 00:04:36
 Longest inactivity gap    : 60:12:20
-Listening intensity       : 0.05 tracks/hour
+Listening intensity       : 0.07 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
@@ -1475,18 +1475,18 @@ Local timezone            : America/Santiago
 Peak hour (24h)           : N/A
 Peak hour (7d)            : 09:00
 Heatmap (24h)             : N/A
-Heatmap (7d)              :        ▃ █           ▃  
+Heatmap (7d)              :          █           ▃  
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : ▃ █ ▃  
+Activity (Mon→Sun)        :   █ ▃  
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
 Activity trend (30d)      :  ▄▃▁  ▅ █               ▁     
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
-Mon                       :        █                
+Mon                       :                         
 Tue                       :                         
 Wed                       :          █              
 Thu                       :                         
@@ -1504,8 +1504,8 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-21 06:56:48Z → 2026-12-28 06:56:48Z
-Tracks played (7d)        : 5
+Week window (UTC)         : 2026-12-21 19:13:51Z → 2026-12-28 19:13:51Z
+Tracks played (7d)        : 4
 Dominant artist           : Morphine
 Cadence classification    : LOW
 ------------------------------------------------------------
@@ -1513,8 +1513,8 @@ SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
 Sessions (24h)            : N/A
-Sessions (7d)             : 3
-Avg inter-play gap        : 27:34:29
+Sessions (7d)             : 2
+Avg inter-play gap        : 20:06:19
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
@@ -1527,7 +1527,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 08:28:49
+Telemetry interval        : 12:17:03
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1535,8 +1535,8 @@ Events retained           : 979
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-25 21:25:05 -03
 Events (24h)              : 0
-Events (7d)               : 5
-Events (30d)              : 112
+Events (7d)               : 4
+Events (30d)              : 105
 Playlist contexts retained: 206
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-28 06:56:48Z
+Report generated (UTC)    : 2026-12-28 19:13:51Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
