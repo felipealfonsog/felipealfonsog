@@ -1,8 +1,59 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-28 19:13:51Z",
+  "updated_utc": "2026-12-29 03:02:54Z",
   "events": [
+    {
+      "track": "Simply Red — Something Got Me Started",
+      "artist": "Simply Red",
+      "title": "Something Got Me Started",
+      "album": "Something Got Me Started",
+      "uri": "spotify:track:3Cbhg7pkJZELf6pcHmqyI1",
+      "url": "https://open.spotify.com/track/3Cbhg7pkJZELf6pcHmqyI1",
+      "artist_ids": [
+        "1fa0cOhromAZdq2xRA4vv8"
+      ],
+      "played_at_utc": "2026-12-28 20:14:19Z",
+      "played_at_local": "2026-12-28 17:14:19 -03",
+      "local_hour": 17,
+      "weekday": 0,
+      "context_type": "artist",
+      "context_uri": "spotify:artist:1fa0cOhromAZdq2xRA4vv8",
+      "context_url": "https://open.spotify.com/artist/1fa0cOhromAZdq2xRA4vv8"
+    },
+    {
+      "track": "Simply Red — Something Got Me Started - 2008 Remaster",
+      "artist": "Simply Red",
+      "title": "Something Got Me Started - 2008 Remaster",
+      "album": "Stars (Collector's Edition)",
+      "uri": "spotify:track:0DJnqFhVWoTDs58JPem5Zh",
+      "url": "https://open.spotify.com/track/0DJnqFhVWoTDs58JPem5Zh",
+      "artist_ids": [
+        "1fa0cOhromAZdq2xRA4vv8"
+      ],
+      "played_at_utc": "2026-12-28 20:12:25Z",
+      "played_at_local": "2026-12-28 17:12:25 -03",
+      "local_hour": 17,
+      "weekday": 0,
+      "context_type": "artist",
+      "context_uri": "spotify:artist:1fa0cOhromAZdq2xRA4vv8",
+      "context_url": "https://open.spotify.com/artist/1fa0cOhromAZdq2xRA4vv8"
+    },
+    {
+      "track": "P.M. Dawn — Set Adrift On Memory Bliss",
+      "artist": "P.M. Dawn",
+      "title": "Set Adrift On Memory Bliss",
+      "album": "Of the Heart, of the Soul and of the Cross: The Utopian Experience",
+      "uri": "spotify:track:7vo0ILIm1He4wo30ikYBHh",
+      "url": "https://open.spotify.com/track/7vo0ILIm1He4wo30ikYBHh",
+      "artist_ids": [
+        "5DgjOwTN6o76J5Gf8MzEoL"
+      ],
+      "played_at_utc": "2026-12-28 20:00:31Z",
+      "played_at_local": "2026-12-28 17:00:31 -03",
+      "local_hour": 17,
+      "weekday": 0
+    },
     {
       "track": "Morphine — Cocoon",
       "artist": "Morphine",
