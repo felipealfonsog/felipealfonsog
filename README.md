@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-28 20:14:19Z
 Played at (local)         : 2026-12-28 17:14:19 -03
 Local hour                : 17:00
 Daypart                   : AFTERNOON
-Time since play           : 16:33:34
+Time since play           : 25:05:24
 Gap from previous play    : 00:01:54
 ------------------------------------------------------------
 Previous song             : Simply Red — Something Got Me Started - 2008 Remaster
@@ -1472,9 +1472,9 @@ Listening intensity       : 0.05 tracks/hour
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 17:00
+Peak hour (24h)           : N/A
 Peak hour (7d)            : 09:00
-Heatmap (24h)             :                  █      
+Heatmap (24h)             : N/A
 Heatmap (7d)              :          █       █   ▃  
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
@@ -1497,14 +1497,14 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 3
-Dominant artist           : Simply Red
-Listening pattern         : Light activity
-Daily activity status     : LOW
+Tracks played (last 24h)  : 0
+Dominant artist           : N/A
+Listening pattern         : No activity
+Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-22 12:47:52Z → 2026-12-29 12:47:52Z
+Week window (UTC)         : 2026-12-22 21:19:42Z → 2026-12-29 21:19:42Z
 Tracks played (7d)        : 7
 Dominant artist           : Simply Red
 Cadence classification    : LOW
@@ -1512,13 +1512,13 @@ Cadence classification    : LOW
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 1
+Sessions (24h)            : N/A
 Sessions (7d)             : 3
 Avg inter-play gap        : 21:21:22
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : soft rock(2)
+Top genres (24h)          : N/A
 Top genres (7d)           : jazz(7) | bebop(5) | cool jazz(5) | hard bop(5) | jazz ballads(4) | free jazz(3)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
@@ -1527,14 +1527,14 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 09:44:59
+Telemetry interval        : 08:31:51
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 982
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-28 17:14:19 -03
-Events (24h)              : 3
+Events (24h)              : 0
 Events (7d)               : 7
 Events (30d)              : 103
 Playlist contexts retained: 206
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-29 12:47:52Z
+Report generated (UTC)    : 2026-12-29 21:19:42Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
