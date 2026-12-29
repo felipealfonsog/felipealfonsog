@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-28 20:14:19Z
 Played at (local)         : 2026-12-28 17:14:19 -03
 Local hour                : 17:00
 Daypart                   : AFTERNOON
-Time since play           : 06:48:35
+Time since play           : 16:33:34
 Gap from previous play    : 00:01:54
 ------------------------------------------------------------
 Previous song             : Simply Red — Something Got Me Started - 2008 Remaster
@@ -1504,7 +1504,7 @@ Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-22 03:02:54Z → 2026-12-29 03:02:54Z
+Week window (UTC)         : 2026-12-22 12:47:52Z → 2026-12-29 12:47:52Z
 Tracks played (7d)        : 7
 Dominant artist           : Simply Red
 Cadence classification    : LOW
@@ -1520,14 +1520,14 @@ GENRE INTEL (inferred)
 ------------------------------------------------------------
 Top genres (24h)          : soft rock(2)
 Top genres (7d)           : jazz(7) | bebop(5) | cool jazz(5) | hard bop(5) | jazz ballads(4) | free jazz(3)
-Artist lookups (this run) : 2 (cached)
+Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Morphine — Cocoon → Simply Red — Something Got Me Started
-Playback timestamp Δ      : 2026-12-26 00:25:05Z → 2026-12-28 20:14:19Z
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 07:49:03
+Telemetry interval        : 09:44:59
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1536,7 +1536,7 @@ Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-28 17:14:19 -03
 Events (24h)              : 3
 Events (7d)               : 7
-Events (30d)              : 104
+Events (30d)              : 103
 Playlist contexts retained: 206
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-29 03:02:54Z
+Report generated (UTC)    : 2026-12-29 12:47:52Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
