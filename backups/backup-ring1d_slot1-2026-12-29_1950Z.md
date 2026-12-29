@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-28_2216Z
+ snapshot_utc : 2026-12-29_1950Z
  ring_days    : 1
  slot         : 1/2
  period_hours : 12
@@ -553,7 +553,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured Goodreads shelf telemetry with validated snapshot continuity.
-# status=ok | mode=network | sync=2026-12-28T16:20:09+00:00 | last_update=2026-12-28T16:20:09+00:00 | last_attempt=2026-12-28T16:20:09+00:00 | source=goodreads_widget
+# status=ok | mode=network | sync=2026-12-29T14:53:11+00:00 | last_update=2026-12-29T14:53:11+00:00 | last_attempt=2026-12-29T14:53:11+00:00 | source=goodreads_widget
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Proyecto Hail Mary — Andy Weir
@@ -671,7 +671,7 @@ ICONOS INICIALES INLINE SVG1
 49. The Count of Monte Cristo — Alexandre Dumas
 50. The Lost Keys of Freemasonry — Manly P. Hall
 
-# Last successful synchronization: 2026-12-28 — 16:20:09 UTC
+# Last successful synchronization: 2026-12-29 — 14:53:11 UTC
 ```
 <!-- GOODREADS:CLI_END -->
 
@@ -1355,69 +1355,69 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : Morphine — Cocoon
-Artist                    : Morphine
-Title                     : Cocoon
-Album                     : Cocoon
-Spotify URI               : spotify:track:1pf9jX7Gp4917jQ1FA04by
-Spotify URL               : https://open.spotify.com/track/1pf9jX7Gp4917jQ1FA04by
+Track                     : Simply Red — Something Got Me Started
+Artist                    : Simply Red
+Title                     : Something Got Me Started
+Album                     : Something Got Me Started
+Spotify URI               : spotify:track:3Cbhg7pkJZELf6pcHmqyI1
+Spotify URL               : https://open.spotify.com/track/3Cbhg7pkJZELf6pcHmqyI1
 ------------------------------------------------------------
-Played at (UTC)           : 2026-12-26 00:25:05Z
-Played at (local)         : 2026-12-25 21:25:05 -03
-Local hour                : 21:00
-Daypart                   : EVENING
-Time since play           : 66:48:46
-Gap from previous play    : 60:12:20
+Played at (UTC)           : 2026-12-28 20:14:19Z
+Played at (local)         : 2026-12-28 17:14:19 -03
+Local hour                : 17:00
+Daypart                   : AFTERNOON
+Time since play           : 16:33:34
+Gap from previous play    : 00:01:54
 ------------------------------------------------------------
-Previous song             : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008
-Same artist as previous   : NO
+Previous song             : Simply Red — Something Got Me Started - 2008 Remaster
+Same artist as previous   : YES
 Same track as previous    : NO
-Track plays (retained)    : 5
-Artist plays (retained)   : 59
+Track plays (retained)    : 1
+Artist plays (retained)   : 2
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-23 09:12:45 -03
-Previous track #2         : Tomasz Stanko Quartet — Trista | 2026-12-23 09:10:45 -03
-Previous track #3         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03
-Previous track #4         : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03
-Previous track #5         : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03
-Previous track #6         : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
-Previous track #7         : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
-Previous track #8         : Morphine — The Only One | 2026-12-07 21:10:29 -03
-Previous track #9         : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
-Previous track #10        : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
-Previous track #11        : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
-Previous track #12        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
-Previous track #13        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
-Previous track #14        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
-Previous track #15        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
-Previous track #16        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
-Previous track #17        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
-Previous track #18        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
-Previous track #19        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
-Previous track #20        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
-Previous track #21        : Morphine — Yes | 2026-12-07 19:32:31 -03
-Previous track #22        : Morphine — Whisper | 2026-12-07 19:30:30 -03
-Previous track #23        : Morphine — Radar | 2026-12-07 19:27:01 -03
-Previous track #24        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
-Previous track #25        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
-Previous track #26        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
-Previous track #27        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
-Previous track #28        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
-Previous track #29        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
-Previous track #30        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
-Previous track #31        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
-Previous track #32        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
-Previous track #33        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
-Previous track #34        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
-Previous track #35        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
-Previous track #36        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
-Previous track #37        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
-Previous track #38        : John Coltrane — Blue World | 2026-12-07 14:47:02 -03
-Previous track #39        : Tomasz Stanko Quartet — Trista | 2026-12-07 14:40:58 -03
-Previous track #40        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-07 14:36:22 -03
+Previous track #1         : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 17:12:25 -03
+Previous track #2         : P.M. Dawn — Set Adrift On Memory Bliss | 2026-12-28 17:00:31 -03
+Previous track #3         : Morphine — Cocoon | 2026-12-25 21:25:05 -03
+Previous track #4         : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-23 09:12:45 -03
+Previous track #5         : Tomasz Stanko Quartet — Trista | 2026-12-23 09:10:45 -03
+Previous track #6         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03
+Previous track #7         : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03
+Previous track #8         : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03
+Previous track #9         : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
+Previous track #10        : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
+Previous track #11        : Morphine — The Only One | 2026-12-07 21:10:29 -03
+Previous track #12        : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
+Previous track #13        : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
+Previous track #14        : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
+Previous track #15        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
+Previous track #16        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
+Previous track #17        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
+Previous track #18        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
+Previous track #19        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
+Previous track #20        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
+Previous track #21        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
+Previous track #22        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
+Previous track #23        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
+Previous track #24        : Morphine — Yes | 2026-12-07 19:32:31 -03
+Previous track #25        : Morphine — Whisper | 2026-12-07 19:30:30 -03
+Previous track #26        : Morphine — Radar | 2026-12-07 19:27:01 -03
+Previous track #27        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03
+Previous track #28        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03
+Previous track #29        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03
+Previous track #30        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03
+Previous track #31        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03
+Previous track #32        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03
+Previous track #33        : Morphine — Cocoon | 2026-12-07 18:40:53 -03
+Previous track #34        : Morphine — Cocoon | 2026-12-07 18:40:25 -03
+Previous track #35        : Morphine — Cocoon | 2026-12-07 18:37:34 -03
+Previous track #36        : Morphine — Cocoon | 2026-12-07 18:37:29 -03
+Previous track #37        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03
+Previous track #38        : Morphine — Cocoon | 2026-12-07 15:01:33 -03
+Previous track #39        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03
+Previous track #40        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
@@ -1448,52 +1448,52 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 4
-Unique tracks             : 4
-Unique artists            : 4
+Observed events           : 7
+Unique tracks             : 7
+Unique artists            : 6
 Replay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%
-Artist diversity          : ██████████████████  100.0%
-Dominant artist           : Morphine
-Dominant artist share     : ████░░░░░░░░░░░░░░  25.0%
-Artist switch ratio       : ██████████████████  100.0%
-Longest artist streak     : Tomasz Stanko Quintet × 1
+Artist diversity          : ███████████████░░░  85.7%
+Dominant artist           : Simply Red
+Dominant artist share     : █████░░░░░░░░░░░░░  28.6%
+Artist switch ratio       : ███████████████░░░  83.3%
+Longest artist streak     : Simply Red × 2
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
 Night      00–06           : ░░░░░░░░░░░░░░░░░░    0.0%
-Morning    06–12           : ██████████████░░░░   75.0%
-Afternoon  12–18           : ░░░░░░░░░░░░░░░░░░    0.0%
-Evening    18–24           : ████░░░░░░░░░░░░░░   25.0%
+Morning    06–12           : ████████░░░░░░░░░░   42.9%
+Afternoon  12–18           : ████████░░░░░░░░░░   42.9%
+Evening    18–24           : ███░░░░░░░░░░░░░░░   14.3%
 Dominant period           : MORNING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
 History first play (7d)   : 2026-12-23 12:06:09Z
-History last play (7d)    : 2026-12-26 00:25:05Z
-Observed time span        : 60:18:56
-Mean inter-play gap       : 20:06:19
-Median inter-play gap     : 00:04:36
-Longest inactivity gap    : 60:12:20
-Listening intensity       : 0.07 tracks/hour
+History last play (7d)    : 2026-12-28 20:14:19Z
+Observed time span        : 128:08:10
+Mean inter-play gap       : 21:21:22
+Median inter-play gap     : 00:08:15
+Longest inactivity gap    : 67:35:26
+Listening intensity       : 0.05 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : N/A
+Peak hour (24h)           : 17:00
 Peak hour (7d)            : 09:00
-Heatmap (24h)             : N/A
-Heatmap (7d)              :          █           ▃  
+Heatmap (24h)             :                  █      
+Heatmap (7d)              :          █       █   ▃  
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        :   █ ▃  
+Activity (Mon→Sun)        : █ █ ▃  
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :  ▄▃▁  ▅ █               ▁     
+Activity trend (30d)      : ▄▃▁  ▅ █               ▁    ▁ 
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
-Mon                       :                         
+Mon                       :                  █      
 Tue                       :                         
 Wed                       :          █              
 Thu                       :                         
@@ -1504,28 +1504,28 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 0
-Dominant artist           : N/A
-Listening pattern         : No activity
-Daily activity status     : NONE
+Tracks played (last 24h)  : 3
+Dominant artist           : Simply Red
+Listening pattern         : Light activity
+Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-21 19:13:51Z → 2026-12-28 19:13:51Z
-Tracks played (7d)        : 4
-Dominant artist           : Morphine
+Week window (UTC)         : 2026-12-22 12:47:52Z → 2026-12-29 12:47:52Z
+Tracks played (7d)        : 7
+Dominant artist           : Simply Red
 Cadence classification    : LOW
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : N/A
-Sessions (7d)             : 2
-Avg inter-play gap        : 20:06:19
+Sessions (24h)            : 1
+Sessions (7d)             : 3
+Avg inter-play gap        : 21:21:22
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : N/A
+Top genres (24h)          : soft rock(2)
 Top genres (7d)           : jazz(7) | bebop(5) | cool jazz(5) | hard bop(5) | jazz ballads(4) | free jazz(3)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
@@ -1534,16 +1534,16 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 12:17:03
+Telemetry interval        : 09:44:59
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 979
+Events retained           : 982
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-12-25 21:25:05 -03
-Events (24h)              : 0
-Events (7d)               : 4
-Events (30d)              : 105
+Newest retained event     : 2026-12-28 17:14:19 -03
+Events (24h)              : 3
+Events (7d)               : 7
+Events (30d)              : 103
 Playlist contexts retained: 206
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1572,7 +1572,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-28 19:13:51Z
+Report generated (UTC)    : 2026-12-29 12:47:52Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -2011,7 +2011,7 @@ Building       0 secs         ○○○○○○○○○○○○○○○○�
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 28/12/2026 15:25:47 UTC
+Last updated     : 29/12/2026 14:26:48 UTC
 
 ```
 <!--END_SECTION:wakastats-->
