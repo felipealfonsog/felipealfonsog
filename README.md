@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-30 03:54:21Z
 Played at (local)         : 2026-12-30 00:54:21 -03
 Local hour                : 00:00
 Daypart                   : NIGHT
-Time since play           : 08:05:09
+Time since play           : 15:48:59
 Gap from previous play    : 00:04:36
 ------------------------------------------------------------
 Previous song             : Tomasz Stanko Quintet — Terminal 7
@@ -1441,33 +1441,33 @@ Context observed (UTC)    : 2026-12-07 23:05:13Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 13
-Unique tracks             : 9
-Unique artists            : 8
-Replay ratio              : ██████░░░░░░░░░░░░  30.8%
-Artist diversity          : ███████████░░░░░░░  61.5%
+Observed events           : 10
+Unique tracks             : 8
+Unique artists            : 7
+Replay ratio              : ████░░░░░░░░░░░░░░  20.0%
+Artist diversity          : █████████████░░░░░  70.0%
 Dominant artist           : Tomasz Stanko Quartet
-Dominant artist share     : ████░░░░░░░░░░░░░░  23.1%
-Artist switch ratio       : ████████████████░░  91.7%
+Dominant artist share     : ████░░░░░░░░░░░░░░  20.0%
+Artist switch ratio       : ████████████████░░  88.9%
 Longest artist streak     : Simply Red × 2
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : ████████░░░░░░░░░░   46.2%
-Morning    06–12           : ████░░░░░░░░░░░░░░   23.1%
-Afternoon  12–18           : ████░░░░░░░░░░░░░░   23.1%
-Evening    18–24           : █░░░░░░░░░░░░░░░░░    7.7%
+Night      00–06           : ███████████░░░░░░░   60.0%
+Morning    06–12           : ░░░░░░░░░░░░░░░░░░    0.0%
+Afternoon  12–18           : █████░░░░░░░░░░░░░   30.0%
+Evening    18–24           : ██░░░░░░░░░░░░░░░░   10.0%
 Dominant period           : NIGHT
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-12-23 12:06:09Z
+History first play (7d)   : 2026-12-26 00:25:05Z
 History last play (7d)    : 2026-12-30 03:54:21Z
-Observed time span        : 159:48:12
-Mean inter-play gap       : 13:19:01
+Observed time span        : 99:29:16
+Mean inter-play gap       : 11:03:15
 Median inter-play gap     : 00:04:36
 Longest inactivity gap    : 67:35:26
-Listening intensity       : 0.08 tracks/hour
+Listening intensity       : 0.10 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
@@ -1475,11 +1475,11 @@ Local timezone            : America/Santiago
 Peak hour (24h)           : 00:00
 Peak hour (7d)            : 00:00
 Heatmap (24h)             : █                       
-Heatmap (7d)              : █        ▄       ▄   ▁  
+Heatmap (7d)              : █                ▄   ▁  
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : ▃ █ ▁  
+Activity (Mon→Sun)        : ▄ █ ▁  
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
 Activity trend (30d)      : ▃▁  ▅ █               ▁    ▁ ▁
 Trend order               : oldest → newest
@@ -1488,7 +1488,7 @@ WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
 Mon                       :                  █      
 Tue                       :                         
-Wed                       : █        ▄              
+Wed                       : █                       
 Thu                       :                         
 Fri                       :                      █  
 Sat                       :                         
@@ -1504,8 +1504,8 @@ Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-23 11:59:29Z → 2026-12-30 11:59:29Z
-Tracks played (7d)        : 13
+Week window (UTC)         : 2026-12-23 19:43:19Z → 2026-12-30 19:43:19Z
+Tracks played (7d)        : 10
 Dominant artist           : Tomasz Stanko Quartet
 Cadence classification    : LOW
 ------------------------------------------------------------
@@ -1513,13 +1513,13 @@ SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
 Sessions (24h)            : 1
-Sessions (7d)             : 4
-Avg inter-play gap        : 13:19:01
+Sessions (7d)             : 3
+Avg inter-play gap        : 11:03:15
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
 Top genres (24h)          : free jazz(5) | jazz(5) | ambient jazz(4) | bebop(1) | cool jazz(1) | hard bop(1)
-Top genres (7d)           : jazz(12) | free jazz(8) | ambient jazz(6) | bebop(6) | cool jazz(6) | hard bop(6)
+Top genres (7d)           : free jazz(5) | jazz(5) | ambient jazz(4) | soft rock(2) | bebop(1) | cool jazz(1)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
@@ -1527,7 +1527,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 06:17:17
+Telemetry interval        : 07:43:51
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1535,7 +1535,7 @@ Events retained           : 988
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-30 00:54:21 -03
 Events (24h)              : 6
-Events (7d)               : 13
+Events (7d)               : 10
 Events (30d)              : 107
 Playlist contexts retained: 212
 Storage mode              : PERSISTENT LOCAL JOURNAL
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-30 11:59:29Z
+Report generated (UTC)    : 2026-12-30 19:43:19Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
