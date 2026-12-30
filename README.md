@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-30 03:54:21Z
 Played at (local)         : 2026-12-30 00:54:21 -03
 Local hour                : 00:00
 Daypart                   : NIGHT
-Time since play           : 01:47:53
+Time since play           : 08:05:09
 Gap from previous play    : 00:04:36
 ------------------------------------------------------------
 Previous song             : Tomasz Stanko Quintet — Terminal 7
@@ -1504,7 +1504,7 @@ Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-23 05:42:13Z → 2026-12-30 05:42:13Z
+Week window (UTC)         : 2026-12-23 11:59:29Z → 2026-12-30 11:59:29Z
 Tracks played (7d)        : 13
 Dominant artist           : Tomasz Stanko Quartet
 Cadence classification    : LOW
@@ -1524,10 +1524,10 @@ Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Simply Red — Something Got Me Started → Tomasz Stanko Quartet — Trista
-Playback timestamp Δ      : 2026-12-28 20:14:19Z → 2026-12-30 03:54:21Z
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 02:55:01
+Telemetry interval        : 06:17:17
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-30 05:42:13Z
+Report generated (UTC)    : 2026-12-30 11:59:29Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
