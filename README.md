@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-28 20:14:19Z
 Played at (local)         : 2026-12-28 17:14:19 -03
 Local hour                : 17:00
 Daypart                   : AFTERNOON
-Time since play           : 25:05:24
+Time since play           : 30:32:55
 Gap from previous play    : 00:01:54
 ------------------------------------------------------------
 Previous song             : Simply Red — Something Got Me Started - 2008 Remaster
@@ -1504,7 +1504,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-22 21:19:42Z → 2026-12-29 21:19:42Z
+Week window (UTC)         : 2026-12-23 02:47:13Z → 2026-12-30 02:47:13Z
 Tracks played (7d)        : 7
 Dominant artist           : Simply Red
 Cadence classification    : LOW
@@ -1527,7 +1527,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 08:31:51
+Telemetry interval        : 05:27:32
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-29 21:19:42Z
+Report generated (UTC)    : 2026-12-30 02:47:13Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
