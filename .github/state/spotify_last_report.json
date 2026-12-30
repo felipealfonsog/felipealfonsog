@@ -1,8 +1,8 @@
 {
-  "report_generated_utc": "2026-12-30 02:47:13Z",
+  "report_generated_utc": "2026-12-30 05:42:13Z",
   "status": "IDLE",
-  "last_track": "Simply Red — Something Got Me Started",
-  "last_played_utc": "2026-12-28 20:14:19Z",
+  "last_track": "Tomasz Stanko Quartet — Trista",
+  "last_played_utc": "2026-12-30 03:54:21Z",
   "sitrep": "AMBER",
   "artist_genre_cache": {
     "2MvVPVskst6WSd1JWA5311": [
@@ -2032,9 +2032,141 @@
     ],
     "5DgjOwTN6o76J5Gf8MzEoL": []
   },
-  "last_successful_report": "SPOTIFY TELEMETRY — CLI FEED (Spotify ©)\n------------------------------------------------------------\nTelemetry source          : Spotify Developer Platform — Playback Telemetry ©\nAcquisition mode          : OAuth2 / automated workflow\nSnapshot type             : Historical playback telemetry + live signal\nObservation window        : 00:30:00\n------------------------------------------------------------\nLAST PLAYED SONG\n------------------------------------------------------------\nTrack                     : Simply Red — Something Got Me Started\nArtist                    : Simply Red\nTitle                     : Something Got Me Started\nAlbum                     : Something Got Me Started\nSpotify URI               : spotify:track:3Cbhg7pkJZELf6pcHmqyI1\nSpotify URL               : https://open.spotify.com/track/3Cbhg7pkJZELf6pcHmqyI1\n------------------------------------------------------------\nPlayed at (UTC)           : 2026-12-28 20:14:19Z\nPlayed at (local)         : 2026-12-28 17:14:19 -03\nLocal hour                : 17:00\nDaypart                   : AFTERNOON\nTime since play           : 30:32:55\nGap from previous play    : 00:01:54\n------------------------------------------------------------\nPrevious song             : Simply Red — Something Got Me Started - 2008 Remaster\nSame artist as previous   : YES\nSame track as previous    : NO\nTrack plays (retained)    : 1\nArtist plays (retained)   : 2\nHistorical source         : Spotify recently-played + persistent journal\n------------------------------------------------------------\nRECENT PLAYBACK HISTORY\n------------------------------------------------------------\nPrevious track #1         : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 17:12:25 -03\nPrevious track #2         : P.M. Dawn — Set Adrift On Memory Bliss | 2026-12-28 17:00:31 -03\nPrevious track #3         : Morphine — Cocoon | 2026-12-25 21:25:05 -03\nPrevious track #4         : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-23 09:12:45 -03\nPrevious track #5         : Tomasz Stanko Quartet — Trista | 2026-12-23 09:10:45 -03\nPrevious track #6         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03\nPrevious track #7         : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03\nPrevious track #8         : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03\nPrevious track #9         : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03\nPrevious track #10        : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03\nPrevious track #11        : Morphine — The Only One | 2026-12-07 21:10:29 -03\nPrevious track #12        : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03\nPrevious track #13        : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03\nPrevious track #14        : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03\nPrevious track #15        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03\nPrevious track #16        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03\nPrevious track #17        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03\nPrevious track #18        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03\nPrevious track #19        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03\nPrevious track #20        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03\nPrevious track #21        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03\nPrevious track #22        : Morphine — Super Sex | 2026-12-07 19:39:29 -03\nPrevious track #23        : Morphine — All Your Way | 2026-12-07 19:35:35 -03\nPrevious track #24        : Morphine — Yes | 2026-12-07 19:32:31 -03\nPrevious track #25        : Morphine — Whisper | 2026-12-07 19:30:30 -03\nPrevious track #26        : Morphine — Radar | 2026-12-07 19:27:01 -03\nPrevious track #27        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03\nPrevious track #28        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03\nPrevious track #29        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03\nPrevious track #30        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03\nPrevious track #31        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03\nPrevious track #32        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03\nPrevious track #33        : Morphine — Cocoon | 2026-12-07 18:40:53 -03\nPrevious track #34        : Morphine — Cocoon | 2026-12-07 18:40:25 -03\nPrevious track #35        : Morphine — Cocoon | 2026-12-07 18:37:34 -03\nPrevious track #36        : Morphine — Cocoon | 2026-12-07 18:37:29 -03\nPrevious track #37        : Morphine — Pretty Face | 2026-12-07 15:07:53 -03\nPrevious track #38        : Morphine — Cocoon | 2026-12-07 15:01:33 -03\nPrevious track #39        : Forward Jazz Series — Homeland | 2026-12-07 14:56:50 -03\nPrevious track #40        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-07 14:52:17 -03\n------------------------------------------------------------\nLAST KNOWN PLAYLISTS\n------------------------------------------------------------\nLast playlist             : Homeland (TV Series) Jazz Collection\nContext observed (local)  : 2026-12-23 09:12:45 -03\nTrack observed in context : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008\nSpotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi\nSpotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi\n------------------------------------------------------------\nPrevious playlist #1      : Felipe’s Heavy, Dark & Drenched in Sound | 2026-12-21 07:07:10 -03\nPrevious playlist #2      : Homeland (TV Series) Jazz Collection | 2026-12-07 14:56:50 -03\nPrevious playlist #3      : Ibiza Sonica | 2026-11-28 09:57:52 -03\nPrevious playlist #4      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03\nPrevious playlist #5      : N/A | 2026-11-20 16:18:30 -03\nPrevious playlist #6      : Calming Sleep Music  | 2026-11-20 13:17:41 -03\nPrevious playlist #7      : N/A | 2026-11-20 13:17:11 -03\nPrevious playlist #8      : Calming Sleep Music  | 2026-11-19 03:25:31 -03\nPrevious playlist #9      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03\n------------------------------------------------------------\nLAST KNOWN PLAYBACK CONTEXT\n------------------------------------------------------------\nLast known device type    : Computer\nLast known device name    : Felipe’s MacBook Air Silicon\nLast known volume         : 100%\nVolume telemetry          : OK\nVolume bar                : ▁▁▂▃▃▄▅▅▆▇▇█\nContext observed (UTC)    : 2026-12-07 23:05:13Z\n------------------------------------------------------------\nPLAYBACK BEHAVIOUR ANALYTICS (7d history)\n------------------------------------------------------------\nObserved events           : 7\nUnique tracks             : 7\nUnique artists            : 6\nReplay ratio              : ░░░░░░░░░░░░░░░░░░  0.0%\nArtist diversity          : ███████████████░░░  85.7%\nDominant artist           : Simply Red\nDominant artist share     : █████░░░░░░░░░░░░░  28.6%\nArtist switch ratio       : ███████████████░░░  83.3%\nLongest artist streak     : Simply Red × 2\n------------------------------------------------------------\nDAYPART DISTRIBUTION (7d history)\n------------------------------------------------------------\nNight      00–06           : ░░░░░░░░░░░░░░░░░░    0.0%\nMorning    06–12           : ████████░░░░░░░░░░   42.9%\nAfternoon  12–18           : ████████░░░░░░░░░░   42.9%\nEvening    18–24           : ███░░░░░░░░░░░░░░░   14.3%\nDominant period           : MORNING\n------------------------------------------------------------\nTEMPORAL PLAYBACK ANALYSIS (7d history)\n------------------------------------------------------------\nHistory first play (7d)   : 2026-12-23 12:06:09Z\nHistory last play (7d)    : 2026-12-28 20:14:19Z\nObserved time span        : 128:08:10\nMean inter-play gap       : 21:21:22\nMedian inter-play gap     : 00:08:15\nLongest inactivity gap    : 67:35:26\nListening intensity       : 0.05 tracks/hour\n------------------------------------------------------------\nLISTENING HOURS (local time)\n------------------------------------------------------------\nLocal timezone            : America/Santiago\nPeak hour (24h)           : N/A\nPeak hour (7d)            : 09:00\nHeatmap (24h)             : N/A\nHeatmap (7d)              :          █       █   ▃  \n------------------------------------------------------------\nWEEK ACTIVITY (7d history)\n------------------------------------------------------------\nActivity (Mon→Sun)        : █ █ ▃  \nDay order                 : Mon Tue Wed Thu Fri Sat Sun\nActivity trend (30d)      : ▄▃▁  ▅ █               ▁    ▁ \nTrend order               : oldest → newest\n------------------------------------------------------------\nWEEKLY HOUR MATRIX (7d history)\n------------------------------------------------------------\nMon                       :                  █      \nTue                       :                         \nWed                       :          █              \nThu                       :                         \nFri                       :                      █  \nSat                       :                         \nSun                       :                         \nHour axis                 : 00      06      12      18     23\n------------------------------------------------------------\nDAILY SPOTIFY SITREP\n------------------------------------------------------------\nTracks played (last 24h)  : 0\nDominant artist           : N/A\nListening pattern         : No activity\nDaily activity status     : NONE\n------------------------------------------------------------\nWEEKLY CADENCE SUMMARY\n------------------------------------------------------------\nWeek window (UTC)         : 2026-12-23 02:47:13Z → 2026-12-30 02:47:13Z\nTracks played (7d)        : 7\nDominant artist           : Simply Red\nCadence classification    : LOW\n------------------------------------------------------------\nSESSION ESTIMATES (inferred)\n------------------------------------------------------------\nSession gap threshold     : 25 minutes\nSessions (24h)            : N/A\nSessions (7d)             : 3\nAvg inter-play gap        : 21:21:22\n------------------------------------------------------------\nGENRE INTEL (inferred)\n------------------------------------------------------------\nTop genres (24h)          : N/A\nTop genres (7d)           : jazz(7) | bebop(5) | cool jazz(5) | hard bop(5) | jazz ballads(4) | free jazz(3)\nArtist lookups (this run) : 0 (cached)\n------------------------------------------------------------\nCHANGE TELEMETRY\n------------------------------------------------------------\nTrack transition          : NO CHANGE\nPlayback timestamp Δ      : NO CHANGE\nState transition          : NO CHANGE\nTelemetry interval        : 05:27:32\n------------------------------------------------------------\nHISTORICAL DATA COVERAGE\n------------------------------------------------------------\nEvents retained           : 982\nOldest retained event     : 2026-08-13 11:54:14 -04\nNewest retained event     : 2026-12-28 17:14:19 -03\nEvents (24h)              : 0\nEvents (7d)               : 7\nEvents (30d)              : 103\nPlaylist contexts retained: 206\nStorage mode              : PERSISTENT LOCAL JOURNAL\nDeduplication             : played_at + track URI\n------------------------------------------------------------\nAPI / AUTHORIZATION TELEMETRY\n------------------------------------------------------------\nAPI response class        : 204 NO CONTENT\nAPI condition             : NORMAL\nAuthorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY\nPlayer endpoint           : 204 NO CONTENT\n------------------------------------------------------------\nDATA INTEGRITY\n------------------------------------------------------------\nData integrity            : OK\nConfidence level          : HIGH\n------------------------------------------------------------\nAUTHORIZATION WATCH\n------------------------------------------------------------\nClient ID state           : CONFIGURED\nClient secret state       : CONFIGURED\nRefresh token state       : PASSING\nUser action required      : NO\nSecret to update          : NONE\nRecovery repository       : felipealfonsog/felipealfonsog.github.io\nRecovery workflow         : update-spotify-callback.yml\nCallback page             : https://felipealfonsog.github.io/spotify-callback.html\nRecovery procedure        : NOT REQUIRED\n------------------------------------------------------------\nReport generated (UTC)    : 2026-12-30 02:47:13Z",
-  "last_successful_report_utc": "2026-12-30 02:47:13Z",
+  "last_successful_report": "SPOTIFY TELEMETRY — CLI FEED (Spotify ©)\n------------------------------------------------------------\nTelemetry source          : Spotify Developer Platform — Playback Telemetry ©\nAcquisition mode          : OAuth2 / automated workflow\nSnapshot type             : Historical playback telemetry + live signal\nObservation window        : 00:30:00\n------------------------------------------------------------\nLAST PLAYED SONG\n------------------------------------------------------------\nTrack                     : Tomasz Stanko Quartet — Trista\nArtist                    : Tomasz Stanko Quartet\nTitle                     : Trista\nAlbum                     : Lontano\nSpotify URI               : spotify:track:4371532zjTS1Llm2ZBxyEn\nSpotify URL               : https://open.spotify.com/track/4371532zjTS1Llm2ZBxyEn\n------------------------------------------------------------\nPlayed at (UTC)           : 2026-12-30 03:54:21Z\nPlayed at (local)         : 2026-12-30 00:54:21 -03\nLocal hour                : 00:00\nDaypart                   : NIGHT\nTime since play           : 01:47:53\nGap from previous play    : 00:04:36\n------------------------------------------------------------\nPrevious song             : Tomasz Stanko Quintet — Terminal 7\nSame artist as previous   : NO\nSame track as previous    : NO\nTrack plays (retained)    : 16\nArtist plays (retained)   : 16\nHistorical source         : Spotify recently-played + persistent journal\n------------------------------------------------------------\nRECENT PLAYBACK HISTORY\n------------------------------------------------------------\nPrevious track #1         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:49:45 -03\nPrevious track #2         : Forward Jazz Series — Homeland (Series) | 2026-12-30 00:44:19 -03\nPrevious track #3         : John Coltrane — Blue World | 2026-12-30 00:41:40 -03\nPrevious track #4         : Tomasz Stanko Quartet — Trista | 2026-12-30 00:38:40 -03\nPrevious track #5         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:34:04 -03\nPrevious track #6         : Simply Red — Something Got Me Started | 2026-12-28 17:14:19 -03\nPrevious track #7         : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 17:12:25 -03\nPrevious track #8         : P.M. Dawn — Set Adrift On Memory Bliss | 2026-12-28 17:00:31 -03\nPrevious track #9         : Morphine — Cocoon | 2026-12-25 21:25:05 -03\nPrevious track #10        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-23 09:12:45 -03\nPrevious track #11        : Tomasz Stanko Quartet — Trista | 2026-12-23 09:10:45 -03\nPrevious track #12        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03\nPrevious track #13        : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03\nPrevious track #14        : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03\nPrevious track #15        : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03\nPrevious track #16        : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03\nPrevious track #17        : Morphine — The Only One | 2026-12-07 21:10:29 -03\nPrevious track #18        : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03\nPrevious track #19        : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03\nPrevious track #20        : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03\nPrevious track #21        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03\nPrevious track #22        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03\nPrevious track #23        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03\nPrevious track #24        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03\nPrevious track #25        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03\nPrevious track #26        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03\nPrevious track #27        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03\nPrevious track #28        : Morphine — Super Sex | 2026-12-07 19:39:29 -03\nPrevious track #29        : Morphine — All Your Way | 2026-12-07 19:35:35 -03\nPrevious track #30        : Morphine — Yes | 2026-12-07 19:32:31 -03\nPrevious track #31        : Morphine — Whisper | 2026-12-07 19:30:30 -03\nPrevious track #32        : Morphine — Radar | 2026-12-07 19:27:01 -03\nPrevious track #33        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03\nPrevious track #34        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03\nPrevious track #35        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03\nPrevious track #36        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03\nPrevious track #37        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03\nPrevious track #38        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03\nPrevious track #39        : Morphine — Cocoon | 2026-12-07 18:40:53 -03\nPrevious track #40        : Morphine — Cocoon | 2026-12-07 18:40:25 -03\n------------------------------------------------------------\nLAST KNOWN PLAYLISTS\n------------------------------------------------------------\nLast playlist             : Homeland (TV Series) Jazz Collection\nContext observed (local)  : 2026-12-30 00:54:21 -03\nTrack observed in context : Tomasz Stanko Quartet — Trista\nSpotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi\nSpotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi\n------------------------------------------------------------\nPrevious playlist #1      : Felipe’s Heavy, Dark & Drenched in Sound | 2026-12-21 07:07:10 -03\nPrevious playlist #2      : Homeland (TV Series) Jazz Collection | 2026-12-07 14:56:50 -03\nPrevious playlist #3      : Ibiza Sonica | 2026-11-28 09:57:52 -03\nPrevious playlist #4      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03\nPrevious playlist #5      : N/A | 2026-11-20 16:18:30 -03\nPrevious playlist #6      : Calming Sleep Music  | 2026-11-20 13:17:41 -03\nPrevious playlist #7      : N/A | 2026-11-20 13:17:11 -03\nPrevious playlist #8      : Calming Sleep Music  | 2026-11-19 03:25:31 -03\nPrevious playlist #9      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03\n------------------------------------------------------------\nLAST KNOWN PLAYBACK CONTEXT\n------------------------------------------------------------\nLast known device type    : Computer\nLast known device name    : Felipe’s MacBook Air Silicon\nLast known volume         : 100%\nVolume telemetry          : OK\nVolume bar                : ▁▁▂▃▃▄▅▅▆▇▇█\nContext observed (UTC)    : 2026-12-07 23:05:13Z\n------------------------------------------------------------\nPLAYBACK BEHAVIOUR ANALYTICS (7d history)\n------------------------------------------------------------\nObserved events           : 13\nUnique tracks             : 9\nUnique artists            : 8\nReplay ratio              : ██████░░░░░░░░░░░░  30.8%\nArtist diversity          : ███████████░░░░░░░  61.5%\nDominant artist           : Tomasz Stanko Quartet\nDominant artist share     : ████░░░░░░░░░░░░░░  23.1%\nArtist switch ratio       : ████████████████░░  91.7%\nLongest artist streak     : Simply Red × 2\n------------------------------------------------------------\nDAYPART DISTRIBUTION (7d history)\n------------------------------------------------------------\nNight      00–06           : ████████░░░░░░░░░░   46.2%\nMorning    06–12           : ████░░░░░░░░░░░░░░   23.1%\nAfternoon  12–18           : ████░░░░░░░░░░░░░░   23.1%\nEvening    18–24           : █░░░░░░░░░░░░░░░░░    7.7%\nDominant period           : NIGHT\n------------------------------------------------------------\nTEMPORAL PLAYBACK ANALYSIS (7d history)\n------------------------------------------------------------\nHistory first play (7d)   : 2026-12-23 12:06:09Z\nHistory last play (7d)    : 2026-12-30 03:54:21Z\nObserved time span        : 159:48:12\nMean inter-play gap       : 13:19:01\nMedian inter-play gap     : 00:04:36\nLongest inactivity gap    : 67:35:26\nListening intensity       : 0.08 tracks/hour\n------------------------------------------------------------\nLISTENING HOURS (local time)\n------------------------------------------------------------\nLocal timezone            : America/Santiago\nPeak hour (24h)           : 00:00\nPeak hour (7d)            : 00:00\nHeatmap (24h)             : █                       \nHeatmap (7d)              : █        ▄       ▄   ▁  \n------------------------------------------------------------\nWEEK ACTIVITY (7d history)\n------------------------------------------------------------\nActivity (Mon→Sun)        : ▃ █ ▁  \nDay order                 : Mon Tue Wed Thu Fri Sat Sun\nActivity trend (30d)      : ▃▁  ▅ █               ▁    ▁ ▁\nTrend order               : oldest → newest\n------------------------------------------------------------\nWEEKLY HOUR MATRIX (7d history)\n------------------------------------------------------------\nMon                       :                  █      \nTue                       :                         \nWed                       : █        ▄              \nThu                       :                         \nFri                       :                      █  \nSat                       :                         \nSun                       :                         \nHour axis                 : 00      06      12      18     23\n------------------------------------------------------------\nDAILY SPOTIFY SITREP\n------------------------------------------------------------\nTracks played (last 24h)  : 6\nDominant artist           : Tomasz Stanko Quartet\nListening pattern         : Light activity\nDaily activity status     : LOW\n------------------------------------------------------------\nWEEKLY CADENCE SUMMARY\n------------------------------------------------------------\nWeek window (UTC)         : 2026-12-23 05:42:13Z → 2026-12-30 05:42:13Z\nTracks played (7d)        : 13\nDominant artist           : Tomasz Stanko Quartet\nCadence classification    : LOW\n------------------------------------------------------------\nSESSION ESTIMATES (inferred)\n------------------------------------------------------------\nSession gap threshold     : 25 minutes\nSessions (24h)            : 1\nSessions (7d)             : 4\nAvg inter-play gap        : 13:19:01\n------------------------------------------------------------\nGENRE INTEL (inferred)\n------------------------------------------------------------\nTop genres (24h)          : free jazz(5) | jazz(5) | ambient jazz(4) | bebop(1) | cool jazz(1) | hard bop(1)\nTop genres (7d)           : jazz(12) | free jazz(8) | ambient jazz(6) | bebop(6) | cool jazz(6) | hard bop(6)\nArtist lookups (this run) : 0 (cached)\n------------------------------------------------------------\nCHANGE TELEMETRY\n------------------------------------------------------------\nTrack transition          : Simply Red — Something Got Me Started → Tomasz Stanko Quartet — Trista\nPlayback timestamp Δ      : 2026-12-28 20:14:19Z → 2026-12-30 03:54:21Z\nState transition          : NO CHANGE\nTelemetry interval        : 02:55:01\n------------------------------------------------------------\nHISTORICAL DATA COVERAGE\n------------------------------------------------------------\nEvents retained           : 988\nOldest retained event     : 2026-08-13 11:54:14 -04\nNewest retained event     : 2026-12-30 00:54:21 -03\nEvents (24h)              : 6\nEvents (7d)               : 13\nEvents (30d)              : 107\nPlaylist contexts retained: 212\nStorage mode              : PERSISTENT LOCAL JOURNAL\nDeduplication             : played_at + track URI\n------------------------------------------------------------\nAPI / AUTHORIZATION TELEMETRY\n------------------------------------------------------------\nAPI response class        : 204 NO CONTENT\nAPI condition             : NORMAL\nAuthorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY\nPlayer endpoint           : 204 NO CONTENT\n------------------------------------------------------------\nDATA INTEGRITY\n------------------------------------------------------------\nData integrity            : OK\nConfidence level          : HIGH\n------------------------------------------------------------\nAUTHORIZATION WATCH\n------------------------------------------------------------\nClient ID state           : CONFIGURED\nClient secret state       : CONFIGURED\nRefresh token state       : PASSING\nUser action required      : NO\nSecret to update          : NONE\nRecovery repository       : felipealfonsog/felipealfonsog.github.io\nRecovery workflow         : update-spotify-callback.yml\nCallback page             : https://felipealfonsog.github.io/spotify-callback.html\nRecovery procedure        : NOT REQUIRED\n------------------------------------------------------------\nReport generated (UTC)    : 2026-12-30 05:42:13Z",
+  "last_successful_report_utc": "2026-12-30 05:42:13Z",
   "recent_playback_history": [
+    {
+      "track": "Tomasz Stanko Quartet — Trista",
+      "artist": "Tomasz Stanko Quartet",
+      "title": "Trista",
+      "album": "Lontano",
+      "uri": "spotify:track:4371532zjTS1Llm2ZBxyEn",
+      "url": "https://open.spotify.com/track/4371532zjTS1Llm2ZBxyEn",
+      "artist_ids": [
+        "1sP0KjKWioXmkh9vUKb1fP"
+      ],
+      "played_at_utc": "2026-12-30 03:54:21Z",
+      "played_at_local": "2026-12-30 00:54:21 -03",
+      "local_hour": 0,
+      "weekday": 2,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
+    {
+      "track": "Tomasz Stanko Quintet — Terminal 7",
+      "artist": "Tomasz Stanko Quintet",
+      "title": "Terminal 7",
+      "album": "Dark Eyes",
+      "uri": "spotify:track:2qPNrEIImCaJ47KCKXBFAh",
+      "url": "https://open.spotify.com/track/2qPNrEIImCaJ47KCKXBFAh",
+      "artist_ids": [
+        "58Ieh2itn2s2DnnTA3mwTE"
+      ],
+      "played_at_utc": "2026-12-30 03:49:45Z",
+      "played_at_local": "2026-12-30 00:49:45 -03",
+      "local_hour": 0,
+      "weekday": 2,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
+    {
+      "track": "Forward Jazz Series — Homeland (Series)",
+      "artist": "Forward Jazz Series",
+      "title": "Homeland (Series)",
+      "album": "House of Cards / Homeland",
+      "uri": "spotify:track:6ym5D2NmHq0BL6D8GSbNTF",
+      "url": "https://open.spotify.com/track/6ym5D2NmHq0BL6D8GSbNTF",
+      "artist_ids": [
+        "6g5FKA0bGBfPxzuz6OvGEA"
+      ],
+      "played_at_utc": "2026-12-30 03:44:19Z",
+      "played_at_local": "2026-12-30 00:44:19 -03",
+      "local_hour": 0,
+      "weekday": 2,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
+    {
+      "track": "John Coltrane — Blue World",
+      "artist": "John Coltrane",
+      "title": "Blue World",
+      "album": "Blue World",
+      "uri": "spotify:track:0RHEzMQT9Vw9GvSdVA5TLC",
+      "url": "https://open.spotify.com/track/0RHEzMQT9Vw9GvSdVA5TLC",
+      "artist_ids": [
+        "2hGh5VOeeqimQFxqXvfCUf"
+      ],
+      "played_at_utc": "2026-12-30 03:41:40Z",
+      "played_at_local": "2026-12-30 00:41:40 -03",
+      "local_hour": 0,
+      "weekday": 2,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
+    {
+      "track": "Tomasz Stanko Quartet — Trista",
+      "artist": "Tomasz Stanko Quartet",
+      "title": "Trista",
+      "album": "Lontano",
+      "uri": "spotify:track:4371532zjTS1Llm2ZBxyEn",
+      "url": "https://open.spotify.com/track/4371532zjTS1Llm2ZBxyEn",
+      "artist_ids": [
+        "1sP0KjKWioXmkh9vUKb1fP"
+      ],
+      "played_at_utc": "2026-12-30 03:38:40Z",
+      "played_at_local": "2026-12-30 00:38:40 -03",
+      "local_hour": 0,
+      "weekday": 2,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
+    {
+      "track": "Tomasz Stanko Quintet — Terminal 7",
+      "artist": "Tomasz Stanko Quintet",
+      "title": "Terminal 7",
+      "album": "Dark Eyes",
+      "uri": "spotify:track:2qPNrEIImCaJ47KCKXBFAh",
+      "url": "https://open.spotify.com/track/2qPNrEIImCaJ47KCKXBFAh",
+      "artist_ids": [
+        "58Ieh2itn2s2DnnTA3mwTE"
+      ],
+      "played_at_utc": "2026-12-30 03:34:04Z",
+      "played_at_local": "2026-12-30 00:34:04 -03",
+      "local_hour": 0,
+      "weekday": 2,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
     {
       "track": "Simply Red — Something Got Me Started",
       "artist": "Simply Red",
@@ -2681,126 +2813,6 @@
       "context_type": "album",
       "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
       "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Cocoon",
-      "artist": "Morphine",
-      "title": "Cocoon",
-      "album": "Cocoon",
-      "uri": "spotify:track:1pf9jX7Gp4917jQ1FA04by",
-      "url": "https://open.spotify.com/track/1pf9jX7Gp4917jQ1FA04by",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 21:37:34Z",
-      "played_at_local": "2026-12-07 18:37:34 -03",
-      "local_hour": 18,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Cocoon",
-      "artist": "Morphine",
-      "title": "Cocoon",
-      "album": "Cocoon",
-      "uri": "spotify:track:4r4IzMPDhN0CK5IoZXDW9n",
-      "url": "https://open.spotify.com/track/4r4IzMPDhN0CK5IoZXDW9n",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 21:37:29Z",
-      "played_at_local": "2026-12-07 18:37:29 -03",
-      "local_hour": 18,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Pretty Face",
-      "artist": "Morphine",
-      "title": "Pretty Face",
-      "album": "Cocoon",
-      "uri": "spotify:track:2pajMqsbRkwdUppNmjxdC7",
-      "url": "https://open.spotify.com/track/2pajMqsbRkwdUppNmjxdC7",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 18:07:53Z",
-      "played_at_local": "2026-12-07 15:07:53 -03",
-      "local_hour": 15,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Cocoon",
-      "artist": "Morphine",
-      "title": "Cocoon",
-      "album": "Cocoon",
-      "uri": "spotify:track:1pf9jX7Gp4917jQ1FA04by",
-      "url": "https://open.spotify.com/track/1pf9jX7Gp4917jQ1FA04by",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 18:01:33Z",
-      "played_at_local": "2026-12-07 15:01:33 -03",
-      "local_hour": 15,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Forward Jazz Series — Homeland",
-      "artist": "Forward Jazz Series",
-      "title": "Homeland",
-      "album": "House of Cards / Homeland",
-      "uri": "spotify:track:24QymaqOFWCnhctkCrNCta",
-      "url": "https://open.spotify.com/track/24QymaqOFWCnhctkCrNCta",
-      "artist_ids": [
-        "6g5FKA0bGBfPxzuz6OvGEA"
-      ],
-      "played_at_utc": "2026-12-07 17:56:50Z",
-      "played_at_local": "2026-12-07 14:56:50 -03",
-      "local_hour": 14,
-      "weekday": 0,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_name": "Homeland (TV Series) Jazz Collection",
-      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
-    },
-    {
-      "track": "Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008",
-      "artist": "Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath",
-      "title": "Airegin - RVG Remastered 2008",
-      "album": "Bags' Groove (Rudy Van Gelder 2008 Remaster)",
-      "uri": "spotify:track:6KvK5mvFIx4JjfVU0gjl7j",
-      "url": "https://open.spotify.com/track/6KvK5mvFIx4JjfVU0gjl7j",
-      "artist_ids": [
-        "0kbYTNQb4Pb1rPbbaF0pT4",
-        "1VEzN9lxvG6KPR3QQGsebR",
-        "5ZATfKurLqflrBhv2FLht5",
-        "7xwlN7fhoOwNgDmRTwYZOa",
-        "0vKbTTNdtagd8xiERj6Szb"
-      ],
-      "played_at_utc": "2026-12-07 17:52:17Z",
-      "played_at_local": "2026-12-07 14:52:17 -03",
-      "local_hour": 14,
-      "weekday": 0,
-      "context_type": "playlist",
-      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_name": "Homeland (TV Series) Jazz Collection",
-      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
-      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
     }
   ],
   "last_known_device_type": "Computer",
@@ -2808,25 +2820,25 @@
   "last_known_volume_percent": 100,
   "last_known_volume_telemetry": "OK",
   "historical_listening_snapshot": {
-    "captured_utc": "2026-12-30 02:47:13Z",
-    "week_window_utc": "2026-12-23 02:47:13Z → 2026-12-30 02:47:13Z",
-    "tracks_24h": 0,
-    "tracks_7d": 7,
-    "dominant_artist_24h": "N/A",
-    "dominant_artist_7d": "Simply Red",
-    "listening_pattern_24h": "No activity",
-    "activity_status_24h": "NONE",
+    "captured_utc": "2026-12-30 05:42:13Z",
+    "week_window_utc": "2026-12-23 05:42:13Z → 2026-12-30 05:42:13Z",
+    "tracks_24h": 6,
+    "tracks_7d": 13,
+    "dominant_artist_24h": "Tomasz Stanko Quartet",
+    "dominant_artist_7d": "Tomasz Stanko Quartet",
+    "listening_pattern_24h": "Light activity",
+    "activity_status_24h": "LOW",
     "cadence_7d": "LOW",
     "local_timezone": "America/Santiago",
-    "peak_hour_24h": "N/A",
-    "peak_hour_7d": "09:00",
-    "heatmap_24h": "N/A",
-    "heatmap_7d": "         █       █   ▃  ",
-    "sessions_24h": "N/A",
-    "sessions_7d": 3,
-    "avg_inter_play_gap_7d": "21:21:22",
-    "top_genres_24h": "N/A",
-    "top_genres_7d": "jazz(7) | bebop(5) | cool jazz(5) | hard bop(5) | jazz ballads(4) | free jazz(3)"
+    "peak_hour_24h": "00:00",
+    "peak_hour_7d": "00:00",
+    "heatmap_24h": "█                       ",
+    "heatmap_7d": "█        ▄       ▄   ▁  ",
+    "sessions_24h": 1,
+    "sessions_7d": 4,
+    "avg_inter_play_gap_7d": "13:19:01",
+    "top_genres_24h": "free jazz(5) | jazz(5) | ambient jazz(4) | bebop(1) | cool jazz(1) | hard bop(1)",
+    "top_genres_7d": "jazz(12) | free jazz(8) | ambient jazz(6) | bebop(6) | cool jazz(6) | hard bop(6)"
   },
   "last_known_device_captured_utc": "2026-12-07 23:05:13Z"
 }
