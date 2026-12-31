@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-31 01:08:00Z",
+  "updated_utc": "2026-12-31 09:35:51Z",
   "events": [
+    {
+      "track": "The Chemical Brothers — Hoops",
+      "artist": "The Chemical Brothers",
+      "title": "Hoops",
+      "album": "Come With Us",
+      "uri": "spotify:track:0HQMPsoGJAdTcF8UEAJTu5",
+      "url": "https://open.spotify.com/track/0HQMPsoGJAdTcF8UEAJTu5",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-31 01:08:13Z",
+      "played_at_local": "2026-12-30 22:08:13 -03",
+      "local_hour": 22,
+      "weekday": 2
+    },
     {
       "track": "The Chemical Brothers — Free Yourself",
       "artist": "The Chemical Brothers",
@@ -86,6 +101,24 @@
       ],
       "played_at_utc": "2026-12-30 23:25:34Z",
       "played_at_local": "2026-12-30 20:25:34 -03",
+      "local_hour": 20,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:3ZLXrrrtNcyyJP5lqwGEVL",
+      "context_url": "https://open.spotify.com/album/3ZLXrrrtNcyyJP5lqwGEVL"
+    },
+    {
+      "track": "The Chemical Brothers — Block Rockin' Beats",
+      "artist": "The Chemical Brothers",
+      "title": "Block Rockin' Beats",
+      "album": "Dig Your Own Hole (25th Anniversary Edition)",
+      "uri": "spotify:track:12Cwf8dl3tp87NI01jPbDS",
+      "url": "https://open.spotify.com/track/12Cwf8dl3tp87NI01jPbDS",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-30 23:07:44Z",
+      "played_at_local": "2026-12-30 20:07:44 -03",
       "local_hour": 20,
       "weekday": 2,
       "context_type": "album",
@@ -18766,6 +18799,16 @@
     }
   ],
   "playback_context": [
+    {
+      "captured_utc": "2026-12-31 09:35:51Z",
+      "is_playing": false,
+      "track": null,
+      "playback_state": "OFFLINE (no active session)",
+      "device_type": null,
+      "device_name": null,
+      "volume_percent": null,
+      "volume_telemetry": "NO ACTIVE SESSION"
+    },
     {
       "captured_utc": "2026-12-31 01:08:00Z",
       "is_playing": true,
