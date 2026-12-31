@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-31 01:08:13Z
 Played at (local)         : 2026-12-30 22:08:13 -03
 Local hour                : 22:00
 Daypart                   : EVENING
-Time since play           : 08:27:39
+Time since play           : 16:49:22
 Gap from previous play    : 00:06:28
 ------------------------------------------------------------
 Previous song             : The Chemical Brothers — Free Yourself
@@ -1504,7 +1504,7 @@ Daily activity status     : MEDIUM
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-24 09:35:51Z → 2026-12-31 09:35:51Z
+Week window (UTC)         : 2026-12-24 17:57:34Z → 2026-12-31 17:57:34Z
 Tracks played (7d)        : 21
 Dominant artist           : The Chemical Brothers
 Cadence classification    : MEDIUM
@@ -1524,10 +1524,10 @@ Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : The Chemical Brothers — Free Yourself → The Chemical Brothers — Hoops
-Playback timestamp Δ      : 2026-12-31 01:01:45Z → 2026-12-31 01:08:13Z
-State transition          : PLAYING → IDLE
-Telemetry interval        : 08:27:52
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
+State transition          : NO CHANGE
+Telemetry interval        : 08:21:44
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-31 09:35:51Z
+Report generated (UTC)    : 2026-12-31 17:57:34Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
