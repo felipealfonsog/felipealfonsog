@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-31 01:08:13Z
 Played at (local)         : 2026-12-30 22:08:13 -03
 Local hour                : 22:00
 Daypart                   : EVENING
-Time since play           : 16:49:22
+Time since play           : 22:35:04
 Gap from previous play    : 00:06:28
 ------------------------------------------------------------
 Previous song             : The Chemical Brothers — Free Yourself
@@ -1472,9 +1472,9 @@ Listening intensity       : 0.17 tracks/hour
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 20:00
+Peak hour (24h)           : 21:00
 Peak hour (7d)            : 00:00
-Heatmap (24h)             :                    ▂█▆▄ 
+Heatmap (24h)             :                      █▅ 
 Heatmap (7d)              : █                ▄▁▁▅▅▃ 
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
@@ -1497,14 +1497,14 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 10
+Tracks played (last 24h)  : 5
 Dominant artist           : The Chemical Brothers
-Listening pattern         : Regular cadence
-Daily activity status     : MEDIUM
+Listening pattern         : Light activity
+Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-24 17:57:34Z → 2026-12-31 17:57:34Z
+Week window (UTC)         : 2026-12-24 23:43:16Z → 2026-12-31 23:43:16Z
 Tracks played (7d)        : 21
 Dominant artist           : The Chemical Brothers
 Cadence classification    : MEDIUM
@@ -1512,13 +1512,13 @@ Cadence classification    : MEDIUM
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 3
+Sessions (24h)            : 2
 Sessions (7d)             : 7
 Avg inter-play gap        : 06:02:09
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : alternative dance(9) | big beat(9) | breakbeat(9) | electronic(9) | anti-folk(1) | bebop(1)
+Top genres (24h)          : alternative dance(5) | big beat(5) | breakbeat(5) | electronic(5) | anti-folk(1) | east coast hip hop(1)
 Top genres (7d)           : alternative dance(9) | big beat(9) | breakbeat(9) | electronic(9) | free jazz(6) | jazz(6)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
@@ -1527,16 +1527,16 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 08:21:44
+Telemetry interval        : 05:45:43
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
 Events retained           : 999
 Oldest retained event     : 2026-08-13 11:54:14 -04
 Newest retained event     : 2026-12-30 22:08:13 -03
-Events (24h)              : 10
+Events (24h)              : 5
 Events (7d)               : 21
-Events (30d)              : 101
+Events (30d)              : 99
 Playlist contexts retained: 213
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-31 17:57:34Z
+Report generated (UTC)    : 2026-12-31 23:43:16Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
