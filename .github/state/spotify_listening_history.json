@@ -1,8 +1,155 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2026-12-30 19:43:19Z",
+  "updated_utc": "2026-12-31 01:08:00Z",
   "events": [
+    {
+      "track": "The Chemical Brothers — Free Yourself",
+      "artist": "The Chemical Brothers",
+      "title": "Free Yourself",
+      "album": "No Geography",
+      "uri": "spotify:track:3wbdyLeVrYGv5wfSQSqwMU",
+      "url": "https://open.spotify.com/track/3wbdyLeVrYGv5wfSQSqwMU",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-31 01:01:45Z",
+      "played_at_local": "2026-12-30 22:01:45 -03",
+      "local_hour": 22,
+      "weekday": 2
+    },
+    {
+      "track": "The Chemical Brothers — Free Yourself",
+      "artist": "The Chemical Brothers",
+      "title": "Free Yourself",
+      "album": "No Geography",
+      "uri": "spotify:track:3wbdyLeVrYGv5wfSQSqwMU",
+      "url": "https://open.spotify.com/track/3wbdyLeVrYGv5wfSQSqwMU",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-31 00:21:38Z",
+      "played_at_local": "2026-12-30 21:21:38 -03",
+      "local_hour": 21,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:7d1KwAPdMEBqCERVsKRUox",
+      "context_url": "https://open.spotify.com/album/7d1KwAPdMEBqCERVsKRUox"
+    },
+    {
+      "track": "The Chemical Brothers, Beck — Wide Open",
+      "artist": "The Chemical Brothers, Beck",
+      "title": "Wide Open",
+      "album": "Born In The Echoes",
+      "uri": "spotify:track:702bgtK1RC080O8pozq94S",
+      "url": "https://open.spotify.com/track/702bgtK1RC080O8pozq94S",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo",
+        "3vbKDsSS70ZX9D2OcvbZmS"
+      ],
+      "played_at_utc": "2026-12-31 00:15:44Z",
+      "played_at_local": "2026-12-30 21:15:44 -03",
+      "local_hour": 21,
+      "weekday": 2,
+      "context_type": "artist",
+      "context_uri": "spotify:artist:1GhPHrq36VKCY3ucVaZCfo",
+      "context_url": "https://open.spotify.com/artist/1GhPHrq36VKCY3ucVaZCfo"
+    },
+    {
+      "track": "The Chemical Brothers, Q-Tip — Go",
+      "artist": "The Chemical Brothers, Q-Tip",
+      "title": "Go",
+      "album": "Born In The Echoes",
+      "uri": "spotify:track:2cNjgoSh1TBHFQIhfzRJUE",
+      "url": "https://open.spotify.com/track/2cNjgoSh1TBHFQIhfzRJUE",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo",
+        "3ZotbHeyVQKxQCPDJuQ4SU"
+      ],
+      "played_at_utc": "2026-12-31 00:09:49Z",
+      "played_at_local": "2026-12-30 21:09:49 -03",
+      "local_hour": 21,
+      "weekday": 2,
+      "context_type": "artist",
+      "context_uri": "spotify:artist:1GhPHrq36VKCY3ucVaZCfo",
+      "context_url": "https://open.spotify.com/artist/1GhPHrq36VKCY3ucVaZCfo"
+    },
+    {
+      "track": "The Chemical Brothers — Block Rockin' Beats",
+      "artist": "The Chemical Brothers",
+      "title": "Block Rockin' Beats",
+      "album": "Dig Your Own Hole (25th Anniversary Edition)",
+      "uri": "spotify:track:12Cwf8dl3tp87NI01jPbDS",
+      "url": "https://open.spotify.com/track/12Cwf8dl3tp87NI01jPbDS",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-30 23:25:34Z",
+      "played_at_local": "2026-12-30 20:25:34 -03",
+      "local_hour": 20,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:3ZLXrrrtNcyyJP5lqwGEVL",
+      "context_url": "https://open.spotify.com/album/3ZLXrrrtNcyyJP5lqwGEVL"
+    },
+    {
+      "track": "The Chemical Brothers — Elektrobank",
+      "artist": "The Chemical Brothers",
+      "title": "Elektrobank",
+      "album": "Elektrobank",
+      "uri": "spotify:track:4cu5KmE4cy5KHNRBW5Wsxl",
+      "url": "https://open.spotify.com/track/4cu5KmE4cy5KHNRBW5Wsxl",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-30 23:06:41Z",
+      "played_at_local": "2026-12-30 20:06:41 -03",
+      "local_hour": 20,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:3ZLXrrrtNcyyJP5lqwGEVL",
+      "context_url": "https://open.spotify.com/album/3ZLXrrrtNcyyJP5lqwGEVL"
+    },
+    {
+      "track": "The Chemical Brothers — Elektrobank",
+      "artist": "The Chemical Brothers",
+      "title": "Elektrobank",
+      "album": "Dig Your Own Hole (25th Anniversary Edition)",
+      "uri": "spotify:track:7vG3zeL9baCSAJjWNBYBr7",
+      "url": "https://open.spotify.com/track/7vG3zeL9baCSAJjWNBYBr7",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-30 23:03:49Z",
+      "played_at_local": "2026-12-30 20:03:49 -03",
+      "local_hour": 20,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:3ZLXrrrtNcyyJP5lqwGEVL",
+      "context_url": "https://open.spotify.com/album/3ZLXrrrtNcyyJP5lqwGEVL"
+    },
+    {
+      "track": "John Coltrane — Blue World",
+      "artist": "John Coltrane",
+      "title": "Blue World",
+      "album": "Blue World",
+      "uri": "spotify:track:0RHEzMQT9Vw9GvSdVA5TLC",
+      "url": "https://open.spotify.com/track/0RHEzMQT9Vw9GvSdVA5TLC",
+      "artist_ids": [
+        "2hGh5VOeeqimQFxqXvfCUf"
+      ],
+      "played_at_utc": "2026-12-30 22:59:09Z",
+      "played_at_local": "2026-12-30 19:59:09 -03",
+      "local_hour": 19,
+      "weekday": 2,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
     {
       "track": "Tomasz Stanko Quartet — Trista",
       "artist": "Tomasz Stanko Quartet",
@@ -134,6 +281,24 @@
       "playlist_name": "Homeland (TV Series) Jazz Collection",
       "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
       "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
+    {
+      "track": "Simply Red — Something Got Me Started - 2008 Remaster",
+      "artist": "Simply Red",
+      "title": "Something Got Me Started - 2008 Remaster",
+      "album": "Stars (Collector's Edition)",
+      "uri": "spotify:track:0DJnqFhVWoTDs58JPem5Zh",
+      "url": "https://open.spotify.com/track/0DJnqFhVWoTDs58JPem5Zh",
+      "artist_ids": [
+        "1fa0cOhromAZdq2xRA4vv8"
+      ],
+      "played_at_utc": "2026-12-28 21:47:15Z",
+      "played_at_local": "2026-12-28 18:47:15 -03",
+      "local_hour": 18,
+      "weekday": 0,
+      "context_type": "artist",
+      "context_uri": "spotify:artist:1fa0cOhromAZdq2xRA4vv8",
+      "context_url": "https://open.spotify.com/artist/1fa0cOhromAZdq2xRA4vv8"
     },
     {
       "track": "Simply Red — Something Got Me Started",
@@ -18601,6 +18766,16 @@
     }
   ],
   "playback_context": [
+    {
+      "captured_utc": "2026-12-31 01:08:00Z",
+      "is_playing": true,
+      "track": "The Chemical Brothers — Hoops",
+      "playback_state": "ONLINE (active session)",
+      "device_type": "Computer",
+      "device_name": "Felipe’s MacBook Air Silicon",
+      "volume_percent": 100,
+      "volume_telemetry": "OK"
+    },
     {
       "captured_utc": "2026-12-08 05:10:43Z",
       "is_playing": false,

@@ -1,9 +1,9 @@
 {
-  "report_generated_utc": "2026-12-30 19:43:19Z",
-  "status": "IDLE",
-  "last_track": "Tomasz Stanko Quartet — Trista",
-  "last_played_utc": "2026-12-30 03:54:21Z",
-  "sitrep": "AMBER",
+  "report_generated_utc": "2026-12-31 01:08:00Z",
+  "status": "PLAYING",
+  "last_track": "The Chemical Brothers — Free Yourself",
+  "last_played_utc": "2026-12-31 01:01:45Z",
+  "sitrep": "GREEN",
   "artist_genre_cache": {
     "2MvVPVskst6WSd1JWA5311": [
       "jazz"
@@ -2030,11 +2030,161 @@
     "1fa0cOhromAZdq2xRA4vv8": [
       "soft rock"
     ],
-    "5DgjOwTN6o76J5Gf8MzEoL": []
+    "5DgjOwTN6o76J5Gf8MzEoL": [],
+    "3vbKDsSS70ZX9D2OcvbZmS": [
+      "anti-folk"
+    ]
   },
-  "last_successful_report": "SPOTIFY TELEMETRY — CLI FEED (Spotify ©)\n------------------------------------------------------------\nTelemetry source          : Spotify Developer Platform — Playback Telemetry ©\nAcquisition mode          : OAuth2 / automated workflow\nSnapshot type             : Historical playback telemetry + live signal\nObservation window        : 00:30:00\n------------------------------------------------------------\nLAST PLAYED SONG\n------------------------------------------------------------\nTrack                     : Tomasz Stanko Quartet — Trista\nArtist                    : Tomasz Stanko Quartet\nTitle                     : Trista\nAlbum                     : Lontano\nSpotify URI               : spotify:track:4371532zjTS1Llm2ZBxyEn\nSpotify URL               : https://open.spotify.com/track/4371532zjTS1Llm2ZBxyEn\n------------------------------------------------------------\nPlayed at (UTC)           : 2026-12-30 03:54:21Z\nPlayed at (local)         : 2026-12-30 00:54:21 -03\nLocal hour                : 00:00\nDaypart                   : NIGHT\nTime since play           : 15:48:59\nGap from previous play    : 00:04:36\n------------------------------------------------------------\nPrevious song             : Tomasz Stanko Quintet — Terminal 7\nSame artist as previous   : NO\nSame track as previous    : NO\nTrack plays (retained)    : 16\nArtist plays (retained)   : 16\nHistorical source         : Spotify recently-played + persistent journal\n------------------------------------------------------------\nRECENT PLAYBACK HISTORY\n------------------------------------------------------------\nPrevious track #1         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:49:45 -03\nPrevious track #2         : Forward Jazz Series — Homeland (Series) | 2026-12-30 00:44:19 -03\nPrevious track #3         : John Coltrane — Blue World | 2026-12-30 00:41:40 -03\nPrevious track #4         : Tomasz Stanko Quartet — Trista | 2026-12-30 00:38:40 -03\nPrevious track #5         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:34:04 -03\nPrevious track #6         : Simply Red — Something Got Me Started | 2026-12-28 17:14:19 -03\nPrevious track #7         : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 17:12:25 -03\nPrevious track #8         : P.M. Dawn — Set Adrift On Memory Bliss | 2026-12-28 17:00:31 -03\nPrevious track #9         : Morphine — Cocoon | 2026-12-25 21:25:05 -03\nPrevious track #10        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-23 09:12:45 -03\nPrevious track #11        : Tomasz Stanko Quartet — Trista | 2026-12-23 09:10:45 -03\nPrevious track #12        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03\nPrevious track #13        : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03\nPrevious track #14        : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03\nPrevious track #15        : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03\nPrevious track #16        : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03\nPrevious track #17        : Morphine — The Only One | 2026-12-07 21:10:29 -03\nPrevious track #18        : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03\nPrevious track #19        : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03\nPrevious track #20        : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03\nPrevious track #21        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03\nPrevious track #22        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03\nPrevious track #23        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03\nPrevious track #24        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03\nPrevious track #25        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03\nPrevious track #26        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03\nPrevious track #27        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03\nPrevious track #28        : Morphine — Super Sex | 2026-12-07 19:39:29 -03\nPrevious track #29        : Morphine — All Your Way | 2026-12-07 19:35:35 -03\nPrevious track #30        : Morphine — Yes | 2026-12-07 19:32:31 -03\nPrevious track #31        : Morphine — Whisper | 2026-12-07 19:30:30 -03\nPrevious track #32        : Morphine — Radar | 2026-12-07 19:27:01 -03\nPrevious track #33        : Morphine — Like A Mirror | 2026-12-07 19:21:14 -03\nPrevious track #34        : Morphine — Top Floor, Bottom Buzzer | 2026-12-07 19:15:48 -03\nPrevious track #35        : Morphine — Have a Lucky Day | 2026-12-07 19:09:49 -03\nPrevious track #36        : Morphine — I Know You (Pt. II) | 2026-12-07 19:05:48 -03\nPrevious track #37        : Morphine — I Know You (Pt. I) | 2026-12-07 19:03:01 -03\nPrevious track #38        : Morphine — Have a Lucky Day | 2026-12-07 19:00:12 -03\nPrevious track #39        : Morphine — Cocoon | 2026-12-07 18:40:53 -03\nPrevious track #40        : Morphine — Cocoon | 2026-12-07 18:40:25 -03\n------------------------------------------------------------\nLAST KNOWN PLAYLISTS\n------------------------------------------------------------\nLast playlist             : Homeland (TV Series) Jazz Collection\nContext observed (local)  : 2026-12-30 00:54:21 -03\nTrack observed in context : Tomasz Stanko Quartet — Trista\nSpotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi\nSpotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi\n------------------------------------------------------------\nPrevious playlist #1      : Felipe’s Heavy, Dark & Drenched in Sound | 2026-12-21 07:07:10 -03\nPrevious playlist #2      : Homeland (TV Series) Jazz Collection | 2026-12-07 14:56:50 -03\nPrevious playlist #3      : Ibiza Sonica | 2026-11-28 09:57:52 -03\nPrevious playlist #4      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03\nPrevious playlist #5      : N/A | 2026-11-20 16:18:30 -03\nPrevious playlist #6      : Calming Sleep Music  | 2026-11-20 13:17:41 -03\nPrevious playlist #7      : N/A | 2026-11-20 13:17:11 -03\nPrevious playlist #8      : Calming Sleep Music  | 2026-11-19 03:25:31 -03\nPrevious playlist #9      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03\n------------------------------------------------------------\nLAST KNOWN PLAYBACK CONTEXT\n------------------------------------------------------------\nLast known device type    : Computer\nLast known device name    : Felipe’s MacBook Air Silicon\nLast known volume         : 100%\nVolume telemetry          : OK\nVolume bar                : ▁▁▂▃▃▄▅▅▆▇▇█\nContext observed (UTC)    : 2026-12-07 23:05:13Z\n------------------------------------------------------------\nPLAYBACK BEHAVIOUR ANALYTICS (7d history)\n------------------------------------------------------------\nObserved events           : 10\nUnique tracks             : 8\nUnique artists            : 7\nReplay ratio              : ████░░░░░░░░░░░░░░  20.0%\nArtist diversity          : █████████████░░░░░  70.0%\nDominant artist           : Tomasz Stanko Quartet\nDominant artist share     : ████░░░░░░░░░░░░░░  20.0%\nArtist switch ratio       : ████████████████░░  88.9%\nLongest artist streak     : Simply Red × 2\n------------------------------------------------------------\nDAYPART DISTRIBUTION (7d history)\n------------------------------------------------------------\nNight      00–06           : ███████████░░░░░░░   60.0%\nMorning    06–12           : ░░░░░░░░░░░░░░░░░░    0.0%\nAfternoon  12–18           : █████░░░░░░░░░░░░░   30.0%\nEvening    18–24           : ██░░░░░░░░░░░░░░░░   10.0%\nDominant period           : NIGHT\n------------------------------------------------------------\nTEMPORAL PLAYBACK ANALYSIS (7d history)\n------------------------------------------------------------\nHistory first play (7d)   : 2026-12-26 00:25:05Z\nHistory last play (7d)    : 2026-12-30 03:54:21Z\nObserved time span        : 99:29:16\nMean inter-play gap       : 11:03:15\nMedian inter-play gap     : 00:04:36\nLongest inactivity gap    : 67:35:26\nListening intensity       : 0.10 tracks/hour\n------------------------------------------------------------\nLISTENING HOURS (local time)\n------------------------------------------------------------\nLocal timezone            : America/Santiago\nPeak hour (24h)           : 00:00\nPeak hour (7d)            : 00:00\nHeatmap (24h)             : █                       \nHeatmap (7d)              : █                ▄   ▁  \n------------------------------------------------------------\nWEEK ACTIVITY (7d history)\n------------------------------------------------------------\nActivity (Mon→Sun)        : ▄ █ ▁  \nDay order                 : Mon Tue Wed Thu Fri Sat Sun\nActivity trend (30d)      : ▃▁  ▅ █               ▁    ▁ ▁\nTrend order               : oldest → newest\n------------------------------------------------------------\nWEEKLY HOUR MATRIX (7d history)\n------------------------------------------------------------\nMon                       :                  █      \nTue                       :                         \nWed                       : █                       \nThu                       :                         \nFri                       :                      █  \nSat                       :                         \nSun                       :                         \nHour axis                 : 00      06      12      18     23\n------------------------------------------------------------\nDAILY SPOTIFY SITREP\n------------------------------------------------------------\nTracks played (last 24h)  : 6\nDominant artist           : Tomasz Stanko Quartet\nListening pattern         : Light activity\nDaily activity status     : LOW\n------------------------------------------------------------\nWEEKLY CADENCE SUMMARY\n------------------------------------------------------------\nWeek window (UTC)         : 2026-12-23 19:43:19Z → 2026-12-30 19:43:19Z\nTracks played (7d)        : 10\nDominant artist           : Tomasz Stanko Quartet\nCadence classification    : LOW\n------------------------------------------------------------\nSESSION ESTIMATES (inferred)\n------------------------------------------------------------\nSession gap threshold     : 25 minutes\nSessions (24h)            : 1\nSessions (7d)             : 3\nAvg inter-play gap        : 11:03:15\n------------------------------------------------------------\nGENRE INTEL (inferred)\n------------------------------------------------------------\nTop genres (24h)          : free jazz(5) | jazz(5) | ambient jazz(4) | bebop(1) | cool jazz(1) | hard bop(1)\nTop genres (7d)           : free jazz(5) | jazz(5) | ambient jazz(4) | soft rock(2) | bebop(1) | cool jazz(1)\nArtist lookups (this run) : 0 (cached)\n------------------------------------------------------------\nCHANGE TELEMETRY\n------------------------------------------------------------\nTrack transition          : NO CHANGE\nPlayback timestamp Δ      : NO CHANGE\nState transition          : NO CHANGE\nTelemetry interval        : 07:43:51\n------------------------------------------------------------\nHISTORICAL DATA COVERAGE\n------------------------------------------------------------\nEvents retained           : 988\nOldest retained event     : 2026-08-13 11:54:14 -04\nNewest retained event     : 2026-12-30 00:54:21 -03\nEvents (24h)              : 6\nEvents (7d)               : 10\nEvents (30d)              : 107\nPlaylist contexts retained: 212\nStorage mode              : PERSISTENT LOCAL JOURNAL\nDeduplication             : played_at + track URI\n------------------------------------------------------------\nAPI / AUTHORIZATION TELEMETRY\n------------------------------------------------------------\nAPI response class        : 204 NO CONTENT\nAPI condition             : NORMAL\nAuthorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY\nPlayer endpoint           : 204 NO CONTENT\n------------------------------------------------------------\nDATA INTEGRITY\n------------------------------------------------------------\nData integrity            : OK\nConfidence level          : HIGH\n------------------------------------------------------------\nAUTHORIZATION WATCH\n------------------------------------------------------------\nClient ID state           : CONFIGURED\nClient secret state       : CONFIGURED\nRefresh token state       : PASSING\nUser action required      : NO\nSecret to update          : NONE\nRecovery repository       : felipealfonsog/felipealfonsog.github.io\nRecovery workflow         : update-spotify-callback.yml\nCallback page             : https://felipealfonsog.github.io/spotify-callback.html\nRecovery procedure        : NOT REQUIRED\n------------------------------------------------------------\nReport generated (UTC)    : 2026-12-30 19:43:19Z",
-  "last_successful_report_utc": "2026-12-30 19:43:19Z",
+  "last_successful_report": "SPOTIFY TELEMETRY — CLI FEED (Spotify ©)\n------------------------------------------------------------\nTelemetry source          : Spotify Developer Platform — Playback Telemetry ©\nAcquisition mode          : OAuth2 / automated workflow\nSnapshot type             : Historical playback telemetry + live signal\nObservation window        : 00:30:00\n------------------------------------------------------------\nLAST PLAYED SONG\n------------------------------------------------------------\nTrack                     : The Chemical Brothers — Free Yourself\nArtist                    : The Chemical Brothers\nTitle                     : Free Yourself\nAlbum                     : No Geography\nSpotify URI               : spotify:track:3wbdyLeVrYGv5wfSQSqwMU\nSpotify URL               : https://open.spotify.com/track/3wbdyLeVrYGv5wfSQSqwMU\n------------------------------------------------------------\nPlayed at (UTC)           : 2026-12-31 01:01:45Z\nPlayed at (local)         : 2026-12-30 22:01:45 -03\nLocal hour                : 22:00\nDaypart                   : EVENING\nTime since play           : 00:06:16\nGap from previous play    : 00:40:07\n------------------------------------------------------------\nPrevious song             : The Chemical Brothers — Free Yourself\nSame artist as previous   : YES\nSame track as previous    : YES\nTrack plays (retained)    : 2\nArtist plays (retained)   : 5\nHistorical source         : Spotify recently-played + persistent journal\n------------------------------------------------------------\nRECENT PLAYBACK HISTORY\n------------------------------------------------------------\nPrevious track #1         : The Chemical Brothers — Free Yourself | 2026-12-30 21:21:38 -03\nPrevious track #2         : The Chemical Brothers, Beck — Wide Open | 2026-12-30 21:15:44 -03\nPrevious track #3         : The Chemical Brothers, Q-Tip — Go | 2026-12-30 21:09:49 -03\nPrevious track #4         : The Chemical Brothers — Block Rockin' Beats | 2026-12-30 20:25:34 -03\nPrevious track #5         : The Chemical Brothers — Elektrobank | 2026-12-30 20:06:41 -03\nPrevious track #6         : The Chemical Brothers — Elektrobank | 2026-12-30 20:03:49 -03\nPrevious track #7         : John Coltrane — Blue World | 2026-12-30 19:59:09 -03\nPrevious track #8         : Tomasz Stanko Quartet — Trista | 2026-12-30 00:54:21 -03\nPrevious track #9         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:49:45 -03\nPrevious track #10        : Forward Jazz Series — Homeland (Series) | 2026-12-30 00:44:19 -03\nPrevious track #11        : John Coltrane — Blue World | 2026-12-30 00:41:40 -03\nPrevious track #12        : Tomasz Stanko Quartet — Trista | 2026-12-30 00:38:40 -03\nPrevious track #13        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:34:04 -03\nPrevious track #14        : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 18:47:15 -03\nPrevious track #15        : Simply Red — Something Got Me Started | 2026-12-28 17:14:19 -03\nPrevious track #16        : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 17:12:25 -03\nPrevious track #17        : P.M. Dawn — Set Adrift On Memory Bliss | 2026-12-28 17:00:31 -03\nPrevious track #18        : Morphine — Cocoon | 2026-12-25 21:25:05 -03\nPrevious track #19        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-23 09:12:45 -03\nPrevious track #20        : Tomasz Stanko Quartet — Trista | 2026-12-23 09:10:45 -03\nPrevious track #21        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03\nPrevious track #22        : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03\nPrevious track #23        : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03\nPrevious track #24        : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03\nPrevious track #25        : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03\nPrevious track #26        : Morphine — The Only One | 2026-12-07 21:10:29 -03\nPrevious track #27        : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03\nPrevious track #28        : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03\nPrevious track #29        : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03\nPrevious track #30        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03\nPrevious track #31        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03\nPrevious track #32        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03\nPrevious track #33        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03\nPrevious track #34        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03\nPrevious track #35        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03\nPrevious track #36        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03\nPrevious track #37        : Morphine — Super Sex | 2026-12-07 19:39:29 -03\nPrevious track #38        : Morphine — All Your Way | 2026-12-07 19:35:35 -03\nPrevious track #39        : Morphine — Yes | 2026-12-07 19:32:31 -03\nPrevious track #40        : Morphine — Whisper | 2026-12-07 19:30:30 -03\n------------------------------------------------------------\nLAST KNOWN PLAYLISTS\n------------------------------------------------------------\nLast playlist             : Homeland (TV Series) Jazz Collection\nContext observed (local)  : 2026-12-30 19:59:09 -03\nTrack observed in context : John Coltrane — Blue World\nSpotify playlist URI      : spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi\nSpotify playlist URL      : https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi\n------------------------------------------------------------\nPrevious playlist #1      : Felipe’s Heavy, Dark & Drenched in Sound | 2026-12-21 07:07:10 -03\nPrevious playlist #2      : Homeland (TV Series) Jazz Collection | 2026-12-07 14:56:50 -03\nPrevious playlist #3      : Ibiza Sonica | 2026-11-28 09:57:52 -03\nPrevious playlist #4      : Homeland (TV Series) Jazz Collection | 2026-11-22 04:09:49 -03\nPrevious playlist #5      : N/A | 2026-11-20 16:18:30 -03\nPrevious playlist #6      : Calming Sleep Music  | 2026-11-20 13:17:41 -03\nPrevious playlist #7      : N/A | 2026-11-20 13:17:11 -03\nPrevious playlist #8      : Calming Sleep Music  | 2026-11-19 03:25:31 -03\nPrevious playlist #9      : Homeland (TV Series) Jazz Collection | 2026-11-18 14:28:59 -03\n------------------------------------------------------------\nLAST KNOWN PLAYBACK CONTEXT\n------------------------------------------------------------\nLast known device type    : Computer\nLast known device name    : Felipe’s MacBook Air Silicon\nLast known volume         : 100%\nVolume telemetry          : OK\nVolume bar                : ▁▁▂▃▃▄▅▅▆▇▇█\nContext observed (UTC)    : 2026-12-31 01:08:00Z\n------------------------------------------------------------\nPLAYBACK BEHAVIOUR ANALYTICS (7d history)\n------------------------------------------------------------\nObserved events           : 19\nUnique tracks             : 13\nUnique artists            : 10\nReplay ratio              : ██████░░░░░░░░░░░░  31.6%\nArtist diversity          : █████████░░░░░░░░░  52.6%\nDominant artist           : The Chemical Brothers\nDominant artist share     : █████░░░░░░░░░░░░░  26.3%\nArtist switch ratio       : █████████████░░░░░  72.2%\nLongest artist streak     : Simply Red × 3\n------------------------------------------------------------\nDAYPART DISTRIBUTION (7d history)\n------------------------------------------------------------\nNight      00–06           : ██████░░░░░░░░░░░░   31.6%\nMorning    06–12           : ░░░░░░░░░░░░░░░░░░    0.0%\nAfternoon  12–18           : ███░░░░░░░░░░░░░░░   15.8%\nEvening    18–24           : █████████░░░░░░░░░   52.6%\nDominant period           : EVENING\n------------------------------------------------------------\nTEMPORAL PLAYBACK ANALYSIS (7d history)\n------------------------------------------------------------\nHistory first play (7d)   : 2026-12-26 00:25:05Z\nHistory last play (7d)    : 2026-12-31 01:01:45Z\nObserved time span        : 120:36:40\nMean inter-play gap       : 06:42:02\nMedian inter-play gap     : 00:05:54\nLongest inactivity gap    : 67:35:26\nListening intensity       : 0.16 tracks/hour\n------------------------------------------------------------\nLISTENING HOURS (local time)\n------------------------------------------------------------\nLocal timezone            : America/Santiago\nPeak hour (24h)           : 00:00\nPeak hour (7d)            : 00:00\nHeatmap (24h)             : █                  ▁▄▄▁ \nHeatmap (7d)              : █                ▄▁▁▄▅▁ \n------------------------------------------------------------\nWEEK ACTIVITY (7d history)\n------------------------------------------------------------\nActivity (Mon→Sun)        : ▂ █ ▁  \nDay order                 : Mon Tue Wed Thu Fri Sat Sun\nActivity trend (30d)      : ▃▁  ▅ █               ▁    ▁ ▃\nTrend order               : oldest → newest\n------------------------------------------------------------\nWEEKLY HOUR MATRIX (7d history)\n------------------------------------------------------------\nMon                       :                  █▃     \nTue                       :                         \nWed                       : █                  ▁▄▄▁ \nThu                       :                         \nFri                       :                      █  \nSat                       :                         \nSun                       :                         \nHour axis                 : 00      06      12      18     23\n------------------------------------------------------------\nDAILY SPOTIFY SITREP\n------------------------------------------------------------\nTracks played (last 24h)  : 14\nDominant artist           : The Chemical Brothers\nListening pattern         : Regular cadence\nDaily activity status     : MEDIUM\n------------------------------------------------------------\nWEEKLY CADENCE SUMMARY\n------------------------------------------------------------\nWeek window (UTC)         : 2026-12-24 01:08:00Z → 2026-12-31 01:08:00Z\nTracks played (7d)        : 19\nDominant artist           : The Chemical Brothers\nCadence classification    : MEDIUM\n------------------------------------------------------------\nSESSION ESTIMATES (inferred)\n------------------------------------------------------------\nSession gap threshold     : 25 minutes\nSessions (24h)            : 4\nSessions (7d)             : 7\nAvg inter-play gap        : 06:42:02\n------------------------------------------------------------\nGENRE INTEL (inferred)\n------------------------------------------------------------\nTop genres (24h)          : alternative dance(7) | big beat(7) | breakbeat(7) | electronic(7) | free jazz(6) | jazz(6)\nTop genres (7d)           : alternative dance(7) | big beat(7) | breakbeat(7) | electronic(7) | free jazz(6) | jazz(6)\nArtist lookups (this run) : 1 (cached)\n------------------------------------------------------------\nCHANGE TELEMETRY\n------------------------------------------------------------\nTrack transition          : Tomasz Stanko Quartet — Trista → The Chemical Brothers — Free Yourself\nPlayback timestamp Δ      : 2026-12-30 03:54:21Z → 2026-12-31 01:01:45Z\nState transition          : IDLE → PLAYING\nTelemetry interval        : 05:24:42\n------------------------------------------------------------\nHISTORICAL DATA COVERAGE\n------------------------------------------------------------\nEvents retained           : 997\nOldest retained event     : 2026-08-13 11:54:14 -04\nNewest retained event     : 2026-12-30 22:01:45 -03\nEvents (24h)              : 14\nEvents (7d)               : 19\nEvents (30d)              : 111\nPlaylist contexts retained: 213\nStorage mode              : PERSISTENT LOCAL JOURNAL\nDeduplication             : played_at + track URI\n------------------------------------------------------------\nAPI / AUTHORIZATION TELEMETRY\n------------------------------------------------------------\nAPI response class        : 200 OK\nAPI condition             : NORMAL\nAuthorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY\nPlayer endpoint           : 200 OK\n------------------------------------------------------------\nDATA INTEGRITY\n------------------------------------------------------------\nData integrity            : OK\nConfidence level          : HIGH\n------------------------------------------------------------\nAUTHORIZATION WATCH\n------------------------------------------------------------\nClient ID state           : CONFIGURED\nClient secret state       : CONFIGURED\nRefresh token state       : PASSING\nUser action required      : NO\nSecret to update          : NONE\nRecovery repository       : felipealfonsog/felipealfonsog.github.io\nRecovery workflow         : update-spotify-callback.yml\nCallback page             : https://felipealfonsog.github.io/spotify-callback.html\nRecovery procedure        : NOT REQUIRED\n------------------------------------------------------------\nReport generated (UTC)    : 2026-12-31 01:08:00Z",
+  "last_successful_report_utc": "2026-12-31 01:08:00Z",
   "recent_playback_history": [
+    {
+      "track": "The Chemical Brothers — Free Yourself",
+      "artist": "The Chemical Brothers",
+      "title": "Free Yourself",
+      "album": "No Geography",
+      "uri": "spotify:track:3wbdyLeVrYGv5wfSQSqwMU",
+      "url": "https://open.spotify.com/track/3wbdyLeVrYGv5wfSQSqwMU",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-31 01:01:45Z",
+      "played_at_local": "2026-12-30 22:01:45 -03",
+      "local_hour": 22,
+      "weekday": 2
+    },
+    {
+      "track": "The Chemical Brothers — Free Yourself",
+      "artist": "The Chemical Brothers",
+      "title": "Free Yourself",
+      "album": "No Geography",
+      "uri": "spotify:track:3wbdyLeVrYGv5wfSQSqwMU",
+      "url": "https://open.spotify.com/track/3wbdyLeVrYGv5wfSQSqwMU",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-31 00:21:38Z",
+      "played_at_local": "2026-12-30 21:21:38 -03",
+      "local_hour": 21,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:7d1KwAPdMEBqCERVsKRUox",
+      "context_url": "https://open.spotify.com/album/7d1KwAPdMEBqCERVsKRUox"
+    },
+    {
+      "track": "The Chemical Brothers, Beck — Wide Open",
+      "artist": "The Chemical Brothers, Beck",
+      "title": "Wide Open",
+      "album": "Born In The Echoes",
+      "uri": "spotify:track:702bgtK1RC080O8pozq94S",
+      "url": "https://open.spotify.com/track/702bgtK1RC080O8pozq94S",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo",
+        "3vbKDsSS70ZX9D2OcvbZmS"
+      ],
+      "played_at_utc": "2026-12-31 00:15:44Z",
+      "played_at_local": "2026-12-30 21:15:44 -03",
+      "local_hour": 21,
+      "weekday": 2,
+      "context_type": "artist",
+      "context_uri": "spotify:artist:1GhPHrq36VKCY3ucVaZCfo",
+      "context_url": "https://open.spotify.com/artist/1GhPHrq36VKCY3ucVaZCfo"
+    },
+    {
+      "track": "The Chemical Brothers, Q-Tip — Go",
+      "artist": "The Chemical Brothers, Q-Tip",
+      "title": "Go",
+      "album": "Born In The Echoes",
+      "uri": "spotify:track:2cNjgoSh1TBHFQIhfzRJUE",
+      "url": "https://open.spotify.com/track/2cNjgoSh1TBHFQIhfzRJUE",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo",
+        "3ZotbHeyVQKxQCPDJuQ4SU"
+      ],
+      "played_at_utc": "2026-12-31 00:09:49Z",
+      "played_at_local": "2026-12-30 21:09:49 -03",
+      "local_hour": 21,
+      "weekday": 2,
+      "context_type": "artist",
+      "context_uri": "spotify:artist:1GhPHrq36VKCY3ucVaZCfo",
+      "context_url": "https://open.spotify.com/artist/1GhPHrq36VKCY3ucVaZCfo"
+    },
+    {
+      "track": "The Chemical Brothers — Block Rockin' Beats",
+      "artist": "The Chemical Brothers",
+      "title": "Block Rockin' Beats",
+      "album": "Dig Your Own Hole (25th Anniversary Edition)",
+      "uri": "spotify:track:12Cwf8dl3tp87NI01jPbDS",
+      "url": "https://open.spotify.com/track/12Cwf8dl3tp87NI01jPbDS",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-30 23:25:34Z",
+      "played_at_local": "2026-12-30 20:25:34 -03",
+      "local_hour": 20,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:3ZLXrrrtNcyyJP5lqwGEVL",
+      "context_url": "https://open.spotify.com/album/3ZLXrrrtNcyyJP5lqwGEVL"
+    },
+    {
+      "track": "The Chemical Brothers — Elektrobank",
+      "artist": "The Chemical Brothers",
+      "title": "Elektrobank",
+      "album": "Elektrobank",
+      "uri": "spotify:track:4cu5KmE4cy5KHNRBW5Wsxl",
+      "url": "https://open.spotify.com/track/4cu5KmE4cy5KHNRBW5Wsxl",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-30 23:06:41Z",
+      "played_at_local": "2026-12-30 20:06:41 -03",
+      "local_hour": 20,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:3ZLXrrrtNcyyJP5lqwGEVL",
+      "context_url": "https://open.spotify.com/album/3ZLXrrrtNcyyJP5lqwGEVL"
+    },
+    {
+      "track": "The Chemical Brothers — Elektrobank",
+      "artist": "The Chemical Brothers",
+      "title": "Elektrobank",
+      "album": "Dig Your Own Hole (25th Anniversary Edition)",
+      "uri": "spotify:track:7vG3zeL9baCSAJjWNBYBr7",
+      "url": "https://open.spotify.com/track/7vG3zeL9baCSAJjWNBYBr7",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-30 23:03:49Z",
+      "played_at_local": "2026-12-30 20:03:49 -03",
+      "local_hour": 20,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:3ZLXrrrtNcyyJP5lqwGEVL",
+      "context_url": "https://open.spotify.com/album/3ZLXrrrtNcyyJP5lqwGEVL"
+    },
+    {
+      "track": "John Coltrane — Blue World",
+      "artist": "John Coltrane",
+      "title": "Blue World",
+      "album": "Blue World",
+      "uri": "spotify:track:0RHEzMQT9Vw9GvSdVA5TLC",
+      "url": "https://open.spotify.com/track/0RHEzMQT9Vw9GvSdVA5TLC",
+      "artist_ids": [
+        "2hGh5VOeeqimQFxqXvfCUf"
+      ],
+      "played_at_utc": "2026-12-30 22:59:09Z",
+      "played_at_local": "2026-12-30 19:59:09 -03",
+      "local_hour": 19,
+      "weekday": 2,
+      "context_type": "playlist",
+      "context_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "context_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_id": "7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_name": "Homeland (TV Series) Jazz Collection",
+      "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
+      "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
     {
       "track": "Tomasz Stanko Quartet — Trista",
       "artist": "Tomasz Stanko Quartet",
@@ -2166,6 +2316,24 @@
       "playlist_name": "Homeland (TV Series) Jazz Collection",
       "playlist_uri": "spotify:playlist:7JXlBtb1ZZOWAJEGMtZzvi",
       "playlist_url": "https://open.spotify.com/playlist/7JXlBtb1ZZOWAJEGMtZzvi"
+    },
+    {
+      "track": "Simply Red — Something Got Me Started - 2008 Remaster",
+      "artist": "Simply Red",
+      "title": "Something Got Me Started - 2008 Remaster",
+      "album": "Stars (Collector's Edition)",
+      "uri": "spotify:track:0DJnqFhVWoTDs58JPem5Zh",
+      "url": "https://open.spotify.com/track/0DJnqFhVWoTDs58JPem5Zh",
+      "artist_ids": [
+        "1fa0cOhromAZdq2xRA4vv8"
+      ],
+      "played_at_utc": "2026-12-28 21:47:15Z",
+      "played_at_local": "2026-12-28 18:47:15 -03",
+      "local_hour": 18,
+      "weekday": 0,
+      "context_type": "artist",
+      "context_uri": "spotify:artist:1fa0cOhromAZdq2xRA4vv8",
+      "context_url": "https://open.spotify.com/artist/1fa0cOhromAZdq2xRA4vv8"
     },
     {
       "track": "Simply Red — Something Got Me Started",
@@ -2651,168 +2819,6 @@
       "context_type": "album",
       "context_uri": "spotify:album:4hjF5ylcCM1AeJ2F4SaQKL",
       "context_url": "https://open.spotify.com/album/4hjF5ylcCM1AeJ2F4SaQKL"
-    },
-    {
-      "track": "Morphine — Radar",
-      "artist": "Morphine",
-      "title": "Radar",
-      "album": "Yes",
-      "uri": "spotify:track:5mpGhnhI18k7ls12GUbZj8",
-      "url": "https://open.spotify.com/track/5mpGhnhI18k7ls12GUbZj8",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 22:27:01Z",
-      "played_at_local": "2026-12-07 19:27:01 -03",
-      "local_hour": 19,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:4hjF5ylcCM1AeJ2F4SaQKL",
-      "context_url": "https://open.spotify.com/album/4hjF5ylcCM1AeJ2F4SaQKL"
-    },
-    {
-      "track": "Morphine — Like A Mirror",
-      "artist": "Morphine",
-      "title": "Like A Mirror",
-      "album": "The Night",
-      "uri": "spotify:track:5WxbMKBHkKajw336WyQhXS",
-      "url": "https://open.spotify.com/track/5WxbMKBHkKajw336WyQhXS",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 22:21:14Z",
-      "played_at_local": "2026-12-07 19:21:14 -03",
-      "local_hour": 19,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:241JX9iRn1PrCTaNXO2Hjg",
-      "context_url": "https://open.spotify.com/album/241JX9iRn1PrCTaNXO2Hjg"
-    },
-    {
-      "track": "Morphine — Top Floor, Bottom Buzzer",
-      "artist": "Morphine",
-      "title": "Top Floor, Bottom Buzzer",
-      "album": "The Night",
-      "uri": "spotify:track:4Fcr1raCUP6NyG0lw3UDmg",
-      "url": "https://open.spotify.com/track/4Fcr1raCUP6NyG0lw3UDmg",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 22:15:48Z",
-      "played_at_local": "2026-12-07 19:15:48 -03",
-      "local_hour": 19,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:241JX9iRn1PrCTaNXO2Hjg",
-      "context_url": "https://open.spotify.com/album/241JX9iRn1PrCTaNXO2Hjg"
-    },
-    {
-      "track": "Morphine — Have a Lucky Day",
-      "artist": "Morphine",
-      "title": "Have a Lucky Day",
-      "album": "Good",
-      "uri": "spotify:track:0cED5VYLtLZ0NVzmAfSmFl",
-      "url": "https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 22:09:49Z",
-      "played_at_local": "2026-12-07 19:09:49 -03",
-      "local_hour": 19,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
-      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
-    },
-    {
-      "track": "Morphine — I Know You (Pt. II)",
-      "artist": "Morphine",
-      "title": "I Know You (Pt. II)",
-      "album": "Good",
-      "uri": "spotify:track:2coA0lnS9Uvly5QWuyKi0S",
-      "url": "https://open.spotify.com/track/2coA0lnS9Uvly5QWuyKi0S",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 22:05:48Z",
-      "played_at_local": "2026-12-07 19:05:48 -03",
-      "local_hour": 19,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
-      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
-    },
-    {
-      "track": "Morphine — I Know You (Pt. I)",
-      "artist": "Morphine",
-      "title": "I Know You (Pt. I)",
-      "album": "Good",
-      "uri": "spotify:track:3a1kZemySRYH29BpzO7Sco",
-      "url": "https://open.spotify.com/track/3a1kZemySRYH29BpzO7Sco",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 22:03:01Z",
-      "played_at_local": "2026-12-07 19:03:01 -03",
-      "local_hour": 19,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
-      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
-    },
-    {
-      "track": "Morphine — Have a Lucky Day",
-      "artist": "Morphine",
-      "title": "Have a Lucky Day",
-      "album": "Good",
-      "uri": "spotify:track:0cED5VYLtLZ0NVzmAfSmFl",
-      "url": "https://open.spotify.com/track/0cED5VYLtLZ0NVzmAfSmFl",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 22:00:12Z",
-      "played_at_local": "2026-12-07 19:00:12 -03",
-      "local_hour": 19,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:6NuVZbtcscN4RpgZd5UzQy",
-      "context_url": "https://open.spotify.com/album/6NuVZbtcscN4RpgZd5UzQy"
-    },
-    {
-      "track": "Morphine — Cocoon",
-      "artist": "Morphine",
-      "title": "Cocoon",
-      "album": "Cocoon",
-      "uri": "spotify:track:1pf9jX7Gp4917jQ1FA04by",
-      "url": "https://open.spotify.com/track/1pf9jX7Gp4917jQ1FA04by",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 21:40:53Z",
-      "played_at_local": "2026-12-07 18:40:53 -03",
-      "local_hour": 18,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
-    },
-    {
-      "track": "Morphine — Cocoon",
-      "artist": "Morphine",
-      "title": "Cocoon",
-      "album": "Cocoon",
-      "uri": "spotify:track:4r4IzMPDhN0CK5IoZXDW9n",
-      "url": "https://open.spotify.com/track/4r4IzMPDhN0CK5IoZXDW9n",
-      "artist_ids": [
-        "3QgSmABpItIdj908ek80n5"
-      ],
-      "played_at_utc": "2026-12-07 21:40:25Z",
-      "played_at_local": "2026-12-07 18:40:25 -03",
-      "local_hour": 18,
-      "weekday": 0,
-      "context_type": "album",
-      "context_uri": "spotify:album:5e4qLNXGIRlTGok8XxriTC",
-      "context_url": "https://open.spotify.com/album/5e4qLNXGIRlTGok8XxriTC"
     }
   ],
   "last_known_device_type": "Computer",
@@ -2820,25 +2826,25 @@
   "last_known_volume_percent": 100,
   "last_known_volume_telemetry": "OK",
   "historical_listening_snapshot": {
-    "captured_utc": "2026-12-30 19:43:19Z",
-    "week_window_utc": "2026-12-23 19:43:19Z → 2026-12-30 19:43:19Z",
-    "tracks_24h": 6,
-    "tracks_7d": 10,
-    "dominant_artist_24h": "Tomasz Stanko Quartet",
-    "dominant_artist_7d": "Tomasz Stanko Quartet",
-    "listening_pattern_24h": "Light activity",
-    "activity_status_24h": "LOW",
-    "cadence_7d": "LOW",
+    "captured_utc": "2026-12-31 01:08:00Z",
+    "week_window_utc": "2026-12-24 01:08:00Z → 2026-12-31 01:08:00Z",
+    "tracks_24h": 14,
+    "tracks_7d": 19,
+    "dominant_artist_24h": "The Chemical Brothers",
+    "dominant_artist_7d": "The Chemical Brothers",
+    "listening_pattern_24h": "Regular cadence",
+    "activity_status_24h": "MEDIUM",
+    "cadence_7d": "MEDIUM",
     "local_timezone": "America/Santiago",
     "peak_hour_24h": "00:00",
     "peak_hour_7d": "00:00",
-    "heatmap_24h": "█                       ",
-    "heatmap_7d": "█                ▄   ▁  ",
-    "sessions_24h": 1,
-    "sessions_7d": 3,
-    "avg_inter_play_gap_7d": "11:03:15",
-    "top_genres_24h": "free jazz(5) | jazz(5) | ambient jazz(4) | bebop(1) | cool jazz(1) | hard bop(1)",
-    "top_genres_7d": "free jazz(5) | jazz(5) | ambient jazz(4) | soft rock(2) | bebop(1) | cool jazz(1)"
+    "heatmap_24h": "█                  ▁▄▄▁ ",
+    "heatmap_7d": "█                ▄▁▁▄▅▁ ",
+    "sessions_24h": 4,
+    "sessions_7d": 7,
+    "avg_inter_play_gap_7d": "06:42:02",
+    "top_genres_24h": "alternative dance(7) | big beat(7) | breakbeat(7) | electronic(7) | free jazz(6) | jazz(6)",
+    "top_genres_7d": "alternative dance(7) | big beat(7) | breakbeat(7) | electronic(7) | free jazz(6) | jazz(6)"
   },
-  "last_known_device_captured_utc": "2026-12-07 23:05:13Z"
+  "last_known_device_captured_utc": "2026-12-31 01:08:00Z"
 }
