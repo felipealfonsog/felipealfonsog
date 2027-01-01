@@ -1,5 +1,5 @@
 <!--
- snapshot_utc : 2026-12-31_0557Z
+ snapshot_utc : 2027-01-01_0625Z
  ring_days    : 1
  slot         : 0/2
  period_hours : 12
@@ -553,7 +553,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured Goodreads shelf telemetry with validated snapshot continuity.
-# status=ok | mode=network | sync=2026-12-30T23:29:43+00:00 | last_update=2026-12-30T23:29:43+00:00 | last_attempt=2026-12-30T23:29:43+00:00 | source=goodreads_widget
+# status=ok | mode=network | sync=2026-12-31T23:25:40+00:00 | last_update=2026-12-31T23:25:40+00:00 | last_attempt=2026-12-31T23:25:40+00:00 | source=goodreads_widget
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Proyecto Hail Mary — Andy Weir
@@ -671,7 +671,7 @@ ICONOS INICIALES INLINE SVG1
 49. The Count of Monte Cristo — Alexandre Dumas
 50. The Lost Keys of Freemasonry — Manly P. Hall
 
-# Last successful synchronization: 2026-12-30 — 23:29:43 UTC
+# Last successful synchronization: 2026-12-31 — 23:25:40 UTC
 ```
 <!-- GOODREADS:CLI_END -->
 
@@ -1355,69 +1355,69 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : The Chemical Brothers — Free Yourself
+Track                     : The Chemical Brothers — Hoops
 Artist                    : The Chemical Brothers
-Title                     : Free Yourself
-Album                     : No Geography
-Spotify URI               : spotify:track:3wbdyLeVrYGv5wfSQSqwMU
-Spotify URL               : https://open.spotify.com/track/3wbdyLeVrYGv5wfSQSqwMU
+Title                     : Hoops
+Album                     : Come With Us
+Spotify URI               : spotify:track:0HQMPsoGJAdTcF8UEAJTu5
+Spotify URL               : https://open.spotify.com/track/0HQMPsoGJAdTcF8UEAJTu5
 ------------------------------------------------------------
-Played at (UTC)           : 2026-12-31 01:01:45Z
-Played at (local)         : 2026-12-30 22:01:45 -03
+Played at (UTC)           : 2026-12-31 01:08:13Z
+Played at (local)         : 2026-12-30 22:08:13 -03
 Local hour                : 22:00
 Daypart                   : EVENING
-Time since play           : 00:06:16
-Gap from previous play    : 00:40:07
+Time since play           : 22:35:04
+Gap from previous play    : 00:06:28
 ------------------------------------------------------------
 Previous song             : The Chemical Brothers — Free Yourself
 Same artist as previous   : YES
-Same track as previous    : YES
-Track plays (retained)    : 2
-Artist plays (retained)   : 5
+Same track as previous    : NO
+Track plays (retained)    : 1
+Artist plays (retained)   : 7
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : The Chemical Brothers — Free Yourself | 2026-12-30 21:21:38 -03
-Previous track #2         : The Chemical Brothers, Beck — Wide Open | 2026-12-30 21:15:44 -03
-Previous track #3         : The Chemical Brothers, Q-Tip — Go | 2026-12-30 21:09:49 -03
-Previous track #4         : The Chemical Brothers — Block Rockin' Beats | 2026-12-30 20:25:34 -03
-Previous track #5         : The Chemical Brothers — Elektrobank | 2026-12-30 20:06:41 -03
-Previous track #6         : The Chemical Brothers — Elektrobank | 2026-12-30 20:03:49 -03
-Previous track #7         : John Coltrane — Blue World | 2026-12-30 19:59:09 -03
-Previous track #8         : Tomasz Stanko Quartet — Trista | 2026-12-30 00:54:21 -03
-Previous track #9         : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:49:45 -03
-Previous track #10        : Forward Jazz Series — Homeland (Series) | 2026-12-30 00:44:19 -03
-Previous track #11        : John Coltrane — Blue World | 2026-12-30 00:41:40 -03
-Previous track #12        : Tomasz Stanko Quartet — Trista | 2026-12-30 00:38:40 -03
-Previous track #13        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:34:04 -03
-Previous track #14        : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 18:47:15 -03
-Previous track #15        : Simply Red — Something Got Me Started | 2026-12-28 17:14:19 -03
-Previous track #16        : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 17:12:25 -03
-Previous track #17        : P.M. Dawn — Set Adrift On Memory Bliss | 2026-12-28 17:00:31 -03
-Previous track #18        : Morphine — Cocoon | 2026-12-25 21:25:05 -03
-Previous track #19        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-23 09:12:45 -03
-Previous track #20        : Tomasz Stanko Quartet — Trista | 2026-12-23 09:10:45 -03
-Previous track #21        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03
-Previous track #22        : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03
-Previous track #23        : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03
-Previous track #24        : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
-Previous track #25        : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
-Previous track #26        : Morphine — The Only One | 2026-12-07 21:10:29 -03
-Previous track #27        : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
-Previous track #28        : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
-Previous track #29        : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
-Previous track #30        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
-Previous track #31        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
-Previous track #32        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
-Previous track #33        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
-Previous track #34        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
-Previous track #35        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
-Previous track #36        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
-Previous track #37        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
-Previous track #38        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
-Previous track #39        : Morphine — Yes | 2026-12-07 19:32:31 -03
-Previous track #40        : Morphine — Whisper | 2026-12-07 19:30:30 -03
+Previous track #1         : The Chemical Brothers — Free Yourself | 2026-12-30 22:01:45 -03
+Previous track #2         : The Chemical Brothers — Free Yourself | 2026-12-30 21:21:38 -03
+Previous track #3         : The Chemical Brothers, Beck — Wide Open | 2026-12-30 21:15:44 -03
+Previous track #4         : The Chemical Brothers, Q-Tip — Go | 2026-12-30 21:09:49 -03
+Previous track #5         : The Chemical Brothers — Block Rockin' Beats | 2026-12-30 20:25:34 -03
+Previous track #6         : The Chemical Brothers — Block Rockin' Beats | 2026-12-30 20:07:44 -03
+Previous track #7         : The Chemical Brothers — Elektrobank | 2026-12-30 20:06:41 -03
+Previous track #8         : The Chemical Brothers — Elektrobank | 2026-12-30 20:03:49 -03
+Previous track #9         : John Coltrane — Blue World | 2026-12-30 19:59:09 -03
+Previous track #10        : Tomasz Stanko Quartet — Trista | 2026-12-30 00:54:21 -03
+Previous track #11        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:49:45 -03
+Previous track #12        : Forward Jazz Series — Homeland (Series) | 2026-12-30 00:44:19 -03
+Previous track #13        : John Coltrane — Blue World | 2026-12-30 00:41:40 -03
+Previous track #14        : Tomasz Stanko Quartet — Trista | 2026-12-30 00:38:40 -03
+Previous track #15        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:34:04 -03
+Previous track #16        : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 18:47:15 -03
+Previous track #17        : Simply Red — Something Got Me Started | 2026-12-28 17:14:19 -03
+Previous track #18        : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 17:12:25 -03
+Previous track #19        : P.M. Dawn — Set Adrift On Memory Bliss | 2026-12-28 17:00:31 -03
+Previous track #20        : Morphine — Cocoon | 2026-12-25 21:25:05 -03
+Previous track #21        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-23 09:12:45 -03
+Previous track #22        : Tomasz Stanko Quartet — Trista | 2026-12-23 09:10:45 -03
+Previous track #23        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03
+Previous track #24        : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03
+Previous track #25        : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03
+Previous track #26        : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
+Previous track #27        : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
+Previous track #28        : Morphine — The Only One | 2026-12-07 21:10:29 -03
+Previous track #29        : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
+Previous track #30        : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
+Previous track #31        : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
+Previous track #32        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
+Previous track #33        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
+Previous track #34        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
+Previous track #35        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
+Previous track #36        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
+Previous track #37        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
+Previous track #38        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
+Previous track #39        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
+Previous track #40        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
@@ -1448,54 +1448,54 @@ Context observed (UTC)    : 2026-12-31 01:08:00Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 19
-Unique tracks             : 13
+Observed events           : 21
+Unique tracks             : 14
 Unique artists            : 10
-Replay ratio              : ██████░░░░░░░░░░░░  31.6%
-Artist diversity          : █████████░░░░░░░░░  52.6%
+Replay ratio              : ██████░░░░░░░░░░░░  33.3%
+Artist diversity          : █████████░░░░░░░░░  47.6%
 Dominant artist           : The Chemical Brothers
-Dominant artist share     : █████░░░░░░░░░░░░░  26.3%
-Artist switch ratio       : █████████████░░░░░  72.2%
-Longest artist streak     : Simply Red × 3
+Dominant artist share     : ██████░░░░░░░░░░░░  33.3%
+Artist switch ratio       : ████████████░░░░░░  65.0%
+Longest artist streak     : The Chemical Brothers × 4
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : ██████░░░░░░░░░░░░   31.6%
+Night      00–06           : █████░░░░░░░░░░░░░   28.6%
 Morning    06–12           : ░░░░░░░░░░░░░░░░░░    0.0%
-Afternoon  12–18           : ███░░░░░░░░░░░░░░░   15.8%
-Evening    18–24           : █████████░░░░░░░░░   52.6%
+Afternoon  12–18           : ███░░░░░░░░░░░░░░░   14.3%
+Evening    18–24           : ██████████░░░░░░░░   57.1%
 Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
 History first play (7d)   : 2026-12-26 00:25:05Z
-History last play (7d)    : 2026-12-31 01:01:45Z
-Observed time span        : 120:36:40
-Mean inter-play gap       : 06:42:02
+History last play (7d)    : 2026-12-31 01:08:13Z
+Observed time span        : 120:43:08
+Mean inter-play gap       : 06:02:09
 Median inter-play gap     : 00:05:54
 Longest inactivity gap    : 67:35:26
-Listening intensity       : 0.16 tracks/hour
+Listening intensity       : 0.17 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : 00:00
+Peak hour (24h)           : 21:00
 Peak hour (7d)            : 00:00
-Heatmap (24h)             : █                  ▁▄▄▁ 
-Heatmap (7d)              : █                ▄▁▁▄▅▁ 
+Heatmap (24h)             :                      █▅ 
+Heatmap (7d)              : █                ▄▁▁▅▅▃ 
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : ▂ █ ▁  
+Activity (Mon→Sun)        : ▂ █    
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      : ▃▁  ▅ █               ▁    ▁ ▃
+Activity trend (30d)      : ▁  ▅ █               ▁    ▁ ▄ 
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
 Mon                       :                  █▃     
 Tue                       :                         
-Wed                       : █                  ▁▄▄▁ 
+Wed                       : █                  ▁▅▄▃ 
 Thu                       :                         
 Fri                       :                      █  
 Sat                       :                         
@@ -1504,56 +1504,56 @@ Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 14
+Tracks played (last 24h)  : 5
 Dominant artist           : The Chemical Brothers
-Listening pattern         : Regular cadence
-Daily activity status     : MEDIUM
+Listening pattern         : Light activity
+Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-24 01:08:00Z → 2026-12-31 01:08:00Z
-Tracks played (7d)        : 19
+Week window (UTC)         : 2026-12-24 23:43:16Z → 2026-12-31 23:43:16Z
+Tracks played (7d)        : 21
 Dominant artist           : The Chemical Brothers
 Cadence classification    : MEDIUM
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : 4
+Sessions (24h)            : 2
 Sessions (7d)             : 7
-Avg inter-play gap        : 06:42:02
+Avg inter-play gap        : 06:02:09
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : alternative dance(7) | big beat(7) | breakbeat(7) | electronic(7) | free jazz(6) | jazz(6)
-Top genres (7d)           : alternative dance(7) | big beat(7) | breakbeat(7) | electronic(7) | free jazz(6) | jazz(6)
-Artist lookups (this run) : 1 (cached)
+Top genres (24h)          : alternative dance(5) | big beat(5) | breakbeat(5) | electronic(5) | anti-folk(1) | east coast hip hop(1)
+Top genres (7d)           : alternative dance(9) | big beat(9) | breakbeat(9) | electronic(9) | free jazz(6) | jazz(6)
+Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : Tomasz Stanko Quartet — Trista → The Chemical Brothers — Free Yourself
-Playback timestamp Δ      : 2026-12-30 03:54:21Z → 2026-12-31 01:01:45Z
-State transition          : IDLE → PLAYING
-Telemetry interval        : 05:24:42
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
+State transition          : NO CHANGE
+Telemetry interval        : 05:45:43
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 997
+Events retained           : 999
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-12-30 22:01:45 -03
-Events (24h)              : 14
-Events (7d)               : 19
-Events (30d)              : 111
+Newest retained event     : 2026-12-30 22:08:13 -03
+Events (24h)              : 5
+Events (7d)               : 21
+Events (30d)              : 99
 Playlist contexts retained: 213
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
 ------------------------------------------------------------
 API / AUTHORIZATION TELEMETRY
 ------------------------------------------------------------
-API response class        : 200 OK
+API response class        : 204 NO CONTENT
 API condition             : NORMAL
 Authorization scope       : PLAYBACK_STATE | NOW_PLAYING | RECENT_ACTIVITY
-Player endpoint           : 200 OK
+Player endpoint           : 204 NO CONTENT
 ------------------------------------------------------------
 DATA INTEGRITY
 ------------------------------------------------------------
@@ -1572,7 +1572,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2026-12-31 01:08:00Z
+Report generated (UTC)    : 2026-12-31 23:43:16Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
@@ -1930,9 +1930,9 @@ END_SECTION:waka
 WAKATIME EXTENDED STATS
 ======================
 
-From: 04 December 2023 - To: 30 December 2026
+From: 04 December 2023 - To: 31 December 2026
 
-Total Time       : 1,090 hrs 24 mins
+Total Time       : 1,094 hrs 55 mins
 Mostly coding in : Other
 Daily average    : 58 mins
 Best day         : 2026-11-26 — 21 hrs 27 mins
@@ -1941,58 +1941,58 @@ Activity pattern : High-intensity operational focus
 
 LANGUAGES
 ---------
-Other          1,151 hrs 51 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Bash           181 hrs 4 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.61 %
-Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.04 %
-HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  13.02 %
-PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○  10.02 %
-Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.42 %
-C              76 hrs 26 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.01 %
-JavaScript     40 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.76 %
-Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.71 %
-C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.67 %
-YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.50 %
-INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.34 %
-Common Lisp    26 hrs 39 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.44 %
-CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.03 %
+Other          1,153 hrs 18 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Bash           185 hrs 33 mins ●●●●○○○○○○○○○○○○○○○○○○○○○○  16.95 %
+Python         142 hrs 13 mins ●●●○○○○○○○○○○○○○○○○○○○○○○○  12.99 %
+HTML           142 hrs 1 min  ●●●○○○○○○○○○○○○○○○○○○○○○○○  12.97 %
+PHP            109 hrs 13 mins ●●◔○○○○○○○○○○○○○○○○○○○○○○○   9.98 %
+Markdown       80 hrs 52 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   7.39 %
+C              76 hrs 27 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.98 %
+JavaScript     40 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.74 %
+Text           40 hrs 24 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.69 %
+C++            39 hrs 59 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.65 %
+YAML           38 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.48 %
+INI            36 hrs 23 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.32 %
+Common Lisp    26 hrs 39 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.43 %
+CSS            22 hrs 4 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.02 %
 TeX            13 hrs 34 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.24 %
 Apache Config  12 hrs 7 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.11 %
 Vim Script     12 hrs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.10 %
-XML            8 hrs 42 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.80 %
+XML            8 hrs 42 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.79 %
 JSON           7 hrs 8 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.65 %
 Crontab        7 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.64 %
 samba          6 hrs 24 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.59 %
-conf           5 hrs 44 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.53 %
+conf           5 hrs 44 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.52 %
 Prolog         5 hrs 35 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
 Groff          5 hrs 2 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.46 %
 apache         4 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.37 %
 
 OPERATING SYSTEMS
 -----------------
-Mac            1,467 hrs 3 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Linux          771 hrs 47 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.78 %
+Mac            1,472 hrs 54 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Linux          771 hrs 53 mins ●●●●●●●●●●●●●●●●●●○○○○○○○○  70.50 %
 
 EDITORS - APPS
 --------------
-Firefox        801 hrs 2 mins ●●●●●●●●●●●●●●●●●●●○○○○○○○  73.46 %
-VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.49 %
-Vim            344 hrs 11 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.56 %
-Spotify        88 hrs 6 mins  ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.08 %
-Terminal       65 hrs 31 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   6.01 %
-‎WhatsApp      51 hrs 33 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.73 %
-Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.13 %
-Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.62 %
-Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.24 %
-Dia            22 hrs 27 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.06 %
-FileZilla      21 hrs 36 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   1.98 %
-TeXstudio      14 hrs 55 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.37 %
-Chrome         14 hrs 1 min   ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.29 %
+Firefox        806 hrs 32 mins ●●●●●●●●●●●●●●●●●●●○○○○○○○  73.66 %
+VS Code        659 hrs 38 mins ●●●●●●●●●●●●●●●◔○○○○○○○○○○  60.25 %
+Vim            344 hrs 12 mins ●●●●●●●●○○○○○○○○○○○○○○○○○○  31.44 %
+Spotify        88 hrs 22 mins ●●○○○○○○○○○○○○○○○○○○○○○○○○   8.07 %
+Terminal       65 hrs 37 mins ●◔○○○○○○○○○○○○○○○○○○○○○○○○   5.99 %
+‎WhatsApp      51 hrs 37 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   4.72 %
+Acrobat        34 hrs 8 mins  ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.12 %
+Pages          28 hrs 37 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.61 %
+Termius        24 hrs 25 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.23 %
+Dia            22 hrs 27 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   2.05 %
+FileZilla      21 hrs 36 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   1.97 %
+TeXstudio      14 hrs 55 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.36 %
+Chrome         14 hrs 1 min   ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.28 %
 Notes          12 hrs 59 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.19 %
 Codex Vscode   12 hrs 26 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.14 %
-TextMate       12 hrs 10 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.12 %
+TextMate       12 hrs 10 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.11 %
 Preview        6 hrs 32 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.60 %
 Antigravity    6 hrs 16 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.57 %
-Zoom           5 hrs 30 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.51 %
+Zoom           5 hrs 30 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.50 %
 Skim           4 hrs          ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.37 %
 TorBrowser     3 hrs 23 mins  ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.31 %
 Cyberduck      1 hr 19 mins   ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.12 %
@@ -2002,16 +2002,16 @@ Telegram       23 mins        ○○○○○○○○○○○○○○○○�
 
 CATEGORIES
 ----------
-Coding         1,325 hrs 31 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
-Browsing       802 hrs 6 mins ●●●●●●●●●●●●●●●●●●●○○○○○○○  73.56 %
-Meeting        62 hrs 28 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.73 %
-AI Coding      34 hrs 26 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.16 %
-Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.63 %
+Coding         1,325 hrs 52 mins ●●●●●●●●●●●●●●●●●●●●●●●●●● 100.00 %
+Browsing       807 hrs 36 mins ●●●●●●●●●●●●●●●●●●●○○○○○○○  73.76 %
+Meeting        62 hrs 32 mins ●○○○○○○○○○○○○○○○○○○○○○○○○○   5.71 %
+AI Coding      34 hrs 26 mins ◔○○○○○○○○○○○○○○○○○○○○○○○○○   3.15 %
+Writing Docs   17 hrs 43 mins ○○○○○○○○○○○○○○○○○○○○○○○○○○   1.62 %
 Building       0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 Designing      0 secs         ○○○○○○○○○○○○○○○○○○○○○○○○○○   0.00 %
 
 ----------------------
-Last updated     : 31/12/2026 04:48:20 UTC
+Last updated     : 01/01/2027 05:04:10 UTC
 
 ```
 <!--END_SECTION:wakastats-->
