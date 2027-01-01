@@ -3,8 +3,8 @@
     "source": "goodreads_widget",
     "status": "ok",
     "fetch_mode": "network",
-    "last_attempted_sync": "2027-01-01T06:33:55+00:00",
-    "last_successful_sync": "2027-01-01T06:33:55+00:00",
+    "last_attempted_sync": "2027-01-01T19:43:59+00:00",
+    "last_successful_sync": "2027-01-01T19:43:59+00:00",
     "error_message": ""
   },
   "sections": {
@@ -289,7 +289,7 @@
       ],
       "source": "goodreads_widget",
       "fetch_mode": "network",
-      "last_successful_sync": "2027-01-01T06:33:53+00:00"
+      "last_successful_sync": "2027-01-01T19:43:57+00:00"
     },
     "want_to_read": {
       "enabled": true,
@@ -572,7 +572,7 @@
       ],
       "source": "goodreads_widget",
       "fetch_mode": "network",
-      "last_successful_sync": "2027-01-01T06:33:54+00:00"
+      "last_successful_sync": "2027-01-01T19:43:58+00:00"
     },
     "recent_read": {
       "enabled": true,
@@ -1035,7 +1035,7 @@
       ],
       "source": "goodreads_widget",
       "fetch_mode": "network",
-      "last_successful_sync": "2027-01-01T06:33:55+00:00"
+      "last_successful_sync": "2027-01-01T19:43:59+00:00"
     }
   }
 }
