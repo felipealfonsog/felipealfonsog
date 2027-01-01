@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2026-12-31 01:08:13Z
 Played at (local)         : 2026-12-30 22:08:13 -03
 Local hour                : 22:00
 Daypart                   : EVENING
-Time since play           : 39:39:54
+Time since play           : 46:43:01
 Gap from previous play    : 00:06:28
 ------------------------------------------------------------
 Previous song             : The Chemical Brothers — Free Yourself
@@ -1504,7 +1504,7 @@ Daily activity status     : NONE
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-25 16:48:06Z → 2027-01-01 16:48:06Z
+Week window (UTC)         : 2026-12-25 23:51:14Z → 2027-01-01 23:51:14Z
 Tracks played (7d)        : 21
 Dominant artist           : The Chemical Brothers
 Cadence classification    : MEDIUM
@@ -1527,7 +1527,7 @@ CHANGE TELEMETRY
 Track transition          : NO CHANGE
 Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 09:33:22
+Telemetry interval        : 07:03:08
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2027-01-01 16:48:06Z
+Report generated (UTC)    : 2027-01-01 23:51:14Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
