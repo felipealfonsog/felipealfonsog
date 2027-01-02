@@ -1348,69 +1348,69 @@ Observation window        : 00:30:00
 ------------------------------------------------------------
 LAST PLAYED SONG
 ------------------------------------------------------------
-Track                     : The Chemical Brothers — Hoops
-Artist                    : The Chemical Brothers
-Title                     : Hoops
-Album                     : Come With Us
-Spotify URI               : spotify:track:0HQMPsoGJAdTcF8UEAJTu5
-Spotify URL               : https://open.spotify.com/track/0HQMPsoGJAdTcF8UEAJTu5
+Track                     : The Chemical Brothers, Q-Tip — Go
+Artist                    : The Chemical Brothers, Q-Tip
+Title                     : Go
+Album                     : Go
+Spotify URI               : spotify:track:3rVaOQfc8d1moQ47S5tHMw
+Spotify URL               : https://open.spotify.com/track/3rVaOQfc8d1moQ47S5tHMw
 ------------------------------------------------------------
-Played at (UTC)           : 2026-12-31 01:08:13Z
-Played at (local)         : 2026-12-30 22:08:13 -03
-Local hour                : 22:00
-Daypart                   : EVENING
-Time since play           : 46:43:01
-Gap from previous play    : 00:06:28
+Played at (UTC)           : 2027-01-02 05:05:55Z
+Played at (local)         : 2027-01-02 02:05:55 -03
+Local hour                : 02:00
+Daypart                   : NIGHT
+Time since play           : 01:39:58
+Gap from previous play    : 00:02:00
 ------------------------------------------------------------
-Previous song             : The Chemical Brothers — Free Yourself
+Previous song             : The Chemical Brothers, Q-Tip — Go
 Same artist as previous   : YES
 Same track as previous    : NO
 Track plays (retained)    : 1
-Artist plays (retained)   : 7
+Artist plays (retained)   : 4
 Historical source         : Spotify recently-played + persistent journal
 ------------------------------------------------------------
 RECENT PLAYBACK HISTORY
 ------------------------------------------------------------
-Previous track #1         : The Chemical Brothers — Free Yourself | 2026-12-30 22:01:45 -03
-Previous track #2         : The Chemical Brothers — Free Yourself | 2026-12-30 21:21:38 -03
-Previous track #3         : The Chemical Brothers, Beck — Wide Open | 2026-12-30 21:15:44 -03
-Previous track #4         : The Chemical Brothers, Q-Tip — Go | 2026-12-30 21:09:49 -03
-Previous track #5         : The Chemical Brothers — Block Rockin' Beats | 2026-12-30 20:25:34 -03
-Previous track #6         : The Chemical Brothers — Block Rockin' Beats | 2026-12-30 20:07:44 -03
-Previous track #7         : The Chemical Brothers — Elektrobank | 2026-12-30 20:06:41 -03
-Previous track #8         : The Chemical Brothers — Elektrobank | 2026-12-30 20:03:49 -03
-Previous track #9         : John Coltrane — Blue World | 2026-12-30 19:59:09 -03
-Previous track #10        : Tomasz Stanko Quartet — Trista | 2026-12-30 00:54:21 -03
-Previous track #11        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:49:45 -03
-Previous track #12        : Forward Jazz Series — Homeland (Series) | 2026-12-30 00:44:19 -03
-Previous track #13        : John Coltrane — Blue World | 2026-12-30 00:41:40 -03
-Previous track #14        : Tomasz Stanko Quartet — Trista | 2026-12-30 00:38:40 -03
-Previous track #15        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:34:04 -03
-Previous track #16        : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 18:47:15 -03
-Previous track #17        : Simply Red — Something Got Me Started | 2026-12-28 17:14:19 -03
-Previous track #18        : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 17:12:25 -03
-Previous track #19        : P.M. Dawn — Set Adrift On Memory Bliss | 2026-12-28 17:00:31 -03
-Previous track #20        : Morphine — Cocoon | 2026-12-25 21:25:05 -03
-Previous track #21        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-23 09:12:45 -03
-Previous track #22        : Tomasz Stanko Quartet — Trista | 2026-12-23 09:10:45 -03
-Previous track #23        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03
-Previous track #24        : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03
-Previous track #25        : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03
-Previous track #26        : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
-Previous track #27        : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
-Previous track #28        : Morphine — The Only One | 2026-12-07 21:10:29 -03
-Previous track #29        : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
-Previous track #30        : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
-Previous track #31        : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
-Previous track #32        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
-Previous track #33        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
-Previous track #34        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
-Previous track #35        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
-Previous track #36        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
-Previous track #37        : Morphine — Early To Bed | 2026-12-07 19:47:43 -03
-Previous track #38        : Morphine — I Know You (Pt. III) | 2026-12-07 19:44:46 -03
-Previous track #39        : Morphine — Super Sex | 2026-12-07 19:39:29 -03
-Previous track #40        : Morphine — All Your Way | 2026-12-07 19:35:35 -03
+Previous track #1         : The Chemical Brothers, Q-Tip — Go | 2027-01-02 02:03:55 -03
+Previous track #2         : The Chemical Brothers — Free Yourself | 2027-01-02 01:59:42 -03
+Previous track #3         : The Chemical Brothers — Free Yourself | 2026-12-30 23:27:02 -03
+Previous track #4         : The Chemical Brothers — Hoops | 2026-12-30 22:08:13 -03
+Previous track #5         : The Chemical Brothers — Free Yourself | 2026-12-30 22:01:45 -03
+Previous track #6         : The Chemical Brothers — Free Yourself | 2026-12-30 21:21:38 -03
+Previous track #7         : The Chemical Brothers, Beck — Wide Open | 2026-12-30 21:15:44 -03
+Previous track #8         : The Chemical Brothers, Q-Tip — Go | 2026-12-30 21:09:49 -03
+Previous track #9         : The Chemical Brothers — Block Rockin' Beats | 2026-12-30 20:25:34 -03
+Previous track #10        : The Chemical Brothers — Block Rockin' Beats | 2026-12-30 20:07:44 -03
+Previous track #11        : The Chemical Brothers — Elektrobank | 2026-12-30 20:06:41 -03
+Previous track #12        : The Chemical Brothers — Elektrobank | 2026-12-30 20:03:49 -03
+Previous track #13        : John Coltrane — Blue World | 2026-12-30 19:59:09 -03
+Previous track #14        : Tomasz Stanko Quartet — Trista | 2026-12-30 00:54:21 -03
+Previous track #15        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:49:45 -03
+Previous track #16        : Forward Jazz Series — Homeland (Series) | 2026-12-30 00:44:19 -03
+Previous track #17        : John Coltrane — Blue World | 2026-12-30 00:41:40 -03
+Previous track #18        : Tomasz Stanko Quartet — Trista | 2026-12-30 00:38:40 -03
+Previous track #19        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-30 00:34:04 -03
+Previous track #20        : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 18:47:15 -03
+Previous track #21        : Simply Red — Something Got Me Started | 2026-12-28 17:14:19 -03
+Previous track #22        : Simply Red — Something Got Me Started - 2008 Remaster | 2026-12-28 17:12:25 -03
+Previous track #23        : P.M. Dawn — Set Adrift On Memory Bliss | 2026-12-28 17:00:31 -03
+Previous track #24        : Morphine — Cocoon | 2026-12-25 21:25:05 -03
+Previous track #25        : Miles Davis, Sonny Rollins, Horace Silver, Kenny Clarke, Percy Heath — Airegin - RVG Remastered 2008 | 2026-12-23 09:12:45 -03
+Previous track #26        : Tomasz Stanko Quartet — Trista | 2026-12-23 09:10:45 -03
+Previous track #27        : Tomasz Stanko Quintet — Terminal 7 | 2026-12-23 09:06:09 -03
+Previous track #28        : Amira Elfeky — A Dozen Roses | 2026-12-21 07:07:10 -03
+Previous track #29        : Chris Yerinides & the Rough Edges — Starting to Break | 2026-12-14 07:41:59 -03
+Previous track #30        : Morphine — Have a Lucky Day | 2026-12-11 12:40:40 -03
+Previous track #31        : Morphine — Have a Lucky Day | 2026-12-07 21:15:10 -03
+Previous track #32        : Morphine — The Only One | 2026-12-07 21:10:29 -03
+Previous track #33        : Morphine — You Speak My Language | 2026-12-07 21:07:11 -03
+Previous track #34        : Morphine — Have a Lucky Day | 2026-12-07 21:03:45 -03
+Previous track #35        : Morphine — Have a Lucky Day | 2026-12-07 20:55:57 -03
+Previous track #36        : Morphine — Have a Lucky Day | 2026-12-07 20:36:56 -03
+Previous track #37        : Morphine — Have a Lucky Day | 2026-12-07 20:31:33 -03
+Previous track #38        : Morphine — Have a Lucky Day | 2026-12-07 20:14:17 -03
+Previous track #39        : Morphine — Have a Lucky Day | 2026-12-07 20:09:54 -03
+Previous track #40        : Morphine — Buena - 2022 Remaster | 2026-12-07 19:52:52 -03
 ------------------------------------------------------------
 LAST KNOWN PLAYLISTS
 ------------------------------------------------------------
@@ -1441,102 +1441,102 @@ Context observed (UTC)    : 2026-12-31 01:08:00Z
 ------------------------------------------------------------
 PLAYBACK BEHAVIOUR ANALYTICS (7d history)
 ------------------------------------------------------------
-Observed events           : 21
-Unique tracks             : 14
-Unique artists            : 10
-Replay ratio              : ██████░░░░░░░░░░░░  33.3%
-Artist diversity          : █████████░░░░░░░░░  47.6%
+Observed events           : 24
+Unique tracks             : 13
+Unique artists            : 9
+Replay ratio              : ████████░░░░░░░░░░  45.8%
+Artist diversity          : ███████░░░░░░░░░░░  37.5%
 Dominant artist           : The Chemical Brothers
-Dominant artist share     : ██████░░░░░░░░░░░░  33.3%
-Artist switch ratio       : ████████████░░░░░░  65.0%
-Longest artist streak     : The Chemical Brothers × 4
+Dominant artist share     : ███████░░░░░░░░░░░  37.5%
+Artist switch ratio       : ██████████░░░░░░░░  56.5%
+Longest artist streak     : The Chemical Brothers × 5
 ------------------------------------------------------------
 DAYPART DISTRIBUTION (7d history)
 ------------------------------------------------------------
-Night      00–06           : █████░░░░░░░░░░░░░   28.6%
+Night      00–06           : ███████░░░░░░░░░░░   37.5%
 Morning    06–12           : ░░░░░░░░░░░░░░░░░░    0.0%
-Afternoon  12–18           : ███░░░░░░░░░░░░░░░   14.3%
-Evening    18–24           : ██████████░░░░░░░░   57.1%
+Afternoon  12–18           : ██░░░░░░░░░░░░░░░░   12.5%
+Evening    18–24           : █████████░░░░░░░░░   50.0%
 Dominant period           : EVENING
 ------------------------------------------------------------
 TEMPORAL PLAYBACK ANALYSIS (7d history)
 ------------------------------------------------------------
-History first play (7d)   : 2026-12-26 00:25:05Z
-History last play (7d)    : 2026-12-31 01:08:13Z
-Observed time span        : 120:43:08
-Mean inter-play gap       : 06:02:09
+History first play (7d)   : 2026-12-28 20:00:31Z
+History last play (7d)    : 2027-01-02 05:05:55Z
+Observed time span        : 105:05:24
+Mean inter-play gap       : 04:34:09
 Median inter-play gap     : 00:05:54
-Longest inactivity gap    : 67:35:26
-Listening intensity       : 0.17 tracks/hour
+Longest inactivity gap    : 50:32:40
+Listening intensity       : 0.23 tracks/hour
 ------------------------------------------------------------
 LISTENING HOURS (local time)
 ------------------------------------------------------------
 Local timezone            : America/Santiago
-Peak hour (24h)           : N/A
+Peak hour (24h)           : 02:00
 Peak hour (7d)            : 00:00
-Heatmap (24h)             : N/A
-Heatmap (7d)              : █                ▄▁▁▅▅▃ 
+Heatmap (24h)             :  ▄█                     
+Heatmap (7d)              : █▁▃              ▄▁▁▅▄▃▁
 ------------------------------------------------------------
 WEEK ACTIVITY (7d history)
 ------------------------------------------------------------
-Activity (Mon→Sun)        : ▂ █    
+Activity (Mon→Sun)        : ▂ █  ▁ 
 Day order                 : Mon Tue Wed Thu Fri Sat Sun
-Activity trend (30d)      :   ▅ █               ▁    ▁ ▄  
+Activity trend (30d)      :  ▅ █               ▁    ▁ ▄  ▁
 Trend order               : oldest → newest
 ------------------------------------------------------------
 WEEKLY HOUR MATRIX (7d history)
 ------------------------------------------------------------
 Mon                       :                  █▃     
 Tue                       :                         
-Wed                       : █                  ▁▅▄▃ 
+Wed                       : █                  ▁▅▄▃▁
 Thu                       :                         
-Fri                       :                      █  
-Sat                       :                         
+Fri                       :                         
+Sat                       :  ▄█                     
 Sun                       :                         
 Hour axis                 : 00      06      12      18     23
 ------------------------------------------------------------
 DAILY SPOTIFY SITREP
 ------------------------------------------------------------
-Tracks played (last 24h)  : 0
-Dominant artist           : N/A
-Listening pattern         : No activity
-Daily activity status     : NONE
+Tracks played (last 24h)  : 3
+Dominant artist           : The Chemical Brothers, Q-Tip
+Listening pattern         : Light activity
+Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-25 23:51:14Z → 2027-01-01 23:51:14Z
-Tracks played (7d)        : 21
+Week window (UTC)         : 2026-12-26 06:45:53Z → 2027-01-02 06:45:53Z
+Tracks played (7d)        : 24
 Dominant artist           : The Chemical Brothers
 Cadence classification    : MEDIUM
 ------------------------------------------------------------
 SESSION ESTIMATES (inferred)
 ------------------------------------------------------------
 Session gap threshold     : 25 minutes
-Sessions (24h)            : N/A
-Sessions (7d)             : 7
-Avg inter-play gap        : 06:02:09
+Sessions (24h)            : 1
+Sessions (7d)             : 8
+Avg inter-play gap        : 04:34:09
 ------------------------------------------------------------
 GENRE INTEL (inferred)
 ------------------------------------------------------------
-Top genres (24h)          : N/A
-Top genres (7d)           : alternative dance(9) | big beat(9) | breakbeat(9) | electronic(9) | free jazz(6) | jazz(6)
+Top genres (24h)          : alternative dance(3) | big beat(3) | breakbeat(3) | electronic(3) | east coast hip hop(2)
+Top genres (7d)           : alternative dance(13) | big beat(13) | breakbeat(13) | electronic(13) | free jazz(6) | jazz(6)
 Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : NO CHANGE
-Playback timestamp Δ      : NO CHANGE
+Track transition          : The Chemical Brothers — Hoops → The Chemical Brothers, Q-Tip — Go
+Playback timestamp Δ      : 2026-12-31 01:08:13Z → 2027-01-02 05:05:55Z
 State transition          : NO CHANGE
-Telemetry interval        : 07:03:08
+Telemetry interval        : 06:54:39
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
-Events retained           : 999
+Events retained           : 1003
 Oldest retained event     : 2026-08-13 11:54:14 -04
-Newest retained event     : 2026-12-30 22:08:13 -03
-Events (24h)              : 0
-Events (7d)               : 21
-Events (30d)              : 92
+Newest retained event     : 2027-01-02 02:05:55 -03
+Events (24h)              : 3
+Events (7d)               : 24
+Events (30d)              : 90
 Playlist contexts retained: 213
 Storage mode              : PERSISTENT LOCAL JOURNAL
 Deduplication             : played_at + track URI
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2027-01-01 23:51:14Z
+Report generated (UTC)    : 2027-01-02 06:45:53Z
 ```
 <!-- SPOTIFY_TEL:END -->
 

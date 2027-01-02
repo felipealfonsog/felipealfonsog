@@ -1,8 +1,79 @@
 {
   "schema_version": 1,
   "created_utc": "2026-08-15 08:21:27Z",
-  "updated_utc": "2027-01-01 23:51:14Z",
+  "updated_utc": "2027-01-02 06:45:53Z",
   "events": [
+    {
+      "track": "The Chemical Brothers, Q-Tip — Go",
+      "artist": "The Chemical Brothers, Q-Tip",
+      "title": "Go",
+      "album": "Go",
+      "uri": "spotify:track:3rVaOQfc8d1moQ47S5tHMw",
+      "url": "https://open.spotify.com/track/3rVaOQfc8d1moQ47S5tHMw",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo",
+        "3ZotbHeyVQKxQCPDJuQ4SU"
+      ],
+      "played_at_utc": "2027-01-02 05:05:55Z",
+      "played_at_local": "2027-01-02 02:05:55 -03",
+      "local_hour": 2,
+      "weekday": 5,
+      "context_type": "artist",
+      "context_uri": "spotify:artist:1GhPHrq36VKCY3ucVaZCfo",
+      "context_url": "https://open.spotify.com/artist/1GhPHrq36VKCY3ucVaZCfo"
+    },
+    {
+      "track": "The Chemical Brothers, Q-Tip — Go",
+      "artist": "The Chemical Brothers, Q-Tip",
+      "title": "Go",
+      "album": "Born In The Echoes",
+      "uri": "spotify:track:2cNjgoSh1TBHFQIhfzRJUE",
+      "url": "https://open.spotify.com/track/2cNjgoSh1TBHFQIhfzRJUE",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo",
+        "3ZotbHeyVQKxQCPDJuQ4SU"
+      ],
+      "played_at_utc": "2027-01-02 05:03:55Z",
+      "played_at_local": "2027-01-02 02:03:55 -03",
+      "local_hour": 2,
+      "weekday": 5,
+      "context_type": "artist",
+      "context_uri": "spotify:artist:1GhPHrq36VKCY3ucVaZCfo",
+      "context_url": "https://open.spotify.com/artist/1GhPHrq36VKCY3ucVaZCfo"
+    },
+    {
+      "track": "The Chemical Brothers — Free Yourself",
+      "artist": "The Chemical Brothers",
+      "title": "Free Yourself",
+      "album": "No Geography",
+      "uri": "spotify:track:3wbdyLeVrYGv5wfSQSqwMU",
+      "url": "https://open.spotify.com/track/3wbdyLeVrYGv5wfSQSqwMU",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2027-01-02 04:59:42Z",
+      "played_at_local": "2027-01-02 01:59:42 -03",
+      "local_hour": 1,
+      "weekday": 5
+    },
+    {
+      "track": "The Chemical Brothers — Free Yourself",
+      "artist": "The Chemical Brothers",
+      "title": "Free Yourself",
+      "album": "No Geography",
+      "uri": "spotify:track:3wbdyLeVrYGv5wfSQSqwMU",
+      "url": "https://open.spotify.com/track/3wbdyLeVrYGv5wfSQSqwMU",
+      "artist_ids": [
+        "1GhPHrq36VKCY3ucVaZCfo"
+      ],
+      "played_at_utc": "2026-12-31 02:27:02Z",
+      "played_at_local": "2026-12-30 23:27:02 -03",
+      "local_hour": 23,
+      "weekday": 2,
+      "context_type": "album",
+      "context_uri": "spotify:album:7d1KwAPdMEBqCERVsKRUox",
+      "context_url": "https://open.spotify.com/album/7d1KwAPdMEBqCERVsKRUox"
+    },
     {
       "track": "The Chemical Brothers — Hoops",
       "artist": "The Chemical Brothers",
