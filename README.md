@@ -1359,7 +1359,7 @@ Played at (UTC)           : 2027-01-02 05:05:55Z
 Played at (local)         : 2027-01-02 02:05:55 -03
 Local hour                : 02:00
 Daypart                   : NIGHT
-Time since play           : 01:39:58
+Time since play           : 10:23:48
 Gap from previous play    : 00:02:00
 ------------------------------------------------------------
 Previous song             : The Chemical Brothers, Q-Tip — Go
@@ -1504,7 +1504,7 @@ Daily activity status     : LOW
 ------------------------------------------------------------
 WEEKLY CADENCE SUMMARY
 ------------------------------------------------------------
-Week window (UTC)         : 2026-12-26 06:45:53Z → 2027-01-02 06:45:53Z
+Week window (UTC)         : 2026-12-26 15:29:42Z → 2027-01-02 15:29:42Z
 Tracks played (7d)        : 24
 Dominant artist           : The Chemical Brothers
 Cadence classification    : MEDIUM
@@ -1524,10 +1524,10 @@ Artist lookups (this run) : 0 (cached)
 ------------------------------------------------------------
 CHANGE TELEMETRY
 ------------------------------------------------------------
-Track transition          : The Chemical Brothers — Hoops → The Chemical Brothers, Q-Tip — Go
-Playback timestamp Δ      : 2026-12-31 01:08:13Z → 2027-01-02 05:05:55Z
+Track transition          : NO CHANGE
+Playback timestamp Δ      : NO CHANGE
 State transition          : NO CHANGE
-Telemetry interval        : 06:54:39
+Telemetry interval        : 08:43:50
 ------------------------------------------------------------
 HISTORICAL DATA COVERAGE
 ------------------------------------------------------------
@@ -1565,7 +1565,7 @@ Recovery workflow         : update-spotify-callback.yml
 Callback page             : https://felipealfonsog.github.io/spotify-callback.html
 Recovery procedure        : NOT REQUIRED
 ------------------------------------------------------------
-Report generated (UTC)    : 2027-01-02 06:45:53Z
+Report generated (UTC)    : 2027-01-02 15:29:42Z
 ```
 <!-- SPOTIFY_TEL:END -->
 
