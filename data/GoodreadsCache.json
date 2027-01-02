@@ -3,8 +3,8 @@
     "source": "goodreads_widget",
     "status": "ok",
     "fetch_mode": "network",
-    "last_attempted_sync": "2027-01-02T05:52:26+00:00",
-    "last_successful_sync": "2027-01-02T05:52:26+00:00",
+    "last_attempted_sync": "2027-01-02T13:29:08+00:00",
+    "last_successful_sync": "2027-01-02T13:29:08+00:00",
     "error_message": ""
   },
   "sections": {
@@ -289,7 +289,7 @@
       ],
       "source": "goodreads_widget",
       "fetch_mode": "network",
-      "last_successful_sync": "2027-01-02T05:52:24+00:00"
+      "last_successful_sync": "2027-01-02T13:29:05+00:00"
     },
     "want_to_read": {
       "enabled": true,
@@ -299,6 +299,15 @@
       "limit": 30,
       "item_count": 30,
       "books": [
+        {
+          "title": "22 Cells in Nuremberg : In the Nazi Mind",
+          "author": "Douglas M. Kelley",
+          "link": "https://www.goodreads.com/review/show/9241605475",
+          "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1774192891l/250108483._SY75_.jpg",
+          "summary": "",
+          "guid": "https://www.goodreads.com/review/show/9241605475",
+          "pub_date": ""
+        },
         {
           "title": "The Stranger",
           "author": "Albert Camus",
@@ -559,20 +568,11 @@
           "summary": "author: Reed Hastings name: Felipe Alfonso average rating: 4.27 book published: 2020 rating: 0 read at: date added: 2022/08/21 shelves: to-read review:",
           "guid": "https://www.goodreads.com/review/show/4935134492",
           "pub_date": "Sun, 21 Aug 2022 13:59:31 -0700"
-        },
-        {
-          "title": "Deep Work: Rules for Focused Success in a Distracted World",
-          "author": "Cal Newport",
-          "link": "https://www.goodreads.com/review/show/4935133062",
-          "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1447957962l/25744928._SY75_.jpg",
-          "summary": "author: Cal Newport name: Felipe Alfonso average rating: 4.15 book published: 2016 rating: 0 read at: date added: 2022/08/21 shelves: to-read review:",
-          "guid": "https://www.goodreads.com/review/show/4935133062",
-          "pub_date": "Sun, 21 Aug 2022 13:58:54 -0700"
         }
       ],
       "source": "goodreads_widget",
       "fetch_mode": "network",
-      "last_successful_sync": "2027-01-02T05:52:25+00:00"
+      "last_successful_sync": "2027-01-02T13:29:06+00:00"
     },
     "recent_read": {
       "enabled": true,
@@ -1035,7 +1035,7 @@
       ],
       "source": "goodreads_widget",
       "fetch_mode": "network",
-      "last_successful_sync": "2027-01-02T05:52:26+00:00"
+      "last_successful_sync": "2027-01-02T13:29:08+00:00"
     }
   }
 }

@@ -546,7 +546,7 @@ ICONOS INICIALES INLINE SVG1
 ```text
 # Goodreads Telemetry
 # Structured Goodreads shelf telemetry with validated snapshot continuity.
-# status=ok | mode=network | sync=2027-01-02T05:52:26+00:00 | last_update=2027-01-02T05:52:26+00:00 | last_attempt=2027-01-02T05:52:26+00:00 | source=goodreads_widget
+# status=ok | mode=network | sync=2027-01-02T13:29:08+00:00 | last_update=2027-01-02T13:29:08+00:00 | last_attempt=2027-01-02T13:29:08+00:00 | source=goodreads_widget
 
 [currently_reading] shelf=currently-reading books=30 limit=30
 01. Proyecto Hail Mary — Andy Weir
@@ -581,36 +581,36 @@ ICONOS INICIALES INLINE SVG1
 30. Leviathan — Thomas Hobbes
 
 [want_to_read] shelf=to-read books=30 limit=30
-01. The Stranger — Albert Camus
-02. Bolívar según Chávez: ensayo de una tendencia — Gilberto Aranda
-03. GABRIELA MISTRAL Y SU DESCONOCIDA HISTORIA ESPIRITUAL — Sergio Salinas Cañas
-04. Spiritual Activism: Leadership as service — Alastair McIntosh
-05. Next-Gen Coders — Katie Cunningham
-06. Creative Journal Writing: The Art and Heart of Reflection — Stephanie Dowrick
-07. Dune — Frank Herbert
-08. Born a Crime: Stories from a South African Childhood — Trevor Noah
-09. Einstein: His Life and Universe — Walter Isaacson
-10. A Flicker in the Dark — Stacy Willingham
-11. Unbroken: A World War II Story of Survival, Resilience and Redemption — Laura Hillenbrand
-12. The Particle at the End of the Universe: How the Hunt for the Higgs Boson Leads Us to the Edge of a New World — Sean Carroll
-13. The History of Jazz — Ted Gioia
-14. An Introduction to Genetic Algorithms — Melanie Mitchell
-15. The Art of Computer Programming, Volume 4, Fascicle 0: Introduction to Combinatorial Algorithms and Boolean Functions — Donald Ervin Knuth
-16. Gödel, Escher, Bach: An Eternal Golden Braid — Suha Lkharita
-17. Eckhart Tolle Lessons: Learn to Access The Power of Now — Quick Reads
-18. Summary of Digital Minimalism Cal Newport - Choosing a Focused Life in a Noisy World — DMPublishers
-19. Summary of “Why Buddhism is True” by Robert Wright — QuickRead
-20. Summary and Analysis of Waking Up: A Guide to Spirituality without Religion By Sam Harris — Acesprint
-21. Stay True — Hua Hsu
-22. The Mountain Is You: Transforming Self-Sabotage Into Self-Mastery — Brianna Wiest
-23. The Courage to Be Disliked: How to Free Yourself, Change Your Life and Achieve Real Happiness — Ichiro Kishimi
-24. Machine Learning for Absolute Beginners: A Plain English Introduction (Third Edition) — Oliver Theobald
-25. Essentialism: The Disciplined Pursuit of Less - The Two-Million-Copy Bestseller — Greg McKeown
-26. Database Internals: A deep-dive into how distributed data systems work — Alex Petrov
-27. Anxiety Rx: A New Prescription for Anxiety Relief from the Doctor Who Created It — Russell Kennedy
-28. Les Traités et le poème: traduit et présenté par Gwendoline Jarczyk et Pierre-Jean Labarrière — Meister Eckhart
-29. No Rules Rules: Netflix and the Culture of Reinvention — Reed Hastings
-30. Deep Work: Rules for Focused Success in a Distracted World — Cal Newport
+01. 22 Cells in Nuremberg : In the Nazi Mind — Douglas M. Kelley
+02. The Stranger — Albert Camus
+03. Bolívar según Chávez: ensayo de una tendencia — Gilberto Aranda
+04. GABRIELA MISTRAL Y SU DESCONOCIDA HISTORIA ESPIRITUAL — Sergio Salinas Cañas
+05. Spiritual Activism: Leadership as service — Alastair McIntosh
+06. Next-Gen Coders — Katie Cunningham
+07. Creative Journal Writing: The Art and Heart of Reflection — Stephanie Dowrick
+08. Dune — Frank Herbert
+09. Born a Crime: Stories from a South African Childhood — Trevor Noah
+10. Einstein: His Life and Universe — Walter Isaacson
+11. A Flicker in the Dark — Stacy Willingham
+12. Unbroken: A World War II Story of Survival, Resilience and Redemption — Laura Hillenbrand
+13. The Particle at the End of the Universe: How the Hunt for the Higgs Boson Leads Us to the Edge of a New World — Sean Carroll
+14. The History of Jazz — Ted Gioia
+15. An Introduction to Genetic Algorithms — Melanie Mitchell
+16. The Art of Computer Programming, Volume 4, Fascicle 0: Introduction to Combinatorial Algorithms and Boolean Functions — Donald Ervin Knuth
+17. Gödel, Escher, Bach: An Eternal Golden Braid — Suha Lkharita
+18. Eckhart Tolle Lessons: Learn to Access The Power of Now — Quick Reads
+19. Summary of Digital Minimalism Cal Newport - Choosing a Focused Life in a Noisy World — DMPublishers
+20. Summary of “Why Buddhism is True” by Robert Wright — QuickRead
+21. Summary and Analysis of Waking Up: A Guide to Spirituality without Religion By Sam Harris — Acesprint
+22. Stay True — Hua Hsu
+23. The Mountain Is You: Transforming Self-Sabotage Into Self-Mastery — Brianna Wiest
+24. The Courage to Be Disliked: How to Free Yourself, Change Your Life and Achieve Real Happiness — Ichiro Kishimi
+25. Machine Learning for Absolute Beginners: A Plain English Introduction (Third Edition) — Oliver Theobald
+26. Essentialism: The Disciplined Pursuit of Less - The Two-Million-Copy Bestseller — Greg McKeown
+27. Database Internals: A deep-dive into how distributed data systems work — Alex Petrov
+28. Anxiety Rx: A New Prescription for Anxiety Relief from the Doctor Who Created It — Russell Kennedy
+29. Les Traités et le poème: traduit et présenté par Gwendoline Jarczyk et Pierre-Jean Labarrière — Meister Eckhart
+30. No Rules Rules: Netflix and the Culture of Reinvention — Reed Hastings
 
 [recent_read] shelf=read books=50 limit=50
 01. Shobogenzo "Zazengi"- English edition — dogen kigen
@@ -664,7 +664,7 @@ ICONOS INICIALES INLINE SVG1
 49. The Count of Monte Cristo — Alexandre Dumas
 50. The Lost Keys of Freemasonry — Manly P. Hall
 
-# Last successful synchronization: 2027-01-02 — 05:52:26 UTC
+# Last successful synchronization: 2027-01-02 — 13:29:08 UTC
 ```
 <!-- GOODREADS:CLI_END -->
 
