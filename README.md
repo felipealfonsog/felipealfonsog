@@ -2805,7 +2805,7 @@ xBUna8GGMn+3tz12so2TE8OaUWiiVLBZcrc=
 
 ### 🆕 Latest OSS Projects
 - [time-stratum](https://github.com/felipealfonsog/time-stratum): Precision web clock synchronized with NTP time sources. PHP backend, HTML5 and JavaScript.
-  🧬 JavaScript · PHP · HTML  •  ⭐ 1
+  🧬 JavaScript · HTML · PHP  •  ⭐ 1
 - [vybint-lang](https://github.com/felipealfonsog/vybint-lang): Official VYBINT repository — an AI-native, general-purpose programming language designed for vibe coding, combining explicit human intent, deterministic semantics and verifiable AI-assisted software synthesis.
   🧬 Python  •  ⭐ 1
 - [AegisIntel](https://github.com/felipealfonsog/AegisIntel): AegisIntel - Defensive threat intelligence platform that aggregates, normalizes, and correlates indicators of compromise (IOCs) to produce actionable insights.
